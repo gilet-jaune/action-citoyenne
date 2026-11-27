@@ -1,0 +1,234 @@
+{
+  "version": 4,
+  "derniere_mise_a_jour": "2026-11-27",
+  "legende": {
+    "statut_verification": [
+      "a_verifier",
+      "verifiee",
+      "fermee",
+      "rejetee"
+    ],
+    "type": [
+      "journaliste_independant",
+      "media_independant",
+      "createur_contenu"
+    ],
+    "portee": [
+      "local",
+      "metropolitaine",
+      "regionale",
+      "nationale",
+      "internationale"
+    ],
+    "thematiques_proposees": [
+      "information_generale",
+      "enquetes",
+      "guerre_conflits",
+      "manifestations",
+      "civisme",
+      "politique",
+      "justice",
+      "droits_humains",
+      "social",
+      "economie",
+      "environnement",
+      "sciences",
+      "culture",
+      "international",
+      "a_determiner"
+    ],
+    "formats": [
+      "video",
+      "photo",
+      "infographie",
+      "podcast",
+      "article",
+      "interview",
+      "live",
+      "newsletter"
+    ],
+    "lieux": "Lieux d'action : [{ \"nom\": \"Paris\", \"pays\": \"France\", \"lat\": 48.86, \"lon\": 2.35 }]. Précision max 2 décimales (ville/région, jamais une adresse)."
+  },
+  "entrees": [
+    {
+      "id": "blast",
+      "nom": "Blast",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale"
+      ],
+      "categorisation_a_valider": true,
+      "reseaux": {
+        "instagram": null,
+        "site": null,
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner."
+      },
+      "source_signalement": "mention orale",
+      "formats": [],
+      "lieux": []
+    },
+    {
+      "id": "pike",
+      "nom": "Pike (orthographe à confirmer)",
+      "type": "createur_contenu",
+      "origine": {
+        "pays": null,
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "a_determiner"
+      ],
+      "categorisation_a_valider": true,
+      "reseaux": {
+        "instagram": "https://www.instagram.com/pikefr",
+        "site": null,
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Signalé à l'oral, orthographe incertaine. Compte Instagram fourni par l'utilisateur, non vérifié : la page n'a pas pu être consultée automatiquement (accès refusé par robots.txt). Origine, portée, tags et cagnotte à identifier."
+      },
+      "source_signalement": "mention orale",
+      "formats": [],
+      "lieux": []
+    },
+    {
+      "id": "glupatate",
+      "nom": "Glupatate",
+      "type": "createur_contenu",
+      "origine": {
+        "pays": null,
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "a_determiner"
+      ],
+      "categorisation_a_valider": true,
+      "reseaux": {
+        "instagram": "https://www.instagram.com/glupatate",
+        "site": null,
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Signalé à l'oral. Compte Instagram fourni par l'utilisateur, non vérifié. Chaîne YouTube mentionnée sans URL : à compléter. Origine, portée, tags et cagnotte à identifier."
+      },
+      "source_signalement": "mention orale",
+      "formats": [],
+      "lieux": []
+    },
+    {
+      "id": "mediapart",
+      "nom": "Mediapart",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Île-de-France",
+        "metropole": "Paris"
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "enquetes"
+      ],
+      "categorisation_a_valider": true,
+      "reseaux": {
+        "instagram": null,
+        "site": "https://www.mediapart.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Signalé à l'oral. Site fourni sans vérification. Média financé principalement par abonnement : vérifier s'il existe réellement une cagnotte active avant de l'ajouter. Ne pas inscrire d'entrée de cagnotte sans lien officiel. Catégorisation et tags à partir de connaissances générales, à valider."
+      },
+      "source_signalement": "mention orale",
+      "formats": [
+        "interview"
+      ],
+      "lieux": [
+        {
+          "nom": "Paris",
+          "pays": "France",
+          "lat": 48.86,
+          "lon": 2.35
+        }
+      ]
+    },
+    {
+      "id": "cerveaux_non_disponibles",
+      "nom": "Cerveaux non disponibles (nom à confirmer)",
+      "type": "createur_contenu",
+      "origine": {
+        "pays": null,
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "sciences"
+      ],
+      "categorisation_a_valider": true,
+      "reseaux": {
+        "instagram": "https://www.instagram.com/cerveaux_non_disponibles",
+        "site": null,
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Compte Instagram fourni par l'utilisateur, non vérifié. Thématique proposée d'après le nom du compte seulement. Nom affiché, origine, portée, tags et cagnotte à identifier. Recherche de cagnotte sans résultat à ce stade."
+      },
+      "source_signalement": "fourni par l'utilisateur",
+      "formats": [],
+      "lieux": []
+    }
+  ]
+}
