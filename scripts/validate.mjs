@@ -61,6 +61,8 @@ for (const e of data.entrees) {
   for (const t of e.thematique ?? []) inList(id, 'thematique', t, L.thematiques_proposees);
   for (const t of e.formats ?? []) inList(id, 'formats', t, L.formats);
   for (const t of e.causes ?? []) inList(id, 'causes', t, L.causes);
+  if (e.siren != null && !/^\d{9}$/.test(String(e.siren))) err(id, 'siren : 9 chiffres attendus');
+  if (e.rna != null && !/^W\d{9}$/.test(String(e.rna))) err(id, 'rna : format W + 9 chiffres attendu');
   for (const [i, l] of (e.lieux ?? []).entries()) {
     const w = `lieux[${i}]`;
     if (!l.nom?.trim()) err(id, `${w}: nom requis`);

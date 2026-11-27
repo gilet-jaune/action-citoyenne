@@ -59,6 +59,12 @@ const frAbout: Section[] = [
     ],
   },
   {
+    h: 'Indépendance du site',
+    p: [
+      "Ce site n'est affilié à aucune administration, aucun parti, aucune fondation ni plateforme publique, et n'en reprend ni l'identité visuelle ni les données. Il renvoie vers les pages officielles de chaque acteur et crédite ses sources. Pour chercher une mission de bénévolat, la plateforme publique JeVeuxAider.gouv.fr reste la référence.",
+    ],
+  },
+  {
     h: 'Contribuer',
     p: [
       "L'annuaire est ouvert : chacun peut proposer un acteur, une correction ou un lien via une issue ou une Pull Request sur le dépôt du projet. Consultez le fichier CONTRIBUTING.md pour les règles.",
@@ -91,6 +97,7 @@ export const fr = {
     theme: 'Thématique',
     cause: 'Cause défendue',
     participate: 'Comment participer',
+    volunteerHint: 'Pour chercher une mission de bénévolat, voir',
     withFunding: 'Avec cagnotte',
     verifiedOnly: 'Vérifiées uniquement',
     reset: 'Réinitialiser',

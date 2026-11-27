@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "derniere_mise_a_jour": "2026-11-27",
   "legende": {
     "statut_verification": [
@@ -96,7 +96,8 @@
       "consommation",
       "securite"
     ],
-    "causes_note": "Causes que l'acteur affiche lui-même (bio, site, statuts). Ne jamais déduire une cause. Proposer un ajout au vocabulaire via une issue."
+    "causes_note": "Causes que l'acteur affiche lui-même (bio, site, statuts). Ne jamais déduire une cause. Proposer un ajout au vocabulaire via une issue.",
+    "identifiants": "siren (9 chiffres) et rna (W + 9 chiffres) : identifiants publics officiels de la structure, à renseigner seulement s'ils sont confirmés par la source officielle. Ne jamais stocker de données sur les dirigeants."
   },
   "entrees": [
     {
@@ -148,7 +149,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "pike",
@@ -203,7 +206,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "glupatate",
@@ -256,7 +261,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "mediapart",
@@ -317,7 +324,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "cerveaux_non_disponibles",
@@ -374,7 +383,9 @@
         "justice_sociale",
         "antiracisme",
         "climat_environnement"
-      ]
+      ],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "mediacites",
@@ -453,7 +464,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "next",
@@ -506,7 +519,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "politis",
@@ -560,7 +575,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "rue89_strasbourg",
@@ -620,7 +637,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "rue89_lyon",
@@ -680,7 +699,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "rue89_bordeaux",
@@ -740,7 +761,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "arret_sur_images",
@@ -795,7 +818,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "reflets",
@@ -849,7 +874,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "la_deferlante",
@@ -903,7 +930,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "marsactu",
@@ -964,7 +993,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "le_poulpe",
@@ -1015,7 +1046,9 @@
         "en": null
       },
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "mirisklv",
@@ -1069,7 +1102,9 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "mlb_picturr",
@@ -1130,7 +1165,9 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "svxd_mind",
@@ -1182,7 +1219,9 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "lephotographe_demetz",
@@ -1244,7 +1283,9 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "radar_france",
@@ -1300,7 +1341,9 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "participer": [],
-      "causes": []
+      "causes": [],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "solidarites_cusset",
@@ -1369,7 +1412,9 @@
       "source_signalement": "fourni par l'utilisateur",
       "causes": [
         "solidarite_precarite"
-      ]
+      ],
+      "siren": null,
+      "rna": null
     },
     {
       "id": "sea_shepherd_france",
@@ -1428,10 +1473,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Site officiel consulté le 2026-11-27. Se présente comme « association de défense et de protection des océans », spécialisée dans la lutte contre le braconnage et la sensibilisation. Réseaux, page de don, page « nous rejoindre » (équipage, groupes locaux) et pétitions relevés sur le site officiel. Cause « protection des océans » rattachée au libellé « climat & environnement » faute de libellé plus précis : à ajuster. Entité française : d'autres entités nationales de Sea Shepherd existent et ne sont pas référencées ici. Le site propose aussi une boutique : part de l'autofinancement par rapport aux dons, statut juridique exact (association déclarée, reconnaissance éventuelle) et destinataire du don à vérifier.",
+        "notes": "Site officiel consulté le 2026-11-27. Se présente comme « association de défense et de protection des océans », spécialisée dans la lutte contre le braconnage et la sensibilisation. Réseaux, page de don, page « nous rejoindre » (équipage, groupes locaux) et pétitions relevés sur le site officiel. Cause « protection des océans » rattachée au libellé « climat & environnement » faute de libellé plus précis : à ajuster. Entité française : d'autres entités nationales de Sea Shepherd existent et ne sont pas référencées ici. Le site propose aussi une boutique : part de l'autofinancement par rapport aux dons, statut juridique exact (association déclarée, reconnaissance éventuelle) et destinataire du don à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : SEA SHEPHERD FRANCE) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "fourni par l'utilisateur"
+      "source_signalement": "fourni par l'utilisateur",
+      "siren": "498870377",
+      "rna": "W751178577"
     },
     {
       "id": "extinction_rebellion_france",
@@ -1498,7 +1545,9 @@
         "notes": "Site officiel consulté le 2026-11-27 : réseaux, page de don, groupes locaux, agenda et newsletters relevés sur extinctionrebellion.fr. Selon sa page de don, l'organisation « n'est financée que par les dons de particuliers » (déclaration non vérifiée ; politique financière à lire). Plateforme de paiement et structure juridique du destinataire (association ?) à vérifier. Contexte juridique (recherche presse du 2026-11-27, non exhaustive) : le mouvement pratique des actions de désobéissance civile et des militants font l'objet de poursuites individuelles (interpellations, procès) ; aucune procédure de dissolution du mouvement n'a été trouvée. À réexaminer avant passage en « vérifiée » ; passer alerte_juridique à true en cas de procédure visant la structure.",
         "alerte_juridique": false
       },
-      "source_signalement": "fourni par l'utilisateur"
+      "source_signalement": "fourni par l'utilisateur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "reporterre",
@@ -1552,7 +1601,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant de l'écologie, en accès libre et sans publicité (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "basta",
@@ -1611,7 +1662,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant sur l'actualité écologique et sociale, piloté par une association. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "disclose",
@@ -1670,7 +1723,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme rédaction d'investigation à but non lucratif. Aucun lien de don relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "streetpress",
@@ -1729,7 +1784,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média d'investigation indépendant financé par ses lecteurs (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "les_jours",
@@ -1782,7 +1839,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Journalisme en séries. Aucun lien de soutien identifié (faux positif écarté). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "canard_enchaine",
@@ -1836,7 +1895,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Hebdomadaire satirique. Aucun lien de réseau relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "alternatives_economiques",
@@ -1890,7 +1951,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Lien Facebook de la page d'accueil non retenu (format inhabituel). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "monde_diplomatique",
@@ -1944,7 +2007,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Actionnariat et liens éventuels avec d'autres groupes de presse à vérifier (critère d'indépendance). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "humanite",
@@ -1998,7 +2063,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Quotidien ayant un lien historique avec le Parti communiste français : actionnariat et financement à vérifier. Lien de don non retenu (faux positif). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "fakir",
@@ -2052,7 +2119,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "rapports_de_force",
@@ -2105,7 +2174,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme « l'info pour les mouvements sociaux ». Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "splann",
@@ -2164,7 +2235,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Enquêtes d'intérêt général en Bretagne, en français et en breton (selon son site). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "thinkerview",
@@ -2218,7 +2291,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Interviews. Financement non relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "rsf",
@@ -2280,7 +2355,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme défenseur de la liberté d'informer. Lien X relevé (compte espagnol) non retenu. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "ldh",
@@ -2340,10 +2417,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Facebook et Instagram relevés par l'extraction pointaient vers des pages de politique de confidentialité : non retenus. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Facebook et Instagram relevés par l'extraction pointaient vers des pages de politique de confidentialité : non retenus. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : LIGUE FRCAISE DEFENSE DROITS DE L'HOMME (LDH) — coquille dans le registre) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": "784578726",
+      "rna": "W751030432"
     },
     {
       "id": "amnesty_france",
@@ -2406,10 +2485,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Section française d'Amnesty International. Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Section française d'Amnesty International. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : AMNESTY INTERNATIONAL FRANCE) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": "308238401",
+      "rna": "W759000092"
     },
     {
       "id": "gisti",
@@ -2460,10 +2541,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Groupe d'information et de soutien des immigrés ; conseils juridiques pour les personnes étrangères (selon son site). Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Groupe d'information et de soutien des immigrés ; conseils juridiques pour les personnes étrangères (selon son site). Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : GROUPE INFORM SOUTIEN TRAVAIL IMMIGRES (GISTI)) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": "315131573",
+      "rna": "W751034263"
     },
     {
       "id": "desarmons_les",
@@ -2517,7 +2600,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme « collectif contre les violences d'État ». Aucun lien de réseau ni de don relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "anticor",
@@ -2576,7 +2661,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme association de lutte contre la corruption, agréée par le Premier ministre (déclaration non vérifiée ; l'agrément est un point à contrôler). Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "transparency_france",
@@ -2632,10 +2719,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association de lutte contre la corruption ; financement (dont mécénat d'entreprises) à examiner au regard du critère d'indépendance. Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association de lutte contre la corruption ; financement (dont mécénat d'entreprises) à examiner au regard du critère d'indépendance. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : TRANSPARENCY INTERNATIONAL FRANCE (TRANSPARENCY FRANCE)) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": "425138393",
+      "rna": "W922001074"
     },
     {
       "id": "greenpeace_france",
@@ -2693,7 +2782,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Lien de don non repéré par l'extraction : à ajouter depuis la page officielle. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "amis_de_la_terre",
@@ -2751,7 +2842,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association créée en 1970 pour protéger l'environnement (selon son site). Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     },
     {
       "id": "notre_affaire_a_tous",
@@ -2813,10 +2906,12 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Cause affichée non relevée (description vide) : à renseigner d'après le site. Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Cause affichée non relevée (description vide) : à renseigner d'après le site. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : NOTRE AFFAIRE A TOUS (NAAT)) : correspondance à confirmer par le mainteneur.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": "842790735",
+      "rna": "W751230397"
     },
     {
       "id": "attac_france",
@@ -2876,7 +2971,9 @@
         "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme engagée pour la justice sociale et environnementale et contre le pouvoir de la finance. Statut juridique, financement, thématiques et portée à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "liste proposée par le mainteneur"
+      "source_signalement": "liste proposée par le mainteneur",
+      "siren": null,
+      "rna": null
     }
   ]
 }

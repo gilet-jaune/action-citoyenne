@@ -60,6 +60,12 @@ const enAbout: Section[] = [
     ],
   },
   {
+    h: 'Independence of this site',
+    p: [
+      'This site is not affiliated with any administration, party, foundation or public platform, and reuses neither their visual identity nor their data. It links to each actor\'s own official pages and credits its sources. To search for a volunteering mission, the public platform JeVeuxAider.gouv.fr remains the reference.',
+    ],
+  },
+  {
     h: 'Contributing',
     p: [
       'The directory is open: anyone can suggest an actor, a correction or a link through an issue or a pull request on the project repository. See CONTRIBUTING.md for the rules.',
@@ -90,6 +96,7 @@ export const en: DeepPartial<Translation> = {
     theme: 'Topic',
     cause: 'Cause',
     participate: 'How to take part',
+    volunteerHint: 'To search for volunteering missions, see',
     withFunding: 'With fundraiser',
     verifiedOnly: 'Verified only',
     reset: 'Reset',
