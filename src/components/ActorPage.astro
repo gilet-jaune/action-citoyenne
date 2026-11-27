@@ -14,6 +14,8 @@ const t = getUi(lang);
 const e = data.entrees.find((x) => x.id === id)!;
 const L = (k: string) => t.labels[k] ?? k;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const parentEntry = (e as { parent?: string | null }).parent ? data.entrees.find((x) => x.id === (e as { parent?: string }).parent) : null;
+const parent = parentEntry ? { nom: parentEntry.nom, href: `${base}${pathFor('actor', lang, parentEntry.id)}` } : undefined;
 
 const description =
   (e.description as Record<string, string | null> | undefined)?.[lang] ??
@@ -34,7 +36,7 @@ const jsonLd = {
   <Header lang={lang} page="actor" actorId={id} />
   <main class="actor-page">
     <p class="back"><a href={`${base}${pathFor('home', lang)}`}>{t.actor.back}</a></p>
-    <ActorBody e={e} lang={lang} embeds={true} level={1} pageHref={`${base}${pathFor('actor', lang, id)}`} />
+    <ActorBody e={e} lang={lang} embeds={true} level={1} parent={parent} pageHref={`${base}${pathFor('actor', lang, id)}`} />
   </main>
 
   <script>

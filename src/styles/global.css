@@ -100,3 +100,9 @@ a.net:hover { border-color: var(--fg); }
 .actor-name:focus { outline: none; }
 .legend { margin-top: 0; }
 .pop-p { margin: .3rem 0 0; font-size: .85rem; }
+.grouplist { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.grouplist li { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.gname { font-size: .9rem; }
+.gicons { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+a.gnet { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; min-height: 28px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; color: var(--fg); text-decoration: none; font-size: .78rem; }
+a.gnet:hover { border-color: var(--fg); }

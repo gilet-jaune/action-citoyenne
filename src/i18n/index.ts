@@ -58,6 +58,7 @@ export const NETWORKS: [string, string][] = [
   ['linkedin', 'LinkedIn'],
   ['tiktok', 'TikTok'],
   ['threads', 'Threads'],
+  ['telegram', 'Telegram'],
 ];
 
 export const fmt = (s: string, vars: Record<string, string | number>) =>

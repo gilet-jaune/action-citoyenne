@@ -8,10 +8,11 @@ interface Props {
   e: any;
   lang: Lang;
   pageHref: string;
+  parent?: { nom: string; href: string };
   embeds?: boolean;
   level?: 1 | 2;
 }
-const { e, lang, pageHref, embeds = false, level = 2 } = Astro.props;
+const { e, lang, pageHref, parent, embeds = false, level = 2 } = Astro.props;
 const t = getUi(lang);
 const A = t.actor;
 const L = (k: string) => t.labels[k] ?? k;
@@ -23,7 +24,8 @@ const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
 const text = e.description?.[lang] ?? e.description?.fr ?? null;
 const part = (e.participer ?? []) as { type: string; url: string }[];
 const places = (e.lieux ?? []) as { nom: string }[];
-const groups = (e.groupes_locaux ?? []) as { nom: string; url?: string | null }[];
+type Group = { nom: string; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
+const groups = (e.groupes_locaux ?? []) as Group[];
 const rawTags = [
   ...e.metiers.map((x: string) => ['metier', x]),
   ...e.causes.map((x: string) => ['cause', x]),
@@ -64,6 +66,7 @@ const items = [
     <H class="actor-name" tabindex="-1">{e.nom}</H>
     <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
   </header>
+  {parent && <p class="meta">{A.partOf} <a href={parent.href}>{parent.nom}</a></p>}
   <p class="meta">
     {L(e.type)}
     {e.portee && <> · {L(e.portee)}</>}
@@ -119,8 +122,22 @@ const items = [
     groups.length > 0 && (
       <section>
         <h3>{A.localGroups} ({groups.length})</h3>
-        <ul class="netlist">
-          {groups.map((g) => <li>{g.url ? <a class="net" href={g.url} rel="noopener noreferrer nofollow" target="_blank"><span>{g.nom}</span></a> : <span class="net"><span>{g.nom}</span></span>}</li>)}
+        <ul class="grouplist">
+          {
+            groups.map((g) => (
+              <li>
+                {g.url ? <a class="gname" href={g.url} rel="noopener noreferrer nofollow" target="_blank">{g.nom}</a> : <strong class="gname">{g.nom}</strong>}
+                <span class="gicons">
+                  {
+                    NETWORKS.filter(([k]) => g.reseaux?.[k]).map(([k, label]) => (
+                      <a class="gnet" href={g.reseaux?.[k] as string} title={label} aria-label={`${label} : ${g.nom}`} rel="noopener noreferrer nofollow" target="_blank"><Icon name={k} size={16} /></a>
+                    ))
+                  }
+                  {(g.participer ?? []).map((a) => <a class="gnet txt" href={a.url} rel="noopener noreferrer nofollow" target="_blank">{L(a.type)}</a>)}
+                </span>
+              </li>
+            ))
+          }
         </ul>
       </section>
     )

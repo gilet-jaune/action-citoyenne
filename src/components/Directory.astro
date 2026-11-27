@@ -44,6 +44,11 @@ const tagsOf = (e: (typeof entries)[number]) => {
   ];
   return all.filter(([, x]) => !seen.has(x) && !!seen.add(x));
 };
+const parentOf = (e: (typeof entries)[number]) => {
+  const pid = (e as { parent?: string | null }).parent;
+  const p = pid ? entries.find((x) => x.id === pid) : null;
+  return p ? { nom: p.nom, href: `${base}${pathFor('actor', lang, p.id)}` } : undefined;
+};
 const actorHref = (id: string) => `${base}${pathFor('actor', lang, id)}`;
 const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
 
@@ -76,6 +81,8 @@ const clientStrings = {
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
+  netLabels: Object.fromEntries(NETWORKS),
+  partLabels: Object.fromEntries(data.legende.participation.map((k) => [k, L(k)])),
 };
 ---
 
@@ -235,7 +242,7 @@ const clientStrings = {
   {
     entries.map((e) => (
       <template id={`tpl-${e.id}`}>
-        <ActorBody e={e} lang={lang} pageHref={actorHref(e.id)} />
+        <ActorBody e={e} lang={lang} pageHref={actorHref(e.id)} parent={parentOf(e)} />
       </template>
     ))
   }
@@ -255,7 +262,8 @@ const clientStrings = {
     import L from 'leaflet';
 
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
-    const S = JSON.parse(document.getElementById('i18n')!.textContent ?? '{}') as Record<string, string>;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const S = JSON.parse(document.getElementById('i18n')!.textContent ?? '{}') as Record<string, any>;
     const f = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
     const cards = [...document.querySelectorAll<HTMLElement>('.card')];
     const checked = (name: string) =>
@@ -264,7 +272,7 @@ const clientStrings = {
 
     type Lieu = { nom: string; lat: number; lon: number };
     const lieuxOf = (c: HTMLElement) => JSON.parse(c.dataset.lieux ?? '[]') as Lieu[];
-    type Groupe = { nom: string; lat: number; lon: number; url?: string | null };
+    type Groupe = { nom: string; lat: number; lon: number; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
     const groupsOf = (c: HTMLElement) => JSON.parse(c.dataset.groupes ?? '[]') as Groupe[];
     const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || groupsOf(c).length > 0;
 
@@ -357,6 +365,24 @@ const clientStrings = {
             p.append(' · ', ext);
           }
           box.append(p);
+          const extra: [string, string][] = [
+            ...Object.entries(g.reseaux ?? {}).filter(([, u]) => !!u).map(([k, u]): [string, string] => [S.netLabels[k] ?? k, u as string]),
+            ...(g.participer ?? []).map((x): [string, string] => [S.partLabels[x.type] ?? x.type, x.url]),
+          ];
+          if (extra.length) {
+            const q = document.createElement('p');
+            q.className = 'pop-p';
+            extra.forEach(([label, u], i) => {
+              if (i) q.append(' · ');
+              const a = document.createElement('a');
+              a.href = u;
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+              a.textContent = label;
+              q.append(a);
+            });
+            box.append(q);
+          }
           L.circleMarker([g.lat, g.lon], { radius: 4, color: css('--accent'), weight: 2, fillColor: css('--card'), fillOpacity: 1 })
             .bindPopup(box)
             .addTo(markers);

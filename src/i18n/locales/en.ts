@@ -149,6 +149,7 @@ export const en: DeepPartial<Translation> = {
     participate: 'Take part',
     place: 'Place',
     localGroups: 'Local groups',
+    partOf: 'Part of',
     groupPage: 'Group page',
     verifyTitle: 'Verification',
     notVerified: "Not yet checked by a maintainer: the links come from the actor's own official pages but have not been checked one by one.",

@@ -151,6 +151,7 @@ export const fr = {
     participate: 'Participer',
     place: 'Lieu',
     localGroups: 'Groupes locaux',
+    partOf: 'Fait partie de',
     groupPage: 'Page du groupe',
     noDescription: '',
     verifyTitle: 'Vérification',

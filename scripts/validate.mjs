@@ -15,6 +15,7 @@ const HOSTS = {
   x: ['x.com', 'twitter.com'],
   linkedin: ['linkedin.com'],
   tiktok: ['tiktok.com'],
+  telegram: ['t.me', 'telegram.me'],
   threads: ['threads.net', 'threads.com'],
   mastodon: null, // instance libre : seule la validité de l'URL est vérifiée
 };
@@ -70,6 +71,14 @@ for (const e of data.entrees) {
       else if (Math.round(g[k] * 100) / 100 !== g[k]) err(id, `${w}: ${k} limité à 2 décimales (pas d'adresse précise)`);
     }
     checkUrl(id, `${w}.url`, g.url);
+    for (const [k, v] of Object.entries(g.reseaux ?? {})) {
+      if (k !== 'site' && !(k in HOSTS)) err(id, `${w}.reseaux.${k}: réseau inconnu`);
+      else checkUrl(id, `${w}.reseaux.${k}`, v, k === 'site' ? null : HOSTS[k]);
+    }
+    for (const [j, a] of (g.participer ?? []).entries()) {
+      inList(id, `${w}.participer[${j}].type`, a.type, L.participation);
+      checkUrl(id, `${w}.participer[${j}].url`, a.url);
+    }
   }
   if (e.siren != null && !/^\d{9}$/.test(String(e.siren))) err(id, 'siren : 9 chiffres attendus');
   if (e.rna != null && !/^W\d{9}$/.test(String(e.rna))) err(id, 'rna : format W + 9 chiffres attendu');
@@ -111,6 +120,11 @@ for (const e of data.entrees) {
     checkUrl(id, 'cagnotte.url', c.url, FUNDING[c.plateforme] ?? null);
     if (e.verification?.statut === 'verifiee' && !e.verification.verifie_par) err(id, 'verifie_par requis pour une entrée vérifiée');
   }
+}
+
+const allIds = new Set(data.entrees.map((x) => x.id));
+for (const x of data.entrees) {
+  if (x.parent != null && (!allIds.has(x.parent) || x.parent === x.id)) err(x.id, `parent : "${x.parent}" doit être l'id d'une autre entrée`);
 }
 
 if (errors.length) {
