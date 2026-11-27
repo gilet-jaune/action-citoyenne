@@ -1499,6 +1499,1384 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur"
+    },
+    {
+      "id": "reporterre",
+      "nom": "Reporterre",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement",
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://reporterre.net",
+        "youtube": "https://www.youtube.com/channel/UCDn6zvBZNEWUv44xjgELicA",
+        "instagram": "https://www.instagram.com/reporterre_media/",
+        "facebook": "https://www.facebook.com/ReporterreMediaDeLecologie",
+        "bluesky": null,
+        "mastodon": "https://mastodon.social/@Reporterre",
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/reporterre/",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://reporterre.net/dons",
+        "statut": "a_verifier"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant de l'écologie, en accès libre et sans publicité (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "basta",
+      "nom": "Basta!",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement",
+        "social"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://basta.media",
+        "youtube": "https://www.youtube.com/channel/UCl2DC-Gr2Ym2qfsyvesTBdA",
+        "instagram": "https://www.instagram.com/basta.media",
+        "facebook": "https://www.facebook.com/journalbasta",
+        "bluesky": "https://bsky.app/profile/basta.media",
+        "mastodon": "https://mastodon.social/@bastamedia",
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/basta-media-independant",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://basta.media/don",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://basta.media/inscription-newsletter"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant sur l'actualité écologique et sociale, piloté par une association. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "disclose",
+      "nom": "Disclose",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "enquetes"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr",
+        "en"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://disclose.ngo",
+        "youtube": "https://youtube.com/c/Disclose_ngo",
+        "instagram": "https://www.instagram.com/disclose.ngo/",
+        "facebook": "https://www.facebook.com/disclose.ngo/",
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://twitter.com/Disclose_ngo",
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://disclose.ngo/en/page/newsletters"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme rédaction d'investigation à but non lucratif. Aucun lien de don relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "streetpress",
+      "nom": "StreetPress",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "enquetes",
+        "social"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.streetpress.com",
+        "youtube": "https://www.youtube.com/user/StreetPressTV",
+        "instagram": "https://www.instagram.com/streetpress",
+        "facebook": "https://www.facebook.com/StreetPress/",
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://twitter.com/streetpress",
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://www.streetpress.com/1741967617-page-club-streetpress-soutien-donateurs",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://www.streetpress.com/newsletter"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média d'investigation indépendant financé par ses lecteurs (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "les_jours",
+      "nom": "Les Jours",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://lesjours.fr",
+        "youtube": "https://www.youtube.com/channel/UC1_4I-XQJL0NqfxOTvU5_JA",
+        "instagram": "https://www.instagram.com/lesjoursfr/",
+        "facebook": "https://www.facebook.com/LesJoursfr/",
+        "bluesky": "https://bsky.app/profile/lesjours.fr",
+        "mastodon": "https://mamot.fr/@lesjoursfr",
+        "x": "https://x.com/Lesjoursfr",
+        "linkedin": "https://fr.linkedin.com/company/les-jours/",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Journalisme en séries. Aucun lien de soutien identifié (faux positif écarté). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "canard_enchaine",
+      "nom": "Le Canard enchaîné",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "enquetes"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.lecanardenchaine.fr",
+        "youtube": null,
+        "instagram": null,
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Hebdomadaire satirique. Aucun lien de réseau relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "alternatives_economiques",
+      "nom": "Alternatives économiques",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "economie",
+        "social"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.alternatives-economiques.fr",
+        "youtube": "https://www.youtube.com/@alternatives-economiques",
+        "instagram": "https://www.instagram.com/alternatives_economiques",
+        "facebook": null,
+        "bluesky": "https://bsky.app/profile/alternatives-economiques.fr",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/alternatives-economiques",
+        "tiktok": "https://www.tiktok.com/@alter_eco",
+        "threads": "https://www.threads.com/@alternatives_economiques"
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://www.alternatives-economiques.fr/dons",
+        "statut": "a_verifier"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Lien Facebook de la page d'accueil non retenu (format inhabituel). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "monde_diplomatique",
+      "nom": "Le Monde diplomatique",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "international",
+        "politique"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.monde-diplomatique.fr",
+        "youtube": "https://www.youtube.com/@LeMondediplomatique1954",
+        "instagram": "https://www.instagram.com/mondediplo/",
+        "facebook": "https://www.facebook.com/lemondediplo",
+        "bluesky": "https://bsky.app/profile/monde-diplomatique.fr",
+        "mastodon": "https://mamot.fr/@mdiplo",
+        "x": "https://x.com/mdiplo",
+        "linkedin": null,
+        "tiktok": "https://www.tiktok.com/@mondediplo",
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://www.monde-diplomatique.fr/dons/",
+        "statut": "a_verifier"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Actionnariat et liens éventuels avec d'autres groupes de presse à vérifier (critère d'indépendance). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "humanite",
+      "nom": "L'Humanité",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "politique"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.humanite.fr",
+        "youtube": "https://www.youtube.com/user/humanitefr",
+        "instagram": null,
+        "facebook": "https://www.facebook.com/humanite.fr/",
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://twitter.com/humanite_fr",
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Quotidien ayant un lien historique avec le Parti communiste français : actionnariat et financement à vérifier. Lien de don non retenu (faux positif). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "fakir",
+      "nom": "Fakir",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "social",
+        "politique"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://fakirpresse.info",
+        "youtube": "https://www.youtube.com/user/Fakirpresse",
+        "instagram": "https://www.instagram.com/journalfakir/",
+        "facebook": "https://www.facebook.com/JournalFakir",
+        "bluesky": "https://bsky.app/profile/journalfakir.bsky.social",
+        "mastodon": "https://piaille.fr/@fakir",
+        "x": "https://x.com/JournalFakir/",
+        "linkedin": null,
+        "tiktok": "https://www.tiktok.com/@journalfakir",
+        "threads": "https://www.threads.net/@journalfakir"
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "rapports_de_force",
+      "nom": "Rapports de Force",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "social"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://rapportsdeforce.fr",
+        "youtube": null,
+        "instagram": null,
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://rapportsdeforce.fr/je-soutiens",
+        "statut": "a_verifier"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme « l'info pour les mouvements sociaux ». Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "splann",
+      "nom": "Splann !",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Bretagne",
+        "metropole": null
+      },
+      "portee": "regionale",
+      "thematique": [
+        "enquetes"
+      ],
+      "formats": [
+        "article"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr",
+        "br"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://splann.org",
+        "youtube": "https://www.youtube.com/@SplannEnquetes",
+        "instagram": "https://www.instagram.com/splannenquetes/",
+        "facebook": "https://www.facebook.com/splannenquetes",
+        "bluesky": "https://bsky.app/profile/splann.org",
+        "mastodon": "https://mamot.fr/@splann",
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/splannenquetes/",
+        "tiktok": "https://www.tiktok.com/@splannenquetes",
+        "threads": "https://www.threads.net/@splannenquetes"
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://splann.org/faire-un-don/",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://splann.org/a-propos/infolettre/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Enquêtes d'intérêt général en Bretagne, en français et en breton (selon son site). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "thinkerview",
+      "nom": "Thinkerview",
+      "type": "createur_contenu",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "video",
+        "interview"
+      ],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.thinkerview.com",
+        "youtube": null,
+        "instagram": null,
+        "facebook": "https://www.facebook.com/thinkerview",
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://twitter.com/Thinker_View",
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Interviews. Financement non relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "rsf",
+      "nom": "Reporters sans frontières",
+      "type": "ong",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "internationale",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [],
+      "causes": [
+        "liberte_presse"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://rsf.org/fr",
+        "youtube": "https://www.youtube.com/user/RSFinternet",
+        "instagram": null,
+        "facebook": "https://www.facebook.com/Reporterssansfrontieres/",
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/reporters-without-borders/",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "petition",
+          "url": "https://rsf.org/nos-petitions"
+        },
+        {
+          "type": "newsletter",
+          "url": "https://rsf.org/fr/newsletter"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme défenseur de la liberté d'informer. Lien X relevé (compte espagnol) non retenu. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "ldh",
+      "nom": "Ligue des droits de l'Homme (LDH)",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "droits_humains",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [
+        "droits_humains"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.ldh-france.org",
+        "youtube": "https://www.youtube.com/@LDH_Fr",
+        "instagram": null,
+        "facebook": null,
+        "bluesky": "https://bsky.app/profile/ldh.fr",
+        "mastodon": "https://piaille.fr/@LDH_Fr",
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://www.ldh-france.org/adherer/"
+        },
+        {
+          "type": "newsletter",
+          "url": "https://www.ldh-france.org/newsletter.html"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Facebook et Instagram relevés par l'extraction pointaient vers des pages de politique de confidentialité : non retenus. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "amnesty_france",
+      "nom": "Amnesty International France",
+      "type": "ong",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "droits_humains"
+      ],
+      "formats": [],
+      "causes": [
+        "droits_humains"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.amnesty.fr",
+        "youtube": "https://www.youtube.com/user/AmnestyFrance",
+        "instagram": "https://www.instagram.com/amnestyfrance/",
+        "facebook": "https://www.facebook.com/amnestyfr",
+        "bluesky": "https://bsky.app/profile/amnestyfrance.bsky.social",
+        "mastodon": "https://mastodon.social/@amnestyfrance",
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/amnesty-international-france",
+        "tiktok": "https://www.tiktok.com/@amnestyfrance",
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://www.amnesty.fr/nous-soutenir/don/",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://www.amnesty.fr/nous-soutenir/devenir-membre/"
+        },
+        {
+          "type": "benevolat",
+          "url": "https://www.amnesty.fr/agir-avec-nous/devenir-benevole/"
+        },
+        {
+          "type": "petition",
+          "url": "https://www.amnesty.fr/petitions/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Section française d'Amnesty International. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "gisti",
+      "nom": "Gisti",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "droits_humains",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [
+        "migrations_exil"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.gisti.org",
+        "youtube": null,
+        "instagram": "https://www.instagram.com/gisti_asso",
+        "facebook": "https://www.facebook.com/pages/Gisti/179469575398244",
+        "bluesky": "https://bsky.app/profile/legisti.bsky.social",
+        "mastodon": "https://piaille.fr/@gisti",
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/gisti-org",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://www.gisti.org/don",
+        "statut": "a_verifier"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Groupe d'information et de soutien des immigrés ; conseils juridiques pour les personnes étrangères (selon son site). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "desarmons_les",
+      "nom": "Désarmons-les !",
+      "type": "collectif_citoyen",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "droits_humains",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [
+        "droits_humains"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://desarmons.net",
+        "youtube": null,
+        "instagram": null,
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme « collectif contre les violences d'État ». Aucun lien de réseau ni de don relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "anticor",
+      "nom": "Anticor",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "politique",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [
+        "democratie_participation"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.anticor.org",
+        "youtube": "https://www.youtube.com/c/AnticorOfficiel",
+        "instagram": "https://www.instagram.com/anticorofficiel/",
+        "facebook": "https://www.facebook.com/Anticor.officiel",
+        "bluesky": "https://bsky.app/profile/anticor.bsky.social",
+        "mastodon": "https://piaille.fr/@anticor",
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": "https://www.threads.com/@anticorofficiel"
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://portail.anticor.org/fr/dons",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://portail.anticor.org/fr/adherer/authentication"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme association de lutte contre la corruption, agréée par le Premier ministre (déclaration non vérifiée ; l'agrément est un point à contrôler). Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "transparency_france",
+      "nom": "Transparency International France",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "politique",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [
+        "democratie_participation"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://transparency-france.org",
+        "youtube": "https://www.youtube.com/channel/UCfKkO44spHhAdHkwjeR4lQg",
+        "instagram": "https://www.instagram.com/transparency.fr/",
+        "facebook": "https://www.facebook.com/TransparencyInternationalFrance",
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/transparency-international-france/",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://transparency-france.org/devenir-adherent/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association de lutte contre la corruption ; financement (dont mécénat d'entreprises) à examiner au regard du critère d'indépendance. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "greenpeace_france",
+      "nom": "Greenpeace France",
+      "type": "ong",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement"
+      ],
+      "formats": [],
+      "causes": [
+        "climat_environnement"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.greenpeace.fr",
+        "youtube": "https://www.youtube.com/user/gpfrance",
+        "instagram": "https://www.instagram.com/greenpeace_france/",
+        "facebook": "https://www.facebook.com/greenpeacefrance",
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://www.greenpeace.fr/agir/abonnement-newsletter/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Lien de don non repéré par l'extraction : à ajouter depuis la page officielle. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "amis_de_la_terre",
+      "nom": "Les Amis de la Terre France",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement"
+      ],
+      "formats": [],
+      "causes": [
+        "climat_environnement"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://www.amisdelaterre.org",
+        "youtube": "https://www.youtube.com/user/AmisdelaTerreFrance",
+        "instagram": "https://www.instagram.com/amisdelaterrefr/",
+        "facebook": "https://www.facebook.com/amisdelaterrefrance",
+        "bluesky": "https://bsky.app/profile/amisdelaterre.org",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/les-amis-de-la-terre-france",
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://www.amisdelaterre.org/je-minscris-a-la-newsletter/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association créée en 1970 pour protéger l'environnement (selon son site). Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "notre_affaire_a_tous",
+      "nom": "Notre Affaire à Tous",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement",
+        "justice"
+      ],
+      "formats": [],
+      "causes": [],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://notreaffaireatous.org",
+        "youtube": null,
+        "instagram": "https://www.instagram.com/notreaffaireatous/",
+        "facebook": "https://www.facebook.com/NotreAffaireATous/",
+        "bluesky": "https://bsky.app/profile/notreaffaireatous.bsky.social",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/notre-affaire-a-tous/",
+        "tiktok": null,
+        "threads": "https://www.threads.com/@notreaffaireatous"
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://notreaffaireatous.org/donner/",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://notreaffaireatous.org/devenir-adherent/"
+        },
+        {
+          "type": "benevolat",
+          "url": "https://notreaffaireatous.org/groupes-de-travail-devenez-benevoles/"
+        },
+        {
+          "type": "newsletter",
+          "url": "https://notreaffaireatous.org/newsletters/"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Cause affichée non relevée (description vide) : à renseigner d'après le site. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
+    },
+    {
+      "id": "attac_france",
+      "nom": "Attac France",
+      "type": "association",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "economie",
+        "politique"
+      ],
+      "formats": [],
+      "causes": [
+        "justice_sociale",
+        "climat_environnement"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://france.attac.org",
+        "youtube": null,
+        "instagram": "https://www.instagram.com/attac_fr/",
+        "facebook": "https://www.facebook.com/pages/Attac-France-Officiel/129474087122948",
+        "bluesky": "https://bsky.app/profile/attac.org",
+        "mastodon": "https://mamot.fr/@Attac",
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://france.attac.org/agir-avec-attac/faire-un-don",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "adherer",
+          "url": "https://france.attac.org/agir-avec-attac/adherer"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme engagée pour la justice sociale et environnementale et contre le pouvoir de la finance. Statut juridique, financement, thématiques et portée à vérifier.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "liste proposée par le mainteneur"
     }
   ]
 }
