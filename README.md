@@ -9,3 +9,17 @@ Site statique (Astro) alimenté par `src/data/annuaire.json`.
 Ajouter un objet dans `entrees` de `src/data/annuaire.json` (voir `legende` pour les valeurs permises).
 Une cagnotte n'est affichée que si `cagnotte.url` est renseigné ; passer `verification.statut`
 à `verifiee` uniquement après contrôle manuel du lien officiel.
+
+## Ajouter une langue
+Le site est multilingue (français par défaut à la racine, autres langues sous `/<code>/`).
+
+1. Copier `src/i18n/locales/en.ts` en `src/i18n/locales/<code>.ts` et traduire. **Une traduction partielle suffit** : toute clé absente retombe sur le français.
+   `slugs` définit les URL localisées (ex. `/de/uber-uns/`).
+2. Dans `src/i18n/index.ts` : importer le fichier, l'ajouter à `TRANSLATIONS` et à `LANG_META`
+   (`locale`, `nativeName`, `dir: 'ltr' | 'rtl'`, `switchLabel`).
+3. `npm run build`.
+
+Routes, balises `hreflang`, sitemap, sélecteur de langue et sens d'écriture (RTL) sont dérivés de cette configuration.
+
+Côté données, `langues` (codes ISO 639-1 des langues de publication) alimente le filtre « Langue du contenu » ;
+`description` accepte un texte court par code de langue (`{ "fr": "…", "en": "…" }`, repli sur le français).

@@ -37,9 +37,19 @@ body:
       label: Instagram
       placeholder: https://www.instagram.com/...
   - type: input
+    id: facebook
+    attributes:
+      label: Facebook
+      placeholder: https://www.facebook.com/...
+  - type: input
     id: autres_reseaux
     attributes:
-      label: Autres réseaux (Mastodon, Bluesky, TikTok, X…)
+      label: Autres réseaux (Mastodon, Bluesky, TikTok, X, LinkedIn…)
+  - type: input
+    id: langues
+    attributes:
+      label: Langue(s) de publication
+      placeholder: français, anglais…
   - type: input
     id: cagnotte
     attributes:

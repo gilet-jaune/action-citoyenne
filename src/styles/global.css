@@ -10,12 +10,12 @@
 body { margin: 0 auto; max-width: 960px; padding: 0 16px 48px; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
 h1 { font-size: 1.8rem; margin: 2rem 0 .5rem; }
 h2 { font-size: 1.1rem; margin: 0; }
-.notice { background: var(--card); border-left: 4px solid var(--accent); padding: .6rem .9rem; font-size: .9rem; }
+.notice { background: var(--card); border-inline-start: 4px solid var(--accent); padding: .6rem .9rem; font-size: .9rem; }
 #map { height: 380px; border: 1px solid var(--line); border-radius: 10px; margin-top: 1.5rem; z-index: 0; }
 .hint { color: var(--muted); font-size: .8rem; margin: .3rem 0 0; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--fg); }
 .leaflet-popup-content a { color: var(--accent); }
-ul.pop { margin: .3rem 0 0; padding-left: 1.1rem; }
+ul.pop { margin: .3rem 0 0; padding-inline-start: 1.1rem; }
 #filters { display: flex; flex-direction: column; gap: .75rem; margin: 1.25rem 0 .5rem; }
 .row { display: flex; flex-wrap: wrap; gap: .5rem .75rem; align-items: center; }
 .row input[type=search] { flex: 1 1 200px; }
@@ -50,7 +50,11 @@ footer { margin-top: 2rem; color: var(--muted); font-size: .85rem; }
 
 .prose { max-width: 42rem; }
 .prose h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
-.prose ul { padding-left: 1.2rem; }
+.prose ul { padding-inline-start: 1.2rem; }
 .prose li { margin: .25rem 0; }
 a { color: var(--accent); }
 nav.top { margin: .5rem 0 0; font-size: .9rem; }
+
+nav.top { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: center; padding-top: 1rem; }
+nav.top a:first-child { font-weight: 600; margin-inline-end: auto; text-decoration: none; color: var(--fg); }
+.desc { margin: 0; font-size: .9rem; }

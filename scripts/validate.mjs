@@ -10,6 +10,12 @@ const err = (id, msg) => errors.push(`[${id}] ${msg}`);
 const HOSTS = {
   instagram: ['instagram.com'],
   youtube: ['youtube.com', 'youtu.be'],
+  facebook: ['facebook.com', 'fb.com'],
+  bluesky: ['bsky.app'],
+  x: ['x.com', 'twitter.com'],
+  linkedin: ['linkedin.com'],
+  tiktok: ['tiktok.com'],
+  mastodon: null, // instance libre : seule la validité de l'URL est vérifiée
 };
 // Plateformes de financement reconnues ; toute autre valeur est refusée pour revue manuelle.
 const FUNDING = {
@@ -62,7 +68,16 @@ for (const e of data.entrees) {
   inList(id, 'verification.statut', e.verification?.statut, L.statut_verification);
 
   checkUrl(id, 'site', e.reseaux?.site);
-  for (const k of Object.keys(HOSTS)) checkUrl(id, k, e.reseaux?.[k], HOSTS[k]);
+  for (const k of Object.keys(e.reseaux ?? {})) {
+    if (k === 'site') continue;
+    if (!(k in HOSTS)) err(id, `reseaux.${k}: réseau inconnu (${Object.keys(HOSTS).join(', ')})`);
+    else checkUrl(id, k, e.reseaux[k], HOSTS[k]);
+  }
+  for (const l of e.langues ?? []) if (!/^[a-z]{2}$/.test(l)) err(id, `langues: code ISO 639-1 attendu, reçu "${l}"`);
+  for (const [l, txt] of Object.entries(e.description ?? {})) {
+    if (!/^[a-z]{2}$/.test(l)) err(id, `description.${l}: code langue invalide`);
+    if (txt != null && (typeof txt !== 'string' || txt.length > 280)) err(id, `description.${l}: texte de 280 caractères max`);
+  }
 
   const c = e.cagnotte ?? {};
   if (c.url) {

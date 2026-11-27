@@ -1,0 +1,17 @@
+---
+import Directory from '../components/Directory.astro';
+import About from '../components/About.astro';
+import { LANGS, PAGES, pathFor, type Lang, type PageKey } from '../i18n';
+
+// Une page statique par (langue × page) ; la langue par défaut vit à la racine, les autres sous /<code>/.
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) =>
+    PAGES.map((page) => ({
+      params: { path: pathFor(page, lang).replace(/^\/|\/$/g, '') || undefined },
+      props: { lang, page },
+    })),
+  );
+}
+const { lang, page } = Astro.props as { lang: Lang; page: PageKey };
+---
+{page === 'home' ? <Directory lang={lang} /> : <About lang={lang} />}

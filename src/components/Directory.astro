@@ -1,0 +1,290 @@
+---
+import 'leaflet/dist/leaflet.css';
+import data from '../data/annuaire.json';
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = getUi(lang);
+const L = (k: string | null) => (k ? (t.labels[k] ?? k) : '');
+
+const entries = data.entrees
+  .filter((e) => e.verification.statut !== 'rejetee')
+  .sort((a, b) => a.nom.localeCompare(b.nom, lang));
+
+const links = (e: (typeof entries)[number]) =>
+  NETWORKS.map(([k, label]) => ({ label, href: (e.reseaux as Record<string, string | null>)[k] })).filter(
+    (l): l is { label: string; href: string } => !!l.href,
+  );
+
+const langNames = new Intl.DisplayNames([lang], { type: 'language' });
+const contentLangs = [...new Set(entries.flatMap((e) => e.langues))].sort();
+
+const desc = (e: (typeof entries)[number]) => {
+  const d = e.description as Record<string, string | null> | undefined;
+  return d?.[lang] ?? d?.fr ?? null;
+};
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: t.siteName, description: t.homeDescription, inLanguage: lang, ...(canonical && { url: canonical }) },
+    {
+      '@type': 'ItemList',
+      name: t.siteName,
+      numberOfItems: entries.length,
+      itemListElement: entries.map((e, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': e.type === 'media_independant' ? 'NewsMediaOrganization' : 'Organization',
+          name: e.nom,
+          ...(e.reseaux.site && { url: e.reseaux.site }),
+          sameAs: links(e).map((l) => l.href),
+          ...(e.langues.length && { inLanguage: e.langues }),
+        },
+      })),
+    },
+  ],
+};
+
+const clientStrings = {
+  countOne: t.count_one,
+  countOther: t.count_other,
+  mapInfo: t.mapInfo,
+  mapUnavailable: t.mapUnavailable,
+};
+---
+
+<Base lang={lang} page="home" title={t.siteName} description={t.homeDescription} jsonLd={jsonLd}>
+  <Header lang={lang} page="home" />
+  <header>
+    <h1>{t.siteName}</h1>
+    <p>{t.intro}</p>
+    <p class="notice">{t.notice}</p>
+  </header>
+
+  <section aria-label={t.mapLabel}>
+    <div id="map" role="region" aria-label={t.mapLabel}></div>
+    <p class="hint" id="mapinfo"></p>
+  </section>
+
+  <form id="filters" aria-label={t.filters.label}>
+    <div class="row">
+      <input type="search" id="q" placeholder={t.filters.search} aria-label={t.filters.search} />
+      <select id="type" aria-label={t.filters.type}>
+        <option value="">{t.filters.allTypes}</option>
+        {data.legende.type.map((v) => <option value={v}>{L(v)}</option>)}
+      </select>
+      <select id="portee" aria-label={t.filters.scope}>
+        <option value="">{t.filters.allScopes}</option>
+        {data.legende.portee.map((v) => <option value={v}>{L(v)}</option>)}
+      </select>
+      <select id="langue" aria-label={t.filters.lang}>
+        <option value="">{t.filters.allLangs}</option>
+        {contentLangs.map((v) => <option value={v}>{langNames.of(v)}</option>)}
+      </select>
+    </div>
+    <fieldset>
+      <legend>{t.filters.format}</legend>
+      {
+        data.legende.formats.map((v) => (
+          <label class="chip"><input type="checkbox" name="format" value={v} /><span>{L(v)}</span></label>
+        ))
+      }
+    </fieldset>
+    <fieldset>
+      <legend>{t.filters.theme}</legend>
+      {
+        data.legende.thematiques_proposees
+          .filter((x) => x !== 'a_determiner')
+          .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span>{L(v)}</span></label>)
+      }
+    </fieldset>
+    <div class="row">
+      <label><input type="checkbox" id="cagnotte" /> {t.filters.withFunding}</label>
+      <label><input type="checkbox" id="verified" /> {t.filters.verifiedOnly}</label>
+      <button type="button" id="reset">{t.filters.reset}</button>
+    </div>
+  </form>
+
+  <p id="count" aria-live="polite"></p>
+
+  <main id="list">
+    {
+      entries.map((e) => {
+        const hasFunding = !!e.cagnotte.url;
+        const text = desc(e);
+        return (
+          <article
+            class="card"
+            id={e.id}
+            data-name={e.nom.toLowerCase()}
+            data-type={e.type}
+            data-portee={e.portee ?? ''}
+            data-theme={e.thematique.join(' ')}
+            data-format={e.formats.join(' ')}
+            data-langue={e.langues.join(' ')}
+            data-lieux={JSON.stringify(e.lieux)}
+            data-cagnotte={hasFunding ? '1' : '0'}
+            data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
+          >
+            <div class="head">
+              <h2>{e.nom}</h2>
+              <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
+            </div>
+            <p class="meta">
+              {L(e.type)}
+              {e.portee && <> · {L(e.portee)}</>}
+              {e.lieux.length > 0 && <> · {e.lieux.map((l) => l.nom).join(', ')}</>}
+              {e.langues.length > 0 && <> · {e.langues.map((l) => l.toUpperCase()).join('/')}</>}
+            </p>
+            {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
+            <ul class="tags">
+              {e.thematique.filter((x) => x !== 'a_determiner').map((x) => <li>{L(x)}</li>)}
+              {e.formats.map((x) => <li class="alt">{L(x)}</li>)}
+            </ul>
+            <div class="links">
+              {links(e).map((l) => (
+                <a href={l.href} rel="noopener noreferrer nofollow" target="_blank">{l.label}</a>
+              ))}
+              {hasFunding ? (
+                <a class="donate" href={e.cagnotte.url ?? ''} rel="noopener noreferrer nofollow" target="_blank">
+                  {t.donate}{e.cagnotte.plateforme ? ` (${e.cagnotte.plateforme})` : ''}
+                </a>
+              ) : (
+                <span class="nodonate">{t.noFunding}</span>
+              )}
+            </div>
+          </article>
+        );
+      })
+    }
+  </main>
+
+  <footer>
+    <p>
+      {fmt(t.footer, { date: data.derniere_mise_a_jour })}
+      <a href={`${base}${pathFor('about', lang)}`}>{t.nav.about}</a>
+    </p>
+  </footer>
+
+  <script type="application/json" id="i18n" set:html={JSON.stringify(clientStrings)} />
+
+  <script>
+    import L from 'leaflet';
+
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const S = JSON.parse(document.getElementById('i18n')!.textContent ?? '{}') as Record<string, string>;
+    const f = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
+    const cards = [...document.querySelectorAll<HTMLElement>('.card')];
+    const checked = (name: string) =>
+      [...document.querySelectorAll<HTMLInputElement>(`input[name=${name}]:checked`)].map((i) => i.value);
+    const css = (v: string) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+    type Lieu = { nom: string; lat: number; lon: number };
+    const lieuxOf = (c: HTMLElement) => JSON.parse(c.dataset.lieux ?? '[]') as Lieu[];
+
+    const map = L.map('map', { worldCopyJump: true, minZoom: 1, maxZoom: 9, attributionControl: false, zoomSnap: 0.5 }).setView([30, 10], 2);
+    map.getContainer().style.background = css('--sea');
+    const markers = L.layerGroup().addTo(map);
+
+    const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+    fetch(`${base}/world.geojson`)
+      .then((r) => r.json())
+      .then((g) =>
+        L.geoJSON(g, {
+          style: { color: css('--line'), weight: 0.6, fillColor: css('--land'), fillOpacity: 1 },
+          interactive: false,
+        })
+          .addTo(map)
+          .bringToBack(),
+      )
+      .catch(() => ($('mapinfo').textContent = S.mapUnavailable));
+
+    function drawMarkers(visible: Set<HTMLElement>) {
+      markers.clearLayers();
+      const byPos = new Map<string, { lat: number; lon: number; nom: string; cards: HTMLElement[] }>();
+      for (const c of cards) {
+        if (!visible.has(c)) continue;
+        for (const l of lieuxOf(c)) {
+          const k = `${l.lat},${l.lon}`;
+          if (!byPos.has(k)) byPos.set(k, { lat: l.lat, lon: l.lon, nom: l.nom, cards: [] });
+          byPos.get(k)!.cards.push(c);
+        }
+      }
+      for (const g of byPos.values()) {
+        const box = document.createElement('div');
+        const h = document.createElement('strong');
+        h.textContent = g.nom;
+        box.append(h);
+        const ul = document.createElement('ul');
+        ul.className = 'pop';
+        for (const c of g.cards) {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = `#${c.id}`;
+          a.textContent = c.querySelector('h2')!.textContent;
+          a.addEventListener('click', () => {
+            c.classList.add('flash');
+            setTimeout(() => c.classList.remove('flash'), 1500);
+          });
+          li.append(a);
+          ul.append(li);
+        }
+        box.append(ul);
+        L.circleMarker([g.lat, g.lon], {
+          radius: 6 + Math.min(g.cards.length, 6),
+          color: '#fff',
+          weight: 1.5,
+          fillColor: css('--accent'),
+          fillOpacity: 0.9,
+        })
+          .bindPopup(box)
+          .addTo(markers);
+      }
+      const located = [...visible].filter((c) => lieuxOf(c).length).length;
+      $('mapinfo').textContent = f(S.mapInfo, { located, total: visible.size });
+    }
+
+    function apply() {
+      const q = $('q').value.trim().toLowerCase();
+      const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
+      const themes = checked('theme'), formats = checked('format');
+      const cag = $('cagnotte').checked, ver = $('verified').checked;
+      const visible = new Set<HTMLElement>();
+      for (const c of cards) {
+        const d = c.dataset;
+        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' ');
+        const ok =
+          (!q || d.name!.includes(q)) &&
+          (!type || d.type === type) &&
+          (!portee || d.portee === portee) &&
+          (!langue || la.includes(langue)) &&
+          (!themes.length || themes.some((x) => th.includes(x))) &&
+          (!formats.length || formats.some((x) => fo.includes(x))) &&
+          (!cag || d.cagnotte === '1') &&
+          (!ver || d.verified === '1');
+        c.hidden = !ok;
+        if (ok) visible.add(c);
+      }
+      $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
+      drawMarkers(visible);
+    }
+
+    $('filters').addEventListener('input', apply);
+    $('filters').addEventListener('submit', (e) => e.preventDefault());
+    $('reset').addEventListener('click', () => {
+      ($('filters') as unknown as HTMLFormElement).reset();
+      apply();
+    });
+    apply();
+  </script>
+</Base>

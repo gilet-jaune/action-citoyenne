@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import { pathFor, getUi, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = getUi(lang);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Base
+  lang={lang}
+  page="about"
+  title={`${t.aboutTitle} · ${t.siteName}`}
+  description={t.aboutDescription}
+  ogType="article"
+>
+  <Header lang={lang} page="about" />
+  <header>
+    <h1>{t.aboutTitle}</h1>
+  </header>
+  <main class="prose">
+    {
+      t.about.map((s) => (
+        <>
+          {s.h && <h2>{s.h}</h2>}
+          {s.p?.map((x) => <p>{x}</p>)}
+          {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
+        </>
+      ))
+    }
+  </main>
+  <footer>
+    <p><a href={`${base}${pathFor('home', lang)}`}>{t.nav.back}</a></p>
+  </footer>
+</Base>

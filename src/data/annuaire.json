@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "derniere_mise_a_jour": "2026-11-27",
   "legende": {
     "statut_verification": [
@@ -47,7 +47,9 @@
       "live",
       "newsletter"
     ],
-    "lieux": "Lieux d'action : [{ \"nom\": \"Paris\", \"pays\": \"France\", \"lat\": 48.86, \"lon\": 2.35 }]. Précision max 2 décimales (ville/région, jamais une adresse)."
+    "lieux": "Lieux d'action : [{ \"nom\": \"Paris\", \"pays\": \"France\", \"lat\": 48.86, \"lon\": 2.35 }]. Précision max 2 décimales (ville/région, jamais une adresse).",
+    "langues": "Codes ISO 639-1 des langues de publication, ex. [\"fr\",\"en\"]. [] = inconnu.",
+    "description": "Texte court facultatif par langue : { \"fr\": \"…\", \"en\": \"…\" }. Pas de contenu promotionnel."
   },
   "entrees": [
     {
@@ -65,9 +67,15 @@
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "instagram": null,
-        "site": null,
-        "youtube": null
+        "site": "https://www.blast-info.fr",
+        "youtube": "https://www.youtube.com/channel/UC__xRB5L4toU9yYawt_lIKg",
+        "instagram": "https://www.instagram.com/blastofficiel/",
+        "facebook": "https://www.facebook.com/blastofficiel/",
+        "bluesky": "https://bsky.app/profile/blast-info.fr",
+        "mastodon": null,
+        "x": "https://x.com/blast_france",
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -78,11 +86,18 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner."
+        "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
       "source_signalement": "mention orale",
       "formats": [],
-      "lieux": []
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "pike",
@@ -99,9 +114,15 @@
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "instagram": "https://www.instagram.com/pikefr",
         "site": null,
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/pikefr",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -116,7 +137,12 @@
       },
       "source_signalement": "mention orale",
       "formats": [],
-      "lieux": []
+      "lieux": [],
+      "langues": [],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "glupatate",
@@ -133,9 +159,15 @@
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "instagram": "https://www.instagram.com/glupatate",
         "site": null,
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/glupatate",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -150,7 +182,12 @@
       },
       "source_signalement": "mention orale",
       "formats": [],
-      "lieux": []
+      "lieux": [],
+      "langues": [],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "mediapart",
@@ -168,9 +205,15 @@
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "instagram": null,
         "site": "https://www.mediapart.fr",
-        "youtube": null
+        "youtube": null,
+        "instagram": null,
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -194,7 +237,14 @@
           "lat": 48.86,
           "lon": 2.35
         }
-      ]
+      ],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "cerveaux_non_disponibles",
@@ -211,9 +261,15 @@
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "instagram": "https://www.instagram.com/cerveaux_non_disponibles",
         "site": null,
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/cerveaux_non_disponibles",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -228,7 +284,12 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "formats": [],
-      "lieux": []
+      "lieux": [],
+      "langues": [],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "mediacites",
@@ -275,9 +336,15 @@
         }
       ],
       "reseaux": {
-        "instagram": "https://www.instagram.com/mediacitesinvestigation/",
         "site": "https://www.mediacites.fr",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/mediacitesinvestigation/",
+        "facebook": "https://www.facebook.com/mediacites/",
+        "bluesky": "https://bsky.app/profile/mediacites.fr",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/mediacit%C3%A9s/",
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -288,9 +355,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider."
+        "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "next",
@@ -311,9 +385,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": null,
         "site": "https://next.ink",
-        "youtube": null
+        "youtube": null,
+        "instagram": null,
+        "facebook": "https://www.facebook.com/NextINpact/",
+        "bluesky": "https://bsky.app/profile/next.ink",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/nextinpact/",
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -324,9 +404,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "politis",
@@ -348,9 +435,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": null,
         "site": "https://www.politis.fr",
-        "youtube": null
+        "youtube": "https://www.youtube.com/user/Politisvideos",
+        "instagram": "https://www.instagram.com/politis_fr/",
+        "facebook": "https://www.facebook.com/Politismag/",
+        "bluesky": "https://bsky.app/profile/politis.fr",
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -361,9 +454,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre. Site vérifié. YouTube et Instagram non ajoutés : liens non confirmés sur la page. À compléter."
+        "notes": "Membre de La Presse Libre. Site vérifié. À compléter. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "rue89_strasbourg",
@@ -391,9 +491,15 @@
         }
       ],
       "reseaux": {
-        "instagram": "https://www.instagram.com/rue89strasbourg/",
         "site": "https://www.rue89strasbourg.com",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/rue89strasbourg/",
+        "facebook": "https://www.facebook.com/Rue89Strasbourg",
+        "bluesky": "https://bsky.app/profile/rue89strasbourg.com",
+        "mastodon": null,
+        "x": "https://twitter.com/rue89strasbourg",
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -404,9 +510,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "rue89_lyon",
@@ -434,9 +547,15 @@
         }
       ],
       "reseaux": {
-        "instagram": "https://www.instagram.com/rue89lyon/",
         "site": "https://www.rue89lyon.fr",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/rue89lyon/",
+        "facebook": "https://www.facebook.com/Rue89Lyon",
+        "bluesky": "https://bsky.app/profile/rue89lyon.fr",
+        "mastodon": null,
+        "x": "https://twitter.com/Rue89Lyon",
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -447,9 +566,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "rue89_bordeaux",
@@ -477,9 +603,15 @@
         }
       ],
       "reseaux": {
-        "instagram": "https://www.instagram.com/rue89_bordeaux/",
         "site": "https://rue89bordeaux.com",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/rue89_bordeaux/",
+        "facebook": "https://www.facebook.com/Rue89Bordeaux",
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://twitter.com/Rue89Bordeaux",
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -490,9 +622,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "arret_sur_images",
@@ -515,9 +654,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": "https://www.instagram.com/arretsurimages_net/",
         "site": "https://www.arretsurimages.net",
-        "youtube": "https://www.youtube.com/arretsurimagesmedia"
+        "youtube": "https://www.youtube.com/arretsurimagesmedia",
+        "instagram": "https://www.instagram.com/arretsurimages_net/",
+        "facebook": "https://www.facebook.com/arretsurimages.net/",
+        "bluesky": "https://bsky.app/profile/arretsurimages.net",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/arretsurimages",
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -528,9 +673,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "reflets",
@@ -552,9 +704,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": "https://www.instagram.com/reflets.info/",
         "site": "https://reflets.info",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/reflets.info/",
+        "facebook": "https://www.facebook.com/RefletsInfo/",
+        "bluesky": "https://bsky.app/profile/reflets.info",
+        "mastodon": "https://mastodon.social/@reflets",
+        "x": "https://twitter.com/_reflets_",
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -565,9 +723,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "la_deferlante",
@@ -589,9 +754,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": null,
         "site": "https://revueladeferlante.fr",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://www.instagram.com/ladeferlanterevue/",
+        "facebook": "https://www.facebook.com/LaDeferlanteRevue/",
+        "bluesky": "https://bsky.app/profile/ladeferlante.bsky.social",
+        "mastodon": "https://mastodon.social/@ladeferlante",
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -602,9 +773,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre. Site vérifié ; réseaux non relevés (page tronquée à la vérification). Thématiques à valider."
+        "notes": "Membre de La Presse Libre. Site vérifié ; réseaux non relevés (page tronquée à la vérification). Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "marsactu",
@@ -633,9 +811,15 @@
         }
       ],
       "reseaux": {
-        "instagram": "https://instagram.com/Marsactu",
         "site": "https://marsactu.fr",
-        "youtube": null
+        "youtube": null,
+        "instagram": "https://instagram.com/Marsactu",
+        "facebook": "https://www.facebook.com/Marsactu",
+        "bluesky": "https://bsky.app/profile/marsactu.fr",
+        "mastodon": null,
+        "x": null,
+        "linkedin": "https://www.linkedin.com/company/marsactu",
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -646,9 +830,16 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé)."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     },
     {
       "id": "le_poulpe",
@@ -669,9 +860,15 @@
       "categorisation_a_valider": true,
       "lieux": [],
       "reseaux": {
-        "instagram": null,
         "site": null,
-        "youtube": null
+        "youtube": null,
+        "instagram": null,
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -684,7 +881,12 @@
         "verifie_par": null,
         "notes": "Membre de La Presse Libre. Domaine le-poulpe.info testé : ne résout pas. Adresse officielle à confirmer avant tout lien."
       },
-      "source_signalement": "membre de La Presse Libre"
+      "source_signalement": "membre de La Presse Libre",
+      "langues": [],
+      "description": {
+        "fr": null,
+        "en": null
+      }
     }
   ]
 }

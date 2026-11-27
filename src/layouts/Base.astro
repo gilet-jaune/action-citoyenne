@@ -1,0 +1,60 @@
+---
+import '../styles/global.css';
+import { LANGS, LANG_META, DEFAULT_LANG, pathFor, type Lang, type PageKey } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  page: PageKey;
+  title: string;
+  description: string;
+  jsonLd?: unknown;
+  ogType?: string;
+}
+const { lang, page, title, description, jsonLd, ogType = 'website' } = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const abs = (path: string) => (Astro.site ? new URL(`${base}${path}`, Astro.site).href : undefined);
+const canonical = abs(pathFor(page, lang));
+const ogImage = abs('/og.png');
+---
+
+<!doctype html>
+<html lang={lang} dir={LANG_META[lang].dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="referrer" content="no-referrer" />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {
+      LANGS.map(
+        (l) => abs(pathFor(page, l)) && <link rel="alternate" hreflang={l} href={abs(pathFor(page, l))} />,
+      )
+    }
+    {abs(pathFor(page, DEFAULT_LANG)) && <link rel="alternate" hreflang="x-default" href={abs(pathFor(page, DEFAULT_LANG))} />}
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    {Astro.site && <link rel="sitemap" href={`${base}/sitemap-index.xml`} />}
+    <meta name="theme-color" content="#b3261e" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content={LANG_META[lang].locale} />
+    {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LANG_META[l].locale} />)}
+    <meta property="og:site_name" content={title} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    {ogImage && <meta property="og:image:width" content="1200" />}
+    {ogImage && <meta property="og:image:height" content="630" />}
+    {ogImage && <meta property="og:image:alt" content={title} />}
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
