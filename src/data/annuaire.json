@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "derniere_mise_a_jour": "2026-11-27",
   "legende": {
     "statut_verification": [
@@ -33,11 +33,6 @@
       "justice",
       "droits_humains",
       "social",
-      "logement",
-      "sante",
-      "education",
-      "egalite_discriminations",
-      "solidarite_entraide",
       "economie",
       "environnement",
       "sciences",
@@ -73,7 +68,35 @@
       "rejoindre_groupe"
     ],
     "participer": "Façons de participer : [{ \"type\": \"adherer\", \"url\": \"https://…\" }]. Types : voir \"participation\".",
-    "alerte_juridique": "verification.alerte_juridique = true : la structure fait l'objet d'une procédure (dissolution, enquête…). Aucun lien de financement n'est alors affiché ni accepté."
+    "alerte_juridique": "verification.alerte_juridique = true : la structure fait l'objet d'une procédure (dissolution, enquête…). Aucun lien de financement n'est alors affiché ni accepté.",
+    "causes": [
+      "climat_environnement",
+      "droits_humains",
+      "antiracisme",
+      "feminisme_egalite",
+      "lgbtqi",
+      "justice_sociale",
+      "logement",
+      "migrations_exil",
+      "sante",
+      "education",
+      "handicap",
+      "animaux",
+      "paix",
+      "liberte_presse",
+      "droits_numeriques",
+      "solidarite_precarite",
+      "agriculture_alimentation",
+      "democratie_participation",
+      "travail_syndicalisme",
+      "territoires_ruralite",
+      "jeunesse",
+      "aines",
+      "culture_patrimoine",
+      "consommation",
+      "securite"
+    ],
+    "causes_note": "Causes que l'acteur affiche lui-même (bio, site, statuts). Ne jamais déduire une cause. Proposer un ajout au vocabulaire via une issue."
   },
   "entrees": [
     {
@@ -124,7 +147,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "pike",
@@ -178,7 +202,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "glupatate",
@@ -230,7 +255,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "mediapart",
@@ -290,7 +316,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "cerveaux_non_disponibles",
@@ -329,7 +356,7 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Nom confirmé. Bio : « luttes sociales, antiracistes et climatiques via des contenus indépendants et alternatifs » ; catégorie Instagram « média/presse ». Réseaux relevés sur le site officiel lié dans la bio. Aucune cagnotte repérée. Origine, portée, formats et lieux à identifier.",
+        "notes": "Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Nom confirmé. Bio : « luttes sociales, antiracistes et climatiques via des contenus indépendants et alternatifs » ; catégorie Instagram « média/presse ». Réseaux relevés sur le site officiel lié dans la bio. Aucune cagnotte repérée. Origine, portée, formats et lieux à identifier. Causes reprises de la bio Instagram : « luttes sociales, antiracistes et climatiques ».",
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
@@ -342,7 +369,12 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": [
+        "justice_sociale",
+        "antiracisme",
+        "climat_environnement"
+      ]
     },
     {
       "id": "mediacites",
@@ -420,7 +452,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "next",
@@ -472,7 +505,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "politis",
@@ -525,7 +559,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "rue89_strasbourg",
@@ -584,7 +619,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "rue89_lyon",
@@ -643,7 +679,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "rue89_bordeaux",
@@ -702,7 +739,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "arret_sur_images",
@@ -756,7 +794,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "reflets",
@@ -809,7 +848,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "la_deferlante",
@@ -862,7 +902,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "marsactu",
@@ -922,7 +963,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "le_poulpe",
@@ -972,7 +1014,8 @@
         "fr": null,
         "en": null
       },
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "mirisklv",
@@ -1025,7 +1068,8 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "mlb_picturr",
@@ -1085,7 +1129,8 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "svxd_mind",
@@ -1136,7 +1181,8 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "lephotographe_demetz",
@@ -1197,7 +1243,8 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "radar_france",
@@ -1252,7 +1299,8 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur",
-      "participer": []
+      "participer": [],
+      "causes": []
     },
     {
       "id": "solidarites_cusset",
@@ -1265,7 +1313,6 @@
       },
       "portee": "local",
       "thematique": [
-        "solidarite_entraide",
         "social"
       ],
       "formats": [],
@@ -1319,7 +1366,10 @@
         "notes": "Site fourni par l'utilisateur, consulté le 2026-11-27. Se présente comme un collectif d'habitant·es de Cusset et alentours, né au premier confinement (2020), activités auto-gérées et ouvertes à toutes et tous autour du lieu « l'Île Égalité » ; assemblée hebdomadaire le jeudi à 18h ; agenda public. Facebook et Instagram liés depuis la page d'accueil. Aucun lien de don repéré sur la page d'accueil. Adresse e-mail de contact du collectif non reprise. Statut juridique (association déclarée ou non) et financement à vérifier.",
         "alerte_juridique": false
       },
-      "source_signalement": "fourni par l'utilisateur"
+      "source_signalement": "fourni par l'utilisateur",
+      "causes": [
+        "solidarite_precarite"
+      ]
     }
   ]
 }

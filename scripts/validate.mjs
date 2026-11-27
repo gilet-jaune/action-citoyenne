@@ -60,6 +60,7 @@ for (const e of data.entrees) {
   inList(id, 'portee', e.portee, L.portee);
   for (const t of e.thematique ?? []) inList(id, 'thematique', t, L.thematiques_proposees);
   for (const t of e.formats ?? []) inList(id, 'formats', t, L.formats);
+  for (const t of e.causes ?? []) inList(id, 'causes', t, L.causes);
   for (const [i, l] of (e.lieux ?? []).entries()) {
     const w = `lieux[${i}]`;
     if (!l.nom?.trim()) err(id, `${w}: nom requis`);

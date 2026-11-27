@@ -70,6 +70,11 @@ body:
     attributes:
       label: Portée et lieu (local, régional, national… + ville/région)
   - type: input
+    id: causes
+    attributes:
+      label: Causes défendues (telles que l'acteur les affiche lui-même)
+      description: Reprenez les termes de sa bio ou de son site (climat, logement, droits humains, solidarité…). Ne rien déduire.
+  - type: input
     id: thematiques
     attributes:
       label: Thématiques

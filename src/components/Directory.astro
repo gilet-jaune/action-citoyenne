@@ -112,6 +112,14 @@ const clientStrings = {
       }
     </fieldset>
     <fieldset>
+      <legend>{t.filters.cause}</legend>
+      {
+        data.legende.causes.map((v) => (
+          <label class="chip"><input type="checkbox" name="cause" value={v} /><span>{L(v)}</span></label>
+        ))
+      }
+    </fieldset>
+    <fieldset>
       <legend>{t.filters.participate}</legend>
       {
         data.legende.participation.map((v) => (
@@ -143,6 +151,7 @@ const clientStrings = {
             data-portee={e.portee ?? ''}
             data-theme={e.thematique.join(' ')}
             data-format={e.formats.join(' ')}
+            data-cause={e.causes.join(' ')}
             data-participer={part(e).map((a) => a.type).join(' ')}
             data-langue={e.langues.join(' ')}
             data-lieux={JSON.stringify(e.lieux)}
@@ -162,6 +171,7 @@ const clientStrings = {
             {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
             <ul class="tags">
               {e.thematique.filter((x) => x !== 'a_determiner').map((x) => <li>{L(x)}</li>)}
+              {e.causes.map((x) => <li class="cause">{L(x)}</li>)}
               {e.formats.map((x) => <li class="alt">{L(x)}</li>)}
             </ul>
             <div class="links">
@@ -280,12 +290,12 @@ const clientStrings = {
     function apply() {
       const q = $('q').value.trim().toLowerCase();
       const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
-      const themes = checked('theme'), formats = checked('format'), parts = checked('participer');
+      const themes = checked('theme'), formats = checked('format'), parts = checked('participer'), causes = checked('cause');
       const cag = $('cagnotte').checked, ver = $('verified').checked;
       const visible = new Set<HTMLElement>();
       for (const c of cards) {
         const d = c.dataset;
-        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' '), pa = (d.participer ?? '').split(' ');
+        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' '), pa = (d.participer ?? '').split(' '), ca = (d.cause ?? '').split(' ');
         const ok =
           (!q || d.name!.includes(q)) &&
           (!type || d.type === type) &&
@@ -293,6 +303,7 @@ const clientStrings = {
           (!langue || la.includes(langue)) &&
           (!themes.length || themes.some((x) => th.includes(x))) &&
           (!formats.length || formats.some((x) => fo.includes(x))) &&
+          (!causes.length || causes.some((x) => ca.includes(x))) &&
           (!parts.length || parts.some((x) => pa.includes(x))) &&
           (!cag || d.cagnotte === '1') &&
           (!ver || d.verified === '1');
