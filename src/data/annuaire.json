@@ -1432,6 +1432,73 @@
         "alerte_juridique": false
       },
       "source_signalement": "fourni par l'utilisateur"
+    },
+    {
+      "id": "extinction_rebellion_france",
+      "nom": "Extinction Rebellion France",
+      "type": "collectif_citoyen",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "environnement",
+        "manifestations"
+      ],
+      "formats": [],
+      "causes": [
+        "climat_environnement"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://extinctionrebellion.fr",
+        "youtube": null,
+        "instagram": "https://www.instagram.com/extinctionrebellionfrance",
+        "facebook": "https://facebook.com/xrfrance",
+        "bluesky": "https://bsky.app/profile/xrfrance.bsky.social",
+        "mastodon": null,
+        "x": "https://twitter.com/xrFrance",
+        "linkedin": "https://www.linkedin.com/company/extinction-rebellion-france",
+        "tiktok": "https://www.tiktok.com/@extinctionrebellionfr",
+        "threads": "https://www.threads.net/@extinctionrebellionfrance"
+      },
+      "cagnotte": {
+        "plateforme": "autre",
+        "url": "https://extinctionrebellion.fr/faire-un-don/",
+        "statut": "a_verifier"
+      },
+      "participer": [
+        {
+          "type": "rejoindre_groupe",
+          "url": "https://extinctionrebellion.fr/branches/"
+        },
+        {
+          "type": "evenement",
+          "url": "https://extinctionrebellion.fr/agenda/"
+        },
+        {
+          "type": "newsletter",
+          "url": "https://extinctionrebellion.fr/newsletter"
+        }
+      ],
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Site officiel consulté le 2026-11-27 : réseaux, page de don, groupes locaux, agenda et newsletters relevés sur extinctionrebellion.fr. Selon sa page de don, l'organisation « n'est financée que par les dons de particuliers » (déclaration non vérifiée ; politique financière à lire). Plateforme de paiement et structure juridique du destinataire (association ?) à vérifier. Contexte juridique (recherche presse du 2026-11-27, non exhaustive) : le mouvement pratique des actions de désobéissance civile et des militants font l'objet de poursuites individuelles (interpellations, procès) ; aucune procédure de dissolution du mouvement n'a été trouvée. À réexaminer avant passage en « vérifiée » ; passer alerte_juridique à true en cas de procédure visant la structure.",
+        "alerte_juridique": false
+      },
+      "source_signalement": "fourni par l'utilisateur"
     }
   ]
 }
