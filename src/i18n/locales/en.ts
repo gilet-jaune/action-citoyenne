@@ -150,6 +150,8 @@ export const en: DeepPartial<Translation> = {
     place: 'Place',
     localGroups: 'Local groups',
     partOf: 'Part of',
+    breadcrumb: 'Breadcrumb',
+    crumbHome: 'Directory',
     groupPage: 'Group page',
     verifyTitle: 'Verification',
     notVerified: "Not yet checked by a maintainer: the links come from the actor's own official pages but have not been checked one by one.",

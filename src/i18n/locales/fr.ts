@@ -152,6 +152,8 @@ export const fr = {
     place: 'Lieu',
     localGroups: 'Groupes locaux',
     partOf: 'Fait partie de',
+    breadcrumb: "Fil d'Ariane",
+    crumbHome: 'Annuaire',
     groupPage: 'Page du groupe',
     noDescription: '',
     verifyTitle: 'Vérification',

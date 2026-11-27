@@ -344,7 +344,6 @@ const clientStrings = {
           const box = document.createElement('div');
           const h = document.createElement('strong');
           h.textContent = g.nom;
-          box.append(h);
           const p = document.createElement('p');
           p.className = 'pop-p';
           const parent = document.createElement('a');
@@ -355,16 +354,19 @@ const clientStrings = {
             ev.preventDefault();
             openActor(c.id, parent);
           });
-          p.append(parent);
+          const crumb = document.createElement('p');
+          crumb.className = 'pop-crumb';
+          crumb.append(parent, ' › ', h);
+          box.append(crumb);
           if (g.url) {
             const ext = document.createElement('a');
             ext.href = g.url;
             ext.target = '_blank';
             ext.rel = 'noopener noreferrer';
             ext.textContent = S.groupPage;
-            p.append(' · ', ext);
+            p.append(ext);
           }
-          box.append(p);
+          if (p.childNodes.length) box.append(p);
           const extra: [string, string][] = [
             ...Object.entries(g.reseaux ?? {}).filter(([, u]) => !!u).map(([k, u]): [string, string] => [S.netLabels[k] ?? k, u as string]),
             ...(g.participer ?? []).map((x): [string, string] => [S.partLabels[x.type] ?? x.type, x.url]),

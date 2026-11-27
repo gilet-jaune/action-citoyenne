@@ -21,8 +21,25 @@ const description =
   (e.description as Record<string, string | null> | undefined)?.[lang] ??
   `${e.nom} : ${L(e.type)}${e.portee ? `, ${L(e.portee)}` : ''}. ${t.actor.seoTail}`;
 const links = NETWORKS.map(([k]) => (e.reseaux as Record<string, string | null>)[k]).filter(Boolean);
+const abs = (href: string) => (Astro.site ? new URL(href, Astro.site).href : undefined);
+const homeHref = `${base}${pathFor('home', lang)}`;
+const crumbs = [
+  { name: t.actor.crumbHome, href: homeHref },
+  ...(parent ? [{ name: parent.nom, href: parent.href }] : []),
+  { name: e.nom, href: undefined as string | undefined },
+];
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    ...(c.href && abs(c.href) && { item: abs(c.href) }),
+  })),
+};
 const person = e.type === 'journaliste_independant';
-const jsonLd = {
+const entityLd = {
   '@context': 'https://schema.org',
   '@type': person ? 'Person' : e.type === 'media_independant' ? 'NewsMediaOrganization' : 'Organization',
   name: e.nom,
@@ -30,12 +47,18 @@ const jsonLd = {
   sameAs: links,
   ...(e.langues.length && { knowsLanguage: e.langues }),
 };
+const jsonLd = [entityLd, breadcrumbLd];
 ---
 
 <Base lang={lang} page="actor" actorId={id} title={`${e.nom} · ${t.siteName}`} description={description} jsonLd={jsonLd} ogType="profile">
   <Header lang={lang} page="actor" actorId={id} />
   <main class="actor-page">
-    <p class="back"><a href={`${base}${pathFor('home', lang)}`}>{t.actor.back}</a></p>
+    <nav class="crumbs" aria-label={t.actor.breadcrumb}>
+      <ol>
+        {crumbs.slice(0, -1).map((c) => <li><a href={c.href}>{c.name}</a></li>)}
+        <li aria-current="page">{e.nom}</li>
+      </ol>
+    </nav>
     <ActorBody e={e} lang={lang} embeds={true} level={1} parent={parent} pageHref={`${base}${pathFor('actor', lang, id)}`} />
   </main>
 
