@@ -1,17 +1,22 @@
 ---
+import data from '../data/annuaire.json';
 import Directory from '../components/Directory.astro';
 import About from '../components/About.astro';
+import ActorPage from '../components/ActorPage.astro';
 import { LANGS, PAGES, pathFor, type Lang, type PageKey } from '../i18n';
 
-// Une page statique par (langue × page) ; la langue par défaut vit à la racine, les autres sous /<code>/.
+// Une page statique par (langue × page) et par (langue × acteur) ; la langue par défaut vit à la racine,
+// les autres sous /<code>/.
 export function getStaticPaths() {
-  return LANGS.flatMap((lang) =>
-    PAGES.map((page) => ({
-      params: { path: pathFor(page, lang).replace(/^\/|\/$/g, '') || undefined },
-      props: { lang, page },
-    })),
+  const strip = (p: string) => p.replace(/^\/|\/$/g, '') || undefined;
+  const pages = LANGS.flatMap((lang) => PAGES.map((page) => ({ params: { path: strip(pathFor(page, lang)) }, props: { lang, page, id: '' } })));
+  const actors = LANGS.flatMap((lang) =>
+    data.entrees
+      .filter((e) => e.verification.statut !== 'rejetee')
+      .map((e) => ({ params: { path: strip(pathFor('actor', lang, e.id)) }, props: { lang, page: 'actor' as PageKey, id: e.id } })),
   );
+  return [...pages, ...actors];
 }
-const { lang, page } = Astro.props as { lang: Lang; page: PageKey };
+const { lang, page, id } = Astro.props as { lang: Lang; page: PageKey; id: string };
 ---
-{page === 'home' ? <Directory lang={lang} /> : <About lang={lang} />}
+{page === 'home' ? <Directory lang={lang} /> : page === 'about' ? <About lang={lang} /> : <ActorPage lang={lang} id={id} />}

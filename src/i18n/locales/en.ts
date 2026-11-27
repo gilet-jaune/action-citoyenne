@@ -56,7 +56,7 @@ const enAbout: Section[] = [
   {
     h: 'Privacy',
     p: [
-      'The site sets no cookies, uses no trackers or analytics, keeps no visit history and loads no external service: the map is built into the site. Places of action are given at city or region level, never as a precise address. Only public accounts and websites are listed, with no personal contact data.',
+      'The site sets no cookies, uses no trackers or analytics, keeps no visit history and loads no external service by default: the map is built into the site. Actor pages can show content from social networks (YouTube, Instagram, Facebook, Bluesky), only if you click an explicit button; the network concerned may then set cookies. Places of action are given at city or region level, never as a precise address. Only public accounts and websites are listed, with no personal contact data.',
     ],
   },
   {
@@ -74,7 +74,7 @@ const enAbout: Section[] = [
 ];
 
 export const en: DeepPartial<Translation> = {
-  slugs: { home: '', about: 'about' },
+  slugs: { home: '', about: 'about', actor: 'actor' },
   siteName: 'Civic Action Directory',
   homeDescription:
     'Independent media, journalists, associations, NGOs and collectives: find them by place, topic, format and language, then follow them, take part and support them directly.',
@@ -138,6 +138,31 @@ export const en: DeepPartial<Translation> = {
         ],
       },
     ],
+  },
+  actor: {
+    details: 'Details',
+    fullPage: 'See the full page',
+    close: 'Close',
+    follow: 'Follow',
+    fund: 'Fund',
+    participate: 'Take part',
+    place: 'Place',
+    verifyTitle: 'Verification',
+    notVerified: "Not yet checked by a maintainer: the links come from the actor's own official pages but have not been checked one by one.",
+    verified: 'Checked by a maintainer.',
+    maintainerNotes: 'Maintainer notes (in French)',
+    officialIds: 'Official identifiers',
+    registryLink: 'See the official register',
+    checkBeforeDonate: 'Always make sure the link is official before donating.',
+    fundingNone: 'No funding link listed.',
+    contentTitle: 'Latest content',
+    embedNotice: 'This content comes from social networks. Nothing is loaded until you click: the network concerned may then set cookies and track you.',
+    load: 'Load content from {network}',
+    openOn: 'Open on {network}',
+    loadFailed: 'The content could not be loaded.',
+    noEmbeds: 'No embeddable content for this actor.',
+    seoTail: 'Links to follow, take part and support.',
+    back: '← Back to the directory',
   },
   aboutTitle: 'About',
   aboutDescription:

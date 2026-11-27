@@ -41,3 +41,7 @@ Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `
 - `npm run health` : vérifie les liens (site, YouTube, financement, participation) et, pour les entrées avec `siren`, le statut au registre officiel. Écrit `health-report.md` ; ne modifie aucune donnée.
 - `node scripts/lookup-ids.mjs [id…]` : propose des `siren` / `rna` depuis l'API ouverte Recherche d'entreprises, à valider à la main (jamais de données sur les dirigeants).
 - Le workflow `health.yml` lance le contrôle chaque lundi et met à jour une issue « Rapport de santé » si quelque chose est à examiner.
+- `node scripts/resolve-youtube.mjs` : retrouve l'identifiant de chaîne YouTube (UC…) des entrées dont le lien est un `@handle`, pour l'affichage des dernières vidéos (écrit `src/data/youtube-ids.json`). À relancer après l'ajout d'une chaîne ; jamais exécuté pendant le build.
+
+## Contenus de réseaux sociaux sur les pages des acteurs
+Les pages `/acteur/<id>/` proposent YouTube (dernières vidéos), Instagram, Facebook et Bluesky **uniquement après un clic** sur un bouton explicite : rien n'est chargé depuis ces réseaux avant. Ne jamais ajouter de script ni d'iframe qui se charge automatiquement.

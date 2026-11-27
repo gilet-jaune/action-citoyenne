@@ -1,0 +1,91 @@
+---
+import data from '../data/annuaire.json';
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import ActorBody from './ActorBody.astro';
+import { NETWORKS, pathFor, getUi, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+const { lang, id } = Astro.props;
+const t = getUi(lang);
+const e = data.entrees.find((x) => x.id === id)!;
+const L = (k: string) => t.labels[k] ?? k;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const description =
+  (e.description as Record<string, string | null> | undefined)?.[lang] ??
+  `${e.nom} : ${L(e.type)}${e.portee ? `, ${L(e.portee)}` : ''}. ${t.actor.seoTail}`;
+const links = NETWORKS.map(([k]) => (e.reseaux as Record<string, string | null>)[k]).filter(Boolean);
+const person = e.type === 'journaliste_independant';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': person ? 'Person' : e.type === 'media_independant' ? 'NewsMediaOrganization' : 'Organization',
+  name: e.nom,
+  ...(e.reseaux.site && { url: e.reseaux.site }),
+  sameAs: links,
+  ...(e.langues.length && { knowsLanguage: e.langues }),
+};
+---
+
+<Base lang={lang} page="actor" actorId={id} title={`${e.nom} · ${t.siteName}`} description={description} jsonLd={jsonLd} ogType="profile">
+  <Header lang={lang} page="actor" actorId={id} />
+  <main class="actor-page">
+    <p class="back"><a href={`${base}${pathFor('home', lang)}`}>{t.actor.back}</a></p>
+    <ActorBody e={e} lang={lang} embeds={true} level={1} pageHref={`${base}${pathFor('actor', lang, id)}`} />
+  </main>
+
+  <script>
+    // Contenus externes : rien n'est chargé avant un clic explicite.
+    document.querySelectorAll<HTMLElement>('.embed').forEach((box) => {
+      const btn = box.querySelector<HTMLButtonElement>('.embed-load');
+      const ph = box.querySelector<HTMLElement>('.embed-ph');
+      if (!btn || !ph) return;
+      btn.addEventListener('click', async () => {
+        const { kind, src = '', title = '', failed = '' } = box.dataset;
+        if (kind === 'bluesky') {
+          btn.disabled = true;
+          try {
+            const url = `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=${encodeURIComponent(src)}&limit=6&filter=posts_no_replies`;
+            const res = await fetch(url, { referrerPolicy: 'no-referrer' });
+            if (!res.ok) throw new Error(String(res.status));
+            const { feed = [] } = await res.json();
+            const list = document.createElement('ol');
+            list.className = 'bsky-feed';
+            for (const { post } of feed) {
+              const li = document.createElement('li');
+              const p = document.createElement('p');
+              p.textContent = post?.record?.text ?? '';
+              const a = document.createElement('a');
+              a.href = `https://bsky.app/profile/${src}/post/${String(post?.uri ?? '').split('/').pop()}`;
+              a.rel = 'noopener noreferrer';
+              a.target = '_blank';
+              a.textContent = new Date(post?.record?.createdAt ?? Date.now()).toLocaleDateString(document.documentElement.lang);
+              li.append(p, a);
+              list.append(li);
+            }
+            ph.replaceWith(list);
+          } catch {
+            btn.disabled = false;
+            const msg = document.createElement('p');
+            msg.className = 'muted';
+            msg.textContent = failed;
+            ph.append(msg);
+          }
+          return;
+        }
+        const frame = document.createElement('iframe');
+        frame.src = src;
+        frame.title = title;
+        frame.loading = 'lazy';
+        frame.className = 'embed-frame';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allowFullscreen = true;
+        frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation');
+        ph.replaceWith(frame);
+      });
+    });
+  </script>
+</Base>

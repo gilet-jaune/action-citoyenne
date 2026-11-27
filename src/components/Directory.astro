@@ -4,6 +4,7 @@ import data from '../data/annuaire.json';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Resources from './Resources.astro';
+import ActorBody from './ActorBody.astro';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
 
 interface Props {
@@ -33,6 +34,17 @@ const desc = (e: (typeof entries)[number]) => {
 };
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const tagsOf = (e: (typeof entries)[number]) => {
+  const seen = new Set<string>();
+  const all: [string, string][] = [
+    ...e.thematique.filter((x) => x !== 'a_determiner').map((x): [string, string] => ['', x]),
+    ...e.metiers.map((x): [string, string] => ['metier', x]),
+    ...e.causes.map((x): [string, string] => ['cause', x]),
+    ...e.formats.map((x): [string, string] => ['alt', x]),
+  ];
+  return all.filter(([, x]) => !seen.has(x) && !!seen.add(x));
+};
+const actorHref = (id: string) => `${base}${pathFor('actor', lang, id)}`;
 const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
 
 const jsonLd = {
@@ -173,7 +185,7 @@ const clientStrings = {
             data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
           >
             <div class="head">
-              <h2>{e.nom}</h2>
+              <h2><a class="open" data-id={e.id} href={actorHref(e.id)}>{e.nom}</a></h2>
               <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
             </div>
             <p class="meta">
@@ -184,10 +196,7 @@ const clientStrings = {
             </p>
             {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
             <ul class="tags">
-              {e.thematique.filter((x) => x !== 'a_determiner').map((x) => <li>{L(x)}</li>)}
-              {e.metiers.map((x) => <li class="metier">{L(x)}</li>)}
-              {e.causes.map((x) => <li class="cause">{L(x)}</li>)}
-              {e.formats.map((x) => <li class="alt">{L(x)}</li>)}
+              {tagsOf(e).map(([c, x]) => <li class={c}>{L(x)}</li>)}
             </ul>
             <div class="links">
               {links(e).map((l) => (
@@ -195,7 +204,7 @@ const clientStrings = {
               ))}
               {hasFunding ? (
                 <a class="donate" href={e.cagnotte.url ?? ''} rel="noopener noreferrer nofollow" target="_blank">
-                  {t.donate}{e.cagnotte.plateforme ? ` (${e.cagnotte.plateforme})` : ''}
+                  {t.donate}{e.cagnotte.plateforme && e.cagnotte.plateforme !== 'autre' ? ` (${e.cagnotte.plateforme})` : ''}
                 </a>
               ) : (
                 <span class="nodonate">{legal ? t.legalAlert : t.noFunding}</span>
@@ -209,11 +218,24 @@ const clientStrings = {
                 ))}
               </div>
             )}
+            <p class="more"><a class="open" data-id={e.id} href={actorHref(e.id)}>{t.actor.details} →</a></p>
           </article>
         );
       })
     }
   </main>
+
+  <dialog id="actor-dialog" aria-label={t.actor.details}>
+    <button type="button" class="dlg-close" aria-label={t.actor.close}>×</button>
+    <div id="actor-dialog-body"></div>
+  </dialog>
+  {
+    entries.map((e) => (
+      <template id={`tpl-${e.id}`}>
+        <ActorBody e={e} lang={lang} pageHref={actorHref(e.id)} />
+      </template>
+    ))
+  }
 
   <Resources lang={lang} />
 
@@ -280,11 +302,12 @@ const clientStrings = {
         for (const c of g.cards) {
           const li = document.createElement('li');
           const a = document.createElement('a');
-          a.href = `#${c.id}`;
+          a.href = (c.querySelector('a.open') as HTMLAnchorElement).href;
           a.textContent = c.querySelector('h2')!.textContent;
-          a.addEventListener('click', () => {
-            c.classList.add('flash');
-            setTimeout(() => c.classList.remove('flash'), 1500);
+          a.addEventListener('click', (ev) => {
+            if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+            ev.preventDefault();
+            openActor(c.id, a);
           });
           li.append(a);
           ul.append(li);
@@ -339,6 +362,36 @@ const clientStrings = {
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
       drawMarkers(visible);
     }
+
+    // Boîte de dialogue « aperçu » : clone la fiche pré-rendue (<template>), ouvre au clavier comme à la souris,
+    // adresse partageable (#id). Sans JavaScript, les liens mènent à la page complète de l'acteur.
+    const dlg = document.getElementById('actor-dialog') as HTMLDialogElement;
+    const dlgBody = document.getElementById('actor-dialog-body') as HTMLElement;
+    let lastFocus: HTMLElement | null = null;
+    function openActor(id: string, from?: HTMLElement) {
+      const tpl = document.getElementById(`tpl-${id}`) as HTMLTemplateElement | null;
+      if (!tpl) return;
+      dlgBody.replaceChildren(tpl.content.cloneNode(true));
+      lastFocus = from ?? null;
+      if (!dlg.open) dlg.showModal();
+      history.replaceState(null, '', `#${id}`);
+      dlgBody.querySelector<HTMLElement>('.actor-name')?.focus();
+    }
+    dlg.addEventListener('close', () => {
+      history.replaceState(null, '', location.pathname + location.search);
+      lastFocus?.focus();
+    });
+    dlg.addEventListener('click', (ev) => {
+      if (ev.target === dlg) dlg.close();
+    });
+    dlg.querySelector('.dlg-close')!.addEventListener('click', () => dlg.close());
+    document.addEventListener('click', (ev) => {
+      const a = (ev.target as HTMLElement).closest('a.open') as HTMLAnchorElement | null;
+      if (!a || ev.defaultPrevented || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return;
+      ev.preventDefault();
+      openActor(a.dataset.id!, a);
+    });
+    if (location.hash.length > 1) openActor(decodeURIComponent(location.hash.slice(1)));
 
     $('filters').addEventListener('input', apply);
     $('filters').addEventListener('submit', (e) => e.preventDefault());

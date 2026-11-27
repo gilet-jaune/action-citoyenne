@@ -1,0 +1,167 @@
+---
+// Fiche détaillée d'un acteur. Utilisée par la boîte de dialogue (embeds=false) et par la page dédiée (embeds=true).
+import Icon from './Icon.astro';
+import youtubeIds from '../data/youtube-ids.json';
+import { NETWORKS, getUi, fmt, type Lang } from '../i18n';
+
+interface Props {
+  e: any;
+  lang: Lang;
+  pageHref: string;
+  embeds?: boolean;
+  level?: 1 | 2;
+}
+const { e, lang, pageHref, embeds = false, level = 2 } = Astro.props;
+const t = getUi(lang);
+const A = t.actor;
+const L = (k: string) => t.labels[k] ?? k;
+const H = level === 1 ? 'h1' : 'h2';
+
+const follow = NETWORKS.map(([k, label]) => ({ k, label, href: (e.reseaux as Record<string, string | null>)[k] })).filter((x) => x.href);
+const legal = !!e.verification.alerte_juridique;
+const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
+const text = e.description?.[lang] ?? e.description?.fr ?? null;
+const part = (e.participer ?? []) as { type: string; url: string }[];
+const places = (e.lieux ?? []) as { nom: string }[];
+const rawTags = [
+  ...e.metiers.map((x: string) => ['metier', x]),
+  ...e.causes.map((x: string) => ['cause', x]),
+  ...e.thematique.filter((x: string) => x !== 'a_determiner').map((x: string) => ['', x]),
+  ...e.formats.map((x: string) => ['alt', x]),
+];
+
+const seenTag = new Set<string>();
+const tagList = rawTags.filter(([, x]) => !seenTag.has(x) && !!seenTag.add(x));
+
+// Contenus intégrables sans clé d'API (chargés seulement après un clic).
+const seg = (u: string | null, i: number) => {
+  try {
+    return new URL(u as string).pathname.split('/').filter(Boolean)[i] ?? null;
+  } catch {
+    return null;
+  }
+};
+const ytId = (youtubeIds as Record<string, string>)[e.id];
+const ig = e.reseaux.instagram ? seg(e.reseaux.instagram, 0) : null;
+const bs = e.reseaux.bluesky ? seg(e.reseaux.bluesky, 1) : null;
+const fb = e.reseaux.facebook as string | null;
+const items = [
+  ytId && { kind: 'youtube', network: 'YouTube', src: `https://www.youtube-nocookie.com/embed/videoseries?list=UU${ytId.slice(2)}`, open: e.reseaux.youtube },
+  ig && { kind: 'instagram', network: 'Instagram', src: `https://www.instagram.com/${ig}/embed`, open: e.reseaux.instagram },
+  fb && {
+    kind: 'facebook',
+    network: 'Facebook',
+    src: `https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(fb)}&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false`,
+    open: fb,
+  },
+  bs && { kind: 'bluesky', network: 'Bluesky', src: bs, open: e.reseaux.bluesky },
+].filter(Boolean) as { kind: string; network: string; src: string; open: string }[];
+---
+
+<article class="actor" data-id={e.id}>
+  <header class="actor-head">
+    <H class="actor-name" tabindex="-1">{e.nom}</H>
+    <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
+  </header>
+  <p class="meta">
+    {L(e.type)}
+    {e.portee && <> · {L(e.portee)}</>}
+    {places.length > 0 && <> · {A.place} : {places.map((l) => l.nom).join(', ')}</>}
+    {e.langues.length > 0 && <> · {e.langues.map((l: string) => l.toUpperCase()).join('/')}</>}
+  </p>
+  {tagList.length > 0 && <ul class="tags">{tagList.map(([c, x]) => <li class={c}>{L(x)}</li>)}</ul>}
+  {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
+
+  <section>
+    <h3>{A.follow}</h3>
+    <ul class="netlist">
+      {
+        follow.map((x) => (
+          <li>
+            <a class="net" href={x.href as string} rel="noopener noreferrer nofollow" target="_blank">
+              <Icon name={x.k} /> <span>{x.label}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section>
+    <h3>{A.fund}</h3>
+    {
+      funding ? (
+        <>
+          <a class="donate" href={funding.url} rel="noopener noreferrer nofollow" target="_blank">
+            {t.donate}{funding.plateforme && funding.plateforme !== 'autre' ? ` (${funding.plateforme})` : ''}
+          </a>
+          <p class="hint">{A.checkBeforeDonate}</p>
+        </>
+      ) : (
+        <p class="muted">{legal ? t.legalAlert : A.fundingNone}</p>
+      )
+    }
+  </section>
+
+  {
+    part.length > 0 && (
+      <section>
+        <h3>{A.participate}</h3>
+        <ul class="netlist">
+          {part.map((a) => <li><a class="net" href={a.url} rel="noopener noreferrer nofollow" target="_blank"><span>{L(a.type)}</span></a></li>)}
+        </ul>
+      </section>
+    )
+  }
+
+  <section>
+    <h3>{A.verifyTitle}</h3>
+    <p>{e.verification.statut === 'verifiee' ? A.verified : A.notVerified}</p>
+    {
+      (e.siren || e.rna) && (
+        <p class="muted">
+          {A.officialIds} :
+          {e.siren && <> SIREN {e.siren}</>}
+          {e.rna && <> · RNA {e.rna}</>}
+          {e.siren && (
+            <> · <a href={`https://annuaire-entreprises.data.gouv.fr/entreprise/${e.siren}`} rel="noopener noreferrer" target="_blank">{A.registryLink}</a></>
+          )}
+        </p>
+      )
+    }
+    {
+      e.verification.notes && (
+        <details>
+          <summary>{A.maintainerNotes}</summary>
+          <p lang="fr">{e.verification.notes}</p>
+        </details>
+      )
+    }
+  </section>
+
+  {
+    embeds ? (
+      <section class="embeds">
+        <h3>{A.contentTitle}</h3>
+        <p class="hint">{A.embedNotice}</p>
+        {
+          items.length ? (
+            items.map((it) => (
+              <div class="embed" data-kind={it.kind} data-src={it.src} data-title={`${it.network} — ${e.nom}`} data-failed={A.loadFailed} data-open={fmt(A.openOn, { network: it.network })} data-href={it.open}>
+                <div class="embed-ph">
+                  <strong>{it.network}</strong>
+                  <button type="button" class="embed-load">{fmt(A.load, { network: it.network })}</button>
+                  <a href={it.open} rel="noopener noreferrer" target="_blank">{fmt(A.openOn, { network: it.network })}</a>
+                </div>
+              </div>
+            ))
+          ) : (
+            <p class="muted">{A.noEmbeds}</p>
+          )
+        }
+      </section>
+    ) : (
+      <p class="fullpage"><a href={pageHref}>{A.fullPage} →</a></p>
+    )
+  }
+</article>

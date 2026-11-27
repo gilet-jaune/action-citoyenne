@@ -55,7 +55,7 @@ const frAbout: Section[] = [
   {
     h: 'Respect de la vie privée',
     p: [
-      "Le site ne dépose aucun cookie, n'utilise aucun traceur ni outil d'analyse, ne conserve aucun historique de visite et ne charge aucun service externe : la carte est intégrée au site. Les lieux d'action sont indiqués à l'échelle d'une ville ou d'une région, jamais d'une adresse précise. Seuls des comptes et sites publics sont référencés, sans données personnelles de contact.",
+      "Le site ne dépose aucun cookie, n'utilise aucun traceur ni outil d'analyse, ne conserve aucun historique de visite et ne charge aucun service externe par défaut : la carte est intégrée au site. Les pages des acteurs peuvent afficher des contenus de réseaux sociaux (YouTube, Instagram, Facebook, Bluesky), uniquement si vous cliquez sur un bouton explicite ; le réseau concerné peut alors déposer des cookies. Les lieux d'action sont indiqués à l'échelle d'une ville ou d'une région, jamais d'une adresse précise. Seuls des comptes et sites publics sont référencés, sans données personnelles de contact.",
     ],
   },
   {
@@ -74,7 +74,7 @@ const frAbout: Section[] = [
 
 /** Langue de référence : toutes les clés sont obligatoires ici. Les autres langues peuvent être partielles. */
 export const fr = {
-  slugs: { home: '', about: 'a-propos' },
+  slugs: { home: '', about: 'a-propos', actor: 'acteur' },
   siteName: "Annuaire de l'action citoyenne",
   homeDescription:
     "Médias indépendants, journalistes, associations, ONG et collectifs : trouvez-les par lieu, thématique, format et langue, puis suivez-les, participez et soutenez-les directement.",
@@ -140,6 +140,32 @@ export const fr = {
         ],
       },
     ],
+  },
+  actor: {
+    details: 'Détails',
+    fullPage: 'Voir la page complète',
+    close: 'Fermer',
+    follow: 'Suivre',
+    fund: 'Financer',
+    participate: 'Participer',
+    place: 'Lieu',
+    noDescription: '',
+    verifyTitle: 'Vérification',
+    notVerified: "Pas encore vérifié par un mainteneur : les liens sont repris des pages officielles de l'acteur mais n'ont pas été contrôlés un par un.",
+    verified: 'Vérifié par un mainteneur.',
+    maintainerNotes: 'Notes du mainteneur',
+    officialIds: 'Identifiants officiels',
+    registryLink: 'Voir au registre officiel',
+    checkBeforeDonate: 'Vérifiez toujours que le lien est officiel avant de donner.',
+    fundingNone: 'Aucun lien de financement référencé.',
+    contentTitle: 'Derniers contenus',
+    embedNotice: "Ces contenus viennent de réseaux sociaux. Rien n'est chargé tant que vous ne cliquez pas : le réseau concerné peut alors déposer des cookies et vous suivre.",
+    load: 'Charger le contenu de {network}',
+    openOn: 'Ouvrir sur {network}',
+    loadFailed: "Le contenu n'a pas pu être chargé.",
+    noEmbeds: 'Aucun contenu intégrable pour cet acteur.',
+    seoTail: 'Liens pour le suivre, participer et le soutenir.',
+    back: "← Retour à l'annuaire",
   },
   aboutTitle: 'À propos',
   aboutDescription:

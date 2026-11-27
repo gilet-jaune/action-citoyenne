@@ -1,0 +1,39 @@
+---
+// Icônes de réseaux : tracés SVG issus du paquet « simple-icons » (licence CC0), intégrés au build.
+// Aucune icône n'est chargée depuis un serveur externe. Toujours décoratives (le libellé texte reste affiché).
+import * as si from 'simple-icons';
+
+interface Props {
+  name: string;
+  size?: number;
+}
+const { name, size = 18 } = Astro.props;
+const icons: Record<string, { path: string } | undefined> = {
+  facebook: si.siFacebook,
+  instagram: si.siInstagram,
+  youtube: si.siYoutube,
+  bluesky: si.siBluesky,
+  mastodon: si.siMastodon,
+  x: si.siX,
+  tiktok: si.siTiktok,
+  threads: si.siThreads,
+};
+const icon = icons[name];
+---
+
+{
+  icon ? (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" aria-hidden="true" focusable="false">
+      <path d={icon.path} />
+    </svg>
+  ) : name === 'site' ? (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" />
+    </svg>
+  ) : (
+    <span class="ico-text" aria-hidden="true" style={`width:${size}px;height:${size}px`}>
+      {name === 'linkedin' ? 'in' : '↗'}
+    </span>
+  )
+}
