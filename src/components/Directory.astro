@@ -24,6 +24,8 @@ const links = (e: (typeof entries)[number]) =>
 const langNames = new Intl.DisplayNames([lang], { type: 'language' });
 const contentLangs = [...new Set(entries.flatMap((e) => e.langues))].sort();
 
+const part = (e: (typeof entries)[number]) => e.participer as { type: string; url: string }[];
+
 const desc = (e: (typeof entries)[number]) => {
   const d = e.description as Record<string, string | null> | undefined;
   return d?.[lang] ?? d?.fr ?? null;
@@ -108,6 +110,14 @@ const clientStrings = {
           .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span>{L(v)}</span></label>)
       }
     </fieldset>
+    <fieldset>
+      <legend>{t.filters.participate}</legend>
+      {
+        data.legende.participation.map((v) => (
+          <label class="chip"><input type="checkbox" name="participer" value={v} /><span>{L(v)}</span></label>
+        ))
+      }
+    </fieldset>
     <div class="row">
       <label><input type="checkbox" id="cagnotte" /> {t.filters.withFunding}</label>
       <label><input type="checkbox" id="verified" /> {t.filters.verifiedOnly}</label>
@@ -120,7 +130,8 @@ const clientStrings = {
   <main id="list">
     {
       entries.map((e) => {
-        const hasFunding = !!e.cagnotte.url;
+        const legal = !!e.verification.alerte_juridique;
+        const hasFunding = !!e.cagnotte.url && !legal;
         const text = desc(e);
         return (
           <article
@@ -131,6 +142,7 @@ const clientStrings = {
             data-portee={e.portee ?? ''}
             data-theme={e.thematique.join(' ')}
             data-format={e.formats.join(' ')}
+            data-participer={part(e).map((a) => a.type).join(' ')}
             data-langue={e.langues.join(' ')}
             data-lieux={JSON.stringify(e.lieux)}
             data-cagnotte={hasFunding ? '1' : '0'}
@@ -160,9 +172,17 @@ const clientStrings = {
                   {t.donate}{e.cagnotte.plateforme ? ` (${e.cagnotte.plateforme})` : ''}
                 </a>
               ) : (
-                <span class="nodonate">{t.noFunding}</span>
+                <span class="nodonate">{legal ? t.legalAlert : t.noFunding}</span>
               )}
             </div>
+            {part(e).length > 0 && (
+              <div class="links part">
+                <span class="plabel">{t.participateLabel}</span>
+                {part(e).map((a) => (
+                  <a href={a.url} rel="noopener noreferrer nofollow" target="_blank">{L(a.type)}</a>
+                ))}
+              </div>
+            )}
           </article>
         );
       })
@@ -257,12 +277,12 @@ const clientStrings = {
     function apply() {
       const q = $('q').value.trim().toLowerCase();
       const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
-      const themes = checked('theme'), formats = checked('format');
+      const themes = checked('theme'), formats = checked('format'), parts = checked('participer');
       const cag = $('cagnotte').checked, ver = $('verified').checked;
       const visible = new Set<HTMLElement>();
       for (const c of cards) {
         const d = c.dataset;
-        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' ');
+        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' '), pa = (d.participer ?? '').split(' ');
         const ok =
           (!q || d.name!.includes(q)) &&
           (!type || d.type === type) &&
@@ -270,6 +290,7 @@ const clientStrings = {
           (!langue || la.includes(langue)) &&
           (!themes.length || themes.some((x) => th.includes(x))) &&
           (!formats.length || formats.some((x) => fo.includes(x))) &&
+          (!parts.length || parts.some((x) => pa.includes(x))) &&
           (!cag || d.cagnotte === '1') &&
           (!ver || d.verified === '1');
         c.hidden = !ok;

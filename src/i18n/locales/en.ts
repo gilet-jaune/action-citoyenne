@@ -5,8 +5,9 @@ const enAbout: Section[] = [
   {
     h: 'Why this directory',
     p: [
-      'This directory started from a concern: while changes to the legal framework on the use of force by law enforcement are being debated, it is essential that independent journalists and information creators can document what happens on the ground, and that the public knows where to find them.',
-      'Free information depends on resources. Yet much of the French media is owned by a handful of billionaires and large industrial or financial groups. Editorial independence has a cost that only readers, donors and subscribers can bear, without depending on wealthy patrons, owning families or controlling shareholders.',
+      'The people and groups working for the population (independent media, journalists, associations, NGOs, citizen collectives) are scattered across dozens of sites and networks. This directory has one simple goal: to centralise how to follow them, take part and fund them.',
+      'It started from a concern: while changes to the legal framework on the use of force by law enforcement are being debated, it is essential that independent journalists and information creators can document what happens on the ground, and that the public knows where to find them.',
+      'Free information and civic action depend on resources. Yet much of the French media is owned by a handful of billionaires and large industrial or financial groups. Independence has a cost that only readers, donors, subscribers and members can bear, without depending on wealthy patrons, owning families or controlling shareholders.',
     ],
   },
   {
@@ -25,53 +26,54 @@ const enAbout: Section[] = [
   {
     h: 'What the site does',
     ul: [
-      'Bring independent media, journalists and information creators together in one place.',
-      'Let you find them by place of action (map), format (video, photo, infographic, podcast…) and topic (conflicts, protests, civic life…).',
-      'Give direct access to their websites, social networks and funding options (fundraisers, subscriptions, donations) so you can support them directly.',
+      'Bring together actors serving the public interest: media, journalists, information creators, associations, NGOs and citizen collectives.',
+      'Let you find them by place of action (map), type, topic, content format and language.',
+      'Give direct access to follow them (websites, networks), take part (membership, volunteering, petitions, events, newsletters) and fund them (fundraisers, subscriptions, donations).',
     ],
   },
   {
-    h: 'What we mean by "independent"',
+    h: 'Who can be listed',
     p: ['An entry is included when, to our knowledge:'],
     ul: [
-      'the outlet or creator is mainly funded by its audience (subscriptions, donations, memberships) or by non-profit structures;',
-      'it is not controlled by a large industrial or financial group, or by a billionaire;',
-      'its ownership and funding are publicly known.',
+      'it acts publicly in the interest of the population (information, defence of rights, solidarity, environment…), whatever its cause or sensibility;',
+      'its structure is identifiable (media outlet, registered association, NGO, public collective) and its funding is publicly known;',
+      'it is mainly funded by its audience, members or donations and, for a media outlet, is not controlled by a large industrial or financial group or by a billionaire;',
+      'its activity is lawful and it is not the subject of proceedings that would make funding it risky.',
     ],
   },
   {
     h: '',
     p: [
-      'Independent press is not politically neutral for that reason: independence refers to ownership and funding, not to an editorial line. The site does not endorse the content of any entry.',
+      'These criteria concern structure, funding and lawfulness, never the cause being defended. Independence does not mean political neutrality, and the site does not endorse the content of any entry.',
     ],
   },
   {
     h: 'Link verification',
     p: [
-      'Funding links are a sensitive point: a fake fundraiser diverts donations. Each entry carries a "To verify" or "Verified" status. Only official links, announced by the actor themselves, are accepted, and an automated check rejects domains that do not match the announced platform. Always check for yourself before donating.',
+      'Funding links are a sensitive point: a fake fundraiser diverts donations. Each entry carries a "To verify" or "Verified" status. Only official links, announced by the actor themselves, are accepted, and an automated check rejects domains that do not match the announced platform. When an organisation is the subject of proceedings (dissolution, investigation), no funding link is shown and we say so. Always check for yourself before donating.',
     ],
   },
   {
     h: 'Privacy',
     p: [
-      'The site sets no cookies, uses no trackers or analytics, keeps no visit history and loads no external service: the map is built into the site. Places of action are given at city or region level, never as a precise address.',
+      'The site sets no cookies, uses no trackers or analytics, keeps no visit history and loads no external service: the map is built into the site. Places of action are given at city or region level, never as a precise address. Only public accounts and websites are listed, with no personal contact data.',
     ],
   },
   {
     h: 'Contributing',
     p: [
-      'The directory is open: anyone can suggest an outlet, a correction or a funding link through an issue or a pull request on the project repository. See CONTRIBUTING.md for the rules.',
+      'The directory is open: anyone can suggest an actor, a correction or a link through an issue or a pull request on the project repository. See CONTRIBUTING.md for the rules.',
     ],
   },
 ];
 
 export const en: DeepPartial<Translation> = {
   slugs: { home: '', about: 'about' },
-  siteName: 'Independent Press Directory',
+  siteName: 'Civic Action Directory',
   homeDescription:
-    'Independent media, journalists and information creators: find them by place of action, format (video, photo, infographic…) and topic, with their social networks and ways to support them.',
+    'Independent media, journalists, associations, NGOs and collectives: find them by place, topic, format and language, then follow them, take part and support them directly.',
   intro:
-    'Find independent media, journalists and information creators by place of action, format and topic, then reach their networks and ways to support them.',
+    'Find the people and groups working for the population (independent media, journalists, associations, NGOs, collectives) by place of action, topic, format and language, then follow them, take part and support them.',
   notice:
     'Work in progress. Links marked "To verify" have not been checked: always make sure a fundraiser is official before donating. This site stores no data about you and loads no external service.',
   nav: { about: 'About', back: '← Back to the directory' },
@@ -86,6 +88,7 @@ export const en: DeepPartial<Translation> = {
     allLangs: 'All languages',
     format: 'Content format',
     theme: 'Topic',
+    participate: 'How to take part',
     withFunding: 'With fundraiser',
     verifiedOnly: 'Verified only',
     reset: 'Reset',
@@ -97,15 +100,20 @@ export const en: DeepPartial<Translation> = {
   count_other: '{n} results',
   donate: 'Support',
   noFunding: 'No fundraiser listed',
+  legalAlert: 'Legal review in progress: no funding link shown.',
+  participateLabel: 'Take part',
   footer: 'Data last updated {date}. A mistake or an omission? Suggest a fix with an issue or a pull request.',
   aboutTitle: 'About',
   aboutDescription:
-    'Why this directory exists: to make independent press easier to find and to fund, away from the billionaires and large groups that own the media.',
+    'Why this directory exists: to centralise how to follow, join and fund the people and groups working for the population, away from the billionaires and large groups that own the media.',
   about: enAbout,
   labels: {
     journaliste_independant: 'Independent journalist',
     media_independant: 'Independent media',
     createur_contenu: 'Content creator',
+    association: 'Association',
+    ong: 'NGO',
+    collectif_citoyen: 'Citizen collective',
     local: 'Local',
     metropolitaine: 'Metropolitan',
     regionale: 'Regional',
@@ -120,6 +128,11 @@ export const en: DeepPartial<Translation> = {
     justice: 'Justice',
     droits_humains: 'Human rights',
     social: 'Social issues',
+    logement: 'Housing',
+    sante: 'Health',
+    education: 'Education',
+    egalite_discriminations: 'Equality & discrimination',
+    solidarite_entraide: 'Solidarity & mutual aid',
     economie: 'Economy',
     environnement: 'Environment',
     sciences: 'Science',
@@ -134,9 +147,14 @@ export const en: DeepPartial<Translation> = {
     interview: 'Interview',
     live: 'Live',
     newsletter: 'Newsletter',
+    adherer: 'Join',
+    benevolat: 'Volunteer',
+    petition: 'Petition',
+    evenement: 'Events',
+    rejoindre_groupe: 'Join a group',
     a_verifier: 'To verify',
     verifiee: 'Verified',
     fermee: 'Closed',
     rejetee: 'Rejected',
-  } as Record<string, string>,
+  },
 };

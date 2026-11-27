@@ -6,7 +6,8 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
 ## Option 2 : Pull Request
 1. Forkez, puis ajoutez un objet dans `entrees` de `src/data/annuaire.json` en copiant une entrée existante.
 2. `id` : minuscules, chiffres et `_` ; unique.
-3. Valeurs de `type`, `portee`, `thematique`, `formats` : voir `legende` dans le fichier.
+3. Valeurs de `type` (journaliste, média, créateur, association, ong, collectif_citoyen), `portee`, `thematique`, `formats` : voir `legende` dans le fichier.
+   - `participer` : façons de s'impliquer `{ type, url }` (adherer, benevolat, petition, evenement, newsletter, rejoindre_groupe).
    - `lieux` : lieux d'action `{ nom, pays, lat, lon }`, 2 décimales max (ville ou région, jamais une adresse).
    - `langues` : codes ISO 639-1 des langues de publication (`["fr"]`, `["fr","en"]`).
    - `reseaux` : `site`, `youtube`, `instagram`, `facebook`, `bluesky`, `mastodon`, `x`, `linkedin`, `tiktok`, `threads`.
@@ -14,6 +15,15 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
 4. Laissez `verification.statut` à `"a_verifier"`.
 5. Cagnotte : renseignez `plateforme` (helloasso, tipeee, utip, patreon, ulule, kisskissbankbank, liberapay, paypal, gofundme, autre) **et** `url`, `statut` à `"a_verifier"` (les mainteneurs le passent à `"active"` après contrôle).
 6. Lancez `npm run validate`. La CI refait cette vérification.
+
+## Qui peut figurer
+Critères sur la structure, le financement et la licéité, jamais sur la cause défendue :
+- elle agit publiquement dans l'intérêt de la population ;
+- sa structure est identifiable (média, association déclarée, ONG, collectif public) et son financement publiquement connu ;
+- elle est financée principalement par son public, ses adhérents ou des dons ; pour un média, pas de contrôle par un grand groupe ou un milliardaire ;
+- son activité est licite et elle ne fait pas l'objet d'une procédure rendant risqué de la financer.
+
+Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `verification.alerte_juridique` à `true` : aucun lien de financement n'est alors accepté ni affiché. En cas de doute, ouvrez une issue plutôt que d'ajouter le lien.
 
 ## Règles
 - Liens officiels uniquement, en https, annoncés par l'acteur lui-même.

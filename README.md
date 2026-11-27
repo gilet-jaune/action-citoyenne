@@ -1,6 +1,6 @@
-# Annuaire de la presse indépendante
+# Annuaire de l'action citoyenne
 
-Site statique (Astro) alimenté par `src/data/annuaire.json`.
+Annuaire statique (Astro) des acteurs qui œuvrent pour la population (médias indépendants, journalistes, associations, ONG, collectifs) : comment les suivre, y participer et les financer. Alimenté par `src/data/annuaire.json`.
 
 - `npm install` puis `npm run dev` : développement
 - `npm run build` : génère `dist/` (hébergeable sur GitHub Pages, Netlify, Cloudflare Pages…)

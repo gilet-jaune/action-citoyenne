@@ -58,3 +58,5 @@ nav.top { margin: .5rem 0 0; font-size: .9rem; }
 nav.top { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: center; padding-top: 1rem; }
 nav.top a:first-child { font-weight: 600; margin-inline-end: auto; text-decoration: none; color: var(--fg); }
 .desc { margin: 0; font-size: .9rem; }
+.links.part { margin-top: 0; }
+.plabel { font-size: .8rem; color: var(--muted); }

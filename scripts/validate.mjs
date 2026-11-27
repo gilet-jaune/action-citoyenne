@@ -29,6 +29,9 @@ const FUNDING = {
   liberapay: ['liberapay.com'],
   paypal: ['paypal.com', 'paypal.me'],
   gofundme: ['gofundme.com'],
+  leetchi: ['leetchi.com'],
+  lepotcommun: ['lepotcommun.fr'],
+  donorbox: ['donorbox.org'],
   autre: null,
 };
 
@@ -80,7 +83,14 @@ for (const e of data.entrees) {
     if (txt != null && (typeof txt !== 'string' || txt.length > 280)) err(id, `description.${l}: texte de 280 caractères max`);
   }
 
+  for (const [i, a] of (e.participer ?? []).entries()) {
+    inList(id, `participer[${i}].type`, a.type, L.participation);
+    if (!a.url) err(id, `participer[${i}]: url requise`);
+    checkUrl(id, `participer[${i}].url`, a.url);
+  }
+
   const c = e.cagnotte ?? {};
+  if (e.verification?.alerte_juridique && c.url) err(id, 'alerte_juridique: aucun lien de financement ne peut être renseigné');
   inList(id, 'cagnotte.statut', c.statut, L.statut_cagnotte);
   if (c.url) {
     if (!c.plateforme) err(id, 'cagnotte.plateforme requise quand une url est fournie');

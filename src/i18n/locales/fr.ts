@@ -4,8 +4,9 @@ const frAbout: Section[] = [
   {
     h: 'Pourquoi cet annuaire',
     p: [
-      "Cet annuaire est né d'une inquiétude : à l'heure où les évolutions du cadre légal sur l'usage de la force par les forces de l'ordre suscitent des débats, il est essentiel que des journalistes et des créateurs d'information indépendants puissent documenter ce qui se passe sur le terrain, et que le public sache où les trouver.",
-      "Une information libre dépend de moyens. Or une grande partie des médias français appartient à quelques milliardaires et grands groupes industriels ou financiers. L'indépendance éditoriale a un coût que seuls les lecteurs, les donateurs et les abonnés peuvent assumer, sans dépendre de riches mécènes, de familles propriétaires ou d'actionnaires de contrôle.",
+      "Les acteurs qui œuvrent pour la population (médias indépendants, journalistes, associations, ONG, collectifs citoyens) sont dispersés sur des dizaines de sites et de réseaux. Cet annuaire a un objectif simple : centraliser comment les suivre, y participer et les financer.",
+      "Il est né d'une inquiétude : à l'heure où les évolutions du cadre légal sur l'usage de la force par les forces de l'ordre suscitent des débats, il est essentiel que des journalistes et des créateurs d'information indépendants puissent documenter ce qui se passe sur le terrain, et que le public sache où les trouver.",
+      "Une information libre et une action citoyenne dépendent de moyens. Or une grande partie des médias français appartient à quelques milliardaires et grands groupes industriels ou financiers. L'indépendance a un coût que seuls les lecteurs, les donateurs, les abonnés et les adhérents peuvent assumer, sans dépendre de riches mécènes, de familles propriétaires ou d'actionnaires de contrôle.",
     ],
   },
   {
@@ -24,42 +25,43 @@ const frAbout: Section[] = [
   {
     h: 'Ce que fait le site',
     ul: [
-      "Rassembler au même endroit les médias, journalistes et créateurs d'information indépendants.",
-      "Permettre de les trouver par lieu d'action (carte), format (vidéo, photo, infographie, podcast…) et thématique (conflits, manifestations, civisme…).",
-      'Donner un accès direct à leurs sites, à leurs réseaux et à leurs moyens de financement (cagnottes, abonnements, dons), pour les soutenir directement.',
+      "Rassembler au même endroit les acteurs de l'intérêt collectif : médias, journalistes, créateurs d'information, associations, ONG et collectifs citoyens.",
+      "Permettre de les trouver par lieu d'action (carte), type, thématique, format de contenu et langue.",
+      "Donner un accès direct pour les suivre (sites, réseaux), y participer (adhésion, bénévolat, pétitions, événements, newsletters) et les financer (cagnottes, abonnements, dons).",
     ],
   },
   {
-    h: 'Ce que nous entendons par « indépendant »',
+    h: 'Qui peut figurer',
     p: ['Une entrée est retenue lorsque, à notre connaissance :'],
     ul: [
-      'le média ou le créateur est financé principalement par son public (abonnements, dons, adhésions) ou par des structures à but non lucratif ;',
-      "il n'est pas contrôlé par un grand groupe industriel ou financier, ni par un milliardaire ;",
-      'sa propriété et son financement sont publiquement connus.',
+      "elle agit publiquement dans l'intérêt de la population (information, défense de droits, solidarité, environnement…), quelle que soit sa cause ou sa sensibilité ;",
+      'sa structure est identifiable (média, association déclarée, ONG, collectif public) et son financement est publiquement connu ;',
+      "elle est financée principalement par son public, ses adhérents ou des dons, et, pour un média, n'est pas contrôlée par un grand groupe industriel ou financier ni par un milliardaire ;",
+      "son activité est licite et elle ne fait pas l'objet d'une procédure qui rendrait risqué de la financer.",
     ],
   },
   {
     h: '',
     p: [
-      "La presse indépendante n'est pas pour autant neutre politiquement : l'indépendance désigne la propriété et le financement, pas une ligne éditoriale. Le site ne cautionne le contenu d'aucune entrée.",
+      "Ces critères portent sur la structure, le financement et la licéité, jamais sur la cause défendue. L'indépendance ne signifie pas neutralité politique, et le site ne cautionne le contenu d'aucune entrée.",
     ],
   },
   {
     h: 'Vérification des liens',
     p: [
-      "Les liens de financement sont un point sensible : une fausse cagnotte détourne des dons. Chaque entrée porte un statut « À vérifier » ou « Vérifiée ». Seuls les liens officiels, annoncés par l'acteur lui-même, sont acceptés, et un contrôle automatique refuse les domaines ne correspondant pas à la plateforme annoncée. Vérifiez toujours par vous-même avant de donner.",
+      "Les liens de financement sont un point sensible : une fausse cagnotte détourne des dons. Chaque entrée porte un statut « À vérifier » ou « Vérifiée ». Seuls les liens officiels, annoncés par l'acteur lui-même, sont acceptés, et un contrôle automatique refuse les domaines ne correspondant pas à la plateforme annoncée. Lorsqu'une structure fait l'objet d'une procédure (dissolution, enquête), aucun lien de financement n'est affiché et nous le signalons. Vérifiez toujours par vous-même avant de donner.",
     ],
   },
   {
     h: 'Respect de la vie privée',
     p: [
-      "Le site ne dépose aucun cookie, n'utilise aucun traceur ni outil d'analyse, ne conserve aucun historique de visite et ne charge aucun service externe : la carte est intégrée au site. Les lieux d'action sont indiqués à l'échelle d'une ville ou d'une région, jamais d'une adresse précise.",
+      "Le site ne dépose aucun cookie, n'utilise aucun traceur ni outil d'analyse, ne conserve aucun historique de visite et ne charge aucun service externe : la carte est intégrée au site. Les lieux d'action sont indiqués à l'échelle d'une ville ou d'une région, jamais d'une adresse précise. Seuls des comptes et sites publics sont référencés, sans données personnelles de contact.",
     ],
   },
   {
     h: 'Contribuer',
     p: [
-      "L'annuaire est ouvert : chacun peut proposer un média, une correction ou un lien de financement via une issue ou une Pull Request sur le dépôt du projet. Consultez le fichier CONTRIBUTING.md pour les règles.",
+      "L'annuaire est ouvert : chacun peut proposer un acteur, une correction ou un lien via une issue ou une Pull Request sur le dépôt du projet. Consultez le fichier CONTRIBUTING.md pour les règles.",
     ],
   },
 ];
@@ -67,11 +69,11 @@ const frAbout: Section[] = [
 /** Langue de référence : toutes les clés sont obligatoires ici. Les autres langues peuvent être partielles. */
 export const fr = {
   slugs: { home: '', about: 'a-propos' },
-  siteName: 'Annuaire de la presse indépendante',
+  siteName: "Annuaire de l'action citoyenne",
   homeDescription:
-    "Médias, journalistes et créateurs d'information indépendants : trouvez-les par lieu d'action, format (vidéo, photo, infographie…) et thématique, avec leurs réseaux et moyens de les soutenir.",
+    "Médias indépendants, journalistes, associations, ONG et collectifs : trouvez-les par lieu, thématique, format et langue, puis suivez-les, participez et soutenez-les directement.",
   intro:
-    "Trouvez des médias, journalistes et créateurs d'information indépendants par lieu d'action, format et thématique, puis accédez à leurs réseaux et à leurs moyens de soutien.",
+    "Trouvez les acteurs qui œuvrent pour la population (médias indépendants, journalistes, associations, ONG, collectifs) par lieu d'action, thématique, format et langue, puis suivez-les, participez et soutenez-les.",
   notice:
     "Annuaire en construction. Les liens marqués « À vérifier » n'ont pas été contrôlés : vérifiez toujours qu'une cagnotte est bien officielle avant de donner. Ce site ne stocke aucune donnée sur vous et ne charge aucun service externe.",
   nav: { about: 'À propos', back: "← Retour à l'annuaire" },
@@ -87,6 +89,7 @@ export const fr = {
     allLangs: 'Toutes les langues',
     format: 'Format de contenu',
     theme: 'Thématique',
+    participate: 'Comment participer',
     withFunding: 'Avec cagnotte',
     verifiedOnly: 'Vérifiées uniquement',
     reset: 'Réinitialiser',
@@ -98,16 +101,21 @@ export const fr = {
   count_other: '{n} résultats',
   donate: 'Soutenir',
   noFunding: 'Pas de cagnotte référencée',
+  legalAlert: 'Vérification juridique en cours : aucun lien de financement affiché.',
+  participateLabel: 'Participer',
   footer:
     'Données mises à jour le {date}. Une erreur, un oubli ? Proposez une correction via une issue ou une Pull Request.',
   aboutTitle: 'À propos',
   aboutDescription:
-    'Pourquoi cet annuaire existe : rendre la presse indépendante plus visible et plus facile à financer, loin des milliardaires et des grands groupes qui possèdent les médias.',
+    "Pourquoi cet annuaire existe : centraliser comment suivre, rejoindre et financer les acteurs qui œuvrent pour la population, à l'abri des milliardaires et des grands groupes qui possèdent les médias.",
   about: frAbout,
   labels: {
     journaliste_independant: 'Journaliste indépendant·e',
     media_independant: 'Média indépendant',
     createur_contenu: 'Créateur·rice de contenu',
+    association: 'Association',
+    ong: 'ONG',
+    collectif_citoyen: 'Collectif citoyen',
     local: 'Local',
     metropolitaine: 'Métropolitaine',
     regionale: 'Régionale',
@@ -122,6 +130,11 @@ export const fr = {
     justice: 'Justice',
     droits_humains: 'Droits humains',
     social: 'Social',
+    logement: 'Logement',
+    sante: 'Santé',
+    education: 'Éducation',
+    egalite_discriminations: 'Égalité & discriminations',
+    solidarite_entraide: 'Solidarité & entraide',
     economie: 'Économie',
     environnement: 'Environnement',
     sciences: 'Sciences',
@@ -136,6 +149,11 @@ export const fr = {
     interview: 'Interview',
     live: 'Direct',
     newsletter: 'Newsletter',
+    adherer: 'Adhérer',
+    benevolat: 'Bénévolat',
+    petition: 'Pétition',
+    evenement: 'Événements',
+    rejoindre_groupe: 'Rejoindre un groupe',
     a_verifier: 'À vérifier',
     verifiee: 'Vérifiée',
     fermee: 'Fermée',

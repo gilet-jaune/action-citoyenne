@@ -1,0 +1,85 @@
+name: Proposer un acteur
+description: Suggérer un média, journaliste, créateur d'info, association, ONG ou collectif à ajouter à l'annuaire
+title: "[Ajout] "
+labels: ["ajout"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Seuls les liens **officiels** sont acceptés. Pour une cagnotte, indiquez où le lien est annoncé par l'acteur lui-même (site, bio, vidéo…).
+        Vous préférez une Pull Request ? Éditez `src/data/annuaire.json` (voir CONTRIBUTING.md).
+  - type: input
+    id: nom
+    attributes:
+      label: Nom
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Média indépendant, Journaliste indépendant·e, Créateur·rice de contenu, Association, ONG, Collectif citoyen]
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Site web
+      placeholder: https://
+  - type: input
+    id: youtube
+    attributes:
+      label: YouTube
+      placeholder: https://www.youtube.com/@...
+  - type: input
+    id: instagram
+    attributes:
+      label: Instagram
+      placeholder: https://www.instagram.com/...
+  - type: input
+    id: facebook
+    attributes:
+      label: Facebook
+      placeholder: https://www.facebook.com/...
+  - type: input
+    id: autres_reseaux
+    attributes:
+      label: Autres réseaux (Mastodon, Bluesky, TikTok, X, LinkedIn…)
+  - type: input
+    id: langues
+    attributes:
+      label: Langue(s) de publication
+      placeholder: français, anglais…
+  - type: input
+    id: cagnotte
+    attributes:
+      label: Lien de financement (cagnotte, abonnement, don)
+      placeholder: https://...
+  - type: input
+    id: preuve
+    attributes:
+      label: Où ce lien de financement est-il annoncé officiellement ?
+      description: URL de la page ou de la bio où l'acteur le mentionne.
+  - type: input
+    id: participer
+    attributes:
+      label: Façons de participer (adhésion, bénévolat, pétition, événements, newsletter)
+      description: Une URL officielle par ligne, avec le type devant. Ex. « adhérer : https://… »
+  - type: input
+    id: portee
+    attributes:
+      label: Portée et lieu (local, régional, national… + ville/région)
+  - type: input
+    id: thematiques
+    attributes:
+      label: Thématiques
+      placeholder: enquêtes, sciences, politique…
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: Je n'ai fourni que des liens officiels et publics, sans donnée personnelle de contact.
+          required: true
+        - label: Je suis d'accord pour que ces informations publiques soient publiées dans l'annuaire.
+          required: true

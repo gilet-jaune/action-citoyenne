@@ -7,7 +7,7 @@
     <circle cx="205" cy="105" r="14" fill="#b3261e" stroke="#fff" stroke-width="4"/>
     <circle cx="105" cy="190" r="11" fill="#b3261e" stroke="#fff" stroke-width="4"/>
   </g>
-  <text x="80" y="270" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#1c1c1a">Annuaire de la</text>
-  <text x="80" y="360" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#1c1c1a">presse indépendante</text>
-  <text x="80" y="450" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#6b6b66">Par lieu, format et thématique · réseaux et soutien</text>
+  <text x="80" y="270" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#1c1c1a">Annuaire de</text>
+  <text x="80" y="360" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#1c1c1a">l'action citoyenne</text>
+  <text x="80" y="450" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#6b6b66">Suivre · participer · financer</text>
 </svg>
