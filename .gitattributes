@@ -1,0 +1,9 @@
+# Fins de ligne cohérentes quel que soit le système (Windows / macOS / Linux)
+* text=auto eol=lf
+
+# Fichiers binaires : ne jamais convertir
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff2 binary

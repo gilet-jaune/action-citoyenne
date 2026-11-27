@@ -1,4 +1,38 @@
-node_modules
-dist
-.astro
+# Dépendances et sorties de build
+node_modules/
+dist/
+.astro/
+
+# Rapports et fichiers temporaires générés
 health-report.md
+*.log
+npm-debug.log*
+.cache/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Environnement et secrets (ne jamais versionner)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Captures réseau et sauvegardes : peuvent contenir cookies, clés, position ou historique
+*.har
+*.bundle
+*.bak
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Configuration locale d'outils d'assistance
+.claude/
