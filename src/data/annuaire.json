@@ -923,6 +923,57 @@
         "fr": null,
         "en": null
       }
+    },
+    {
+      "id": "mirisklv",
+      "nom": "Muller in DDR (@mirisklv)",
+      "type": "journaliste_independant",
+      "origine": {
+        "pays": null,
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "manifestations"
+      ],
+      "formats": [
+        "photo",
+        "video"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": null,
+        "youtube": null,
+        "instagram": "https://www.instagram.com/mirisklv",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-11-27. Catégorie « Journalist », bio « Reporter en terrain moins connu ». Contenu : photos et vidéos de manifestations ; stories à la une sur la France, la Serbie, l'Estonie, la Géorgie, la Macédoine du Nord et la Croatie. Nom affiché « Muller in DDR » : nom d'usage à confirmer. « Indépendant » non établi (financement, employeur). Personne physique : s'assurer qu'elle souhaite figurer dans l'annuaire. Origine, portée, lieux, autres réseaux et cagnotte à identifier."
+      },
+      "source_signalement": "fourni par l'utilisateur"
     }
   ]
 }
