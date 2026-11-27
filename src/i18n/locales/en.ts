@@ -151,6 +151,7 @@ export const en: DeepPartial<Translation> = {
     localGroups: 'Local groups',
     partOf: 'Part of',
     seeAlso: 'Learn more',
+    presentation: 'About them',
     wikiExternal: 'Wikipedia is an external source, not written by this site; the article may be incomplete or out of date.',
     wikiTitle: 'On Wikipedia',
     wikiNote: 'Text from Wikipedia, not written by this site.',

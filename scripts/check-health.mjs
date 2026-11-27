@@ -19,6 +19,7 @@ const jobs = [];
 for (const e of data.entrees) {
   const add = (kind, url) => url && jobs.push({ id: e.id, nom: e.nom, kind, url });
   add('site', e.reseaux?.site);
+  add('présentation', e.presentation);
   add('youtube', e.reseaux?.youtube);
   add('financement', e.cagnotte?.url);
   for (const a of e.participer ?? []) add(`participer:${a.type}`, a.url);

@@ -100,6 +100,12 @@ for (const e of data.entrees) {
   inList(id, 'verification.statut', e.verification?.statut, L.statut_verification);
 
   checkUrl(id, 'site', e.reseaux?.site);
+  if (e.presentation != null) {
+    checkUrl(id, 'presentation', e.presentation);
+    const dom = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').split('.').slice(-2).join('.'); } catch { return null; } };
+    if (!e.reseaux?.site) err(id, 'presentation : renseigner aussi reseaux.site');
+    else if (dom(e.presentation) !== dom(e.reseaux.site)) err(id, `presentation : doit rester sur le domaine du site officiel (${dom(e.reseaux.site)})`);
+  }
   for (const k of Object.keys(e.reseaux ?? {})) {
     if (k === 'site') continue;
     if (!(k in HOSTS)) err(id, `reseaux.${k}: réseau inconnu (${Object.keys(HOSTS).join(', ')})`);

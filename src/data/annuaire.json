@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "derniere_mise_a_jour": "2026-11-27",
   "legende": {
     "statut_verification": [
@@ -109,7 +109,8 @@
     "metiers_note": "Profession ou rôle tel que l'acteur se présente lui-même (bio, site). 'redaction' = média collectif. Vide pour les associations, ONG et collectifs. Ne jamais déduire un statut (ex. carte de presse).",
     "groupes_locaux": "Groupes locaux d'une organisation : [{ \"nom\": \"Lyon\", \"lat\": 45.76, \"lon\": 4.84, \"url\": \"https://…\" }]. Coordonnées au niveau d'une ville (2 décimales). Uniquement depuis la page publique de l'organisation ; jamais d'adresse précise ni de contact (e-mail, téléphone).",
     "groupes_locaux_liens": "Un groupe local peut porter ses propres liens : reseaux {instagram, telegram, …} et participer [{type, url}], uniquement ceux que l'organisation affiche pour ce groupe (jamais un compte personnel, un e-mail ou un téléphone).",
-    "parent": "parent : id d'une autre entrée dont celle-ci est une structure rattachée (ex. une antenne avec sa propre immatriculation)."
+    "parent": "parent : id d'une autre entrée dont celle-ci est une structure rattachée (ex. une antenne avec sa propre immatriculation).",
+    "presentation": "presentation : page « Qui sommes-nous / À propos » du site officiel de l'acteur (même domaine que reseaux.site). Proposée par scripts/find-presentation.mjs, à valider."
   },
   "entrees": [
     {
@@ -167,7 +168,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.blast-info.fr/presentation"
     },
     {
       "id": "pike",
@@ -228,7 +230,8 @@
       "metiers": [
         "reporter"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "glupatate",
@@ -287,7 +290,8 @@
       "metiers": [
         "createur_contenu"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "mediapart",
@@ -354,7 +358,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.mediapart.fr/qui-sommes-nous"
     },
     {
       "id": "cerveaux_non_disponibles",
@@ -417,7 +422,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "mediacites",
@@ -502,7 +508,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "next",
@@ -561,7 +568,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://next.ink/qui-sommes-nous/"
     },
     {
       "id": "politis",
@@ -621,7 +629,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "rue89_strasbourg",
@@ -687,7 +696,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.rue89strasbourg.com/qui-sommes-nous"
     },
     {
       "id": "rue89_lyon",
@@ -753,7 +763,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.rue89lyon.fr/qui-sommes-nous/"
     },
     {
       "id": "rue89_bordeaux",
@@ -819,7 +830,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "arret_sur_images",
@@ -880,7 +892,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.arretsurimages.net/qui-sommes-nous"
     },
     {
       "id": "reflets",
@@ -940,7 +953,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://reflets.info/pages/about"
     },
     {
       "id": "la_deferlante",
@@ -1000,7 +1014,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://revueladeferlante.fr/a-propos/"
     },
     {
       "id": "marsactu",
@@ -1067,7 +1082,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://marsactu.fr/qui-sommes-nous/"
     },
     {
       "id": "le_poulpe",
@@ -1124,7 +1140,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "mirisklv",
@@ -1185,7 +1202,8 @@
         "journaliste",
         "reporter"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "mlb_picturr",
@@ -1253,7 +1271,8 @@
         "photographe",
         "videaste"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "svxd_mind",
@@ -1312,7 +1331,8 @@
         "journaliste",
         "photographe"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "lephotographe_demetz",
@@ -1381,7 +1401,8 @@
         "reporter",
         "photographe"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "radar_france",
@@ -1443,7 +1464,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "solidarites_cusset",
@@ -1516,7 +1538,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.solidarites-cusset.org/qui-sommes-nous/"
     },
     {
       "id": "sea_shepherd_france",
@@ -1582,7 +1605,8 @@
       "siren": "498870377",
       "rna": "W751178577",
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://seashepherd.fr/qui-sommes-nous"
     },
     {
       "id": "extinction_rebellion_france",
@@ -1737,7 +1761,8 @@
             }
           ]
         }
-      ]
+      ],
+      "presentation": null
     },
     {
       "id": "reporterre",
@@ -1797,7 +1822,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "basta",
@@ -1862,7 +1888,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://basta.media/qui-sommes-nous"
     },
     {
       "id": "disclose",
@@ -1927,7 +1954,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "streetpress",
@@ -1992,7 +2020,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "les_jours",
@@ -2051,7 +2080,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "canard_enchaine",
@@ -2111,7 +2141,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.lecanardenchaine.fr/coin/a-propos"
     },
     {
       "id": "alternatives_economiques",
@@ -2171,7 +2202,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.alternatives-economiques.fr/qui-sommes-nous"
     },
     {
       "id": "monde_diplomatique",
@@ -2231,7 +2263,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.monde-diplomatique.fr/diplo/apropos/"
     },
     {
       "id": "humanite",
@@ -2291,7 +2324,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.humanite.fr/a-propos"
     },
     {
       "id": "fakir",
@@ -2351,7 +2385,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://fakirpresse.info/a-propos/"
     },
     {
       "id": "rapports_de_force",
@@ -2410,7 +2445,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://rapportsdeforce.fr/a-propos"
     },
     {
       "id": "splann",
@@ -2482,7 +2518,8 @@
       "metiers": [
         "redaction"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "thinkerview",
@@ -2542,7 +2579,8 @@
       "metiers": [
         "createur_contenu"
       ],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "rsf",
@@ -2608,7 +2646,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://rsf.org/fr/qui-sommes-nous"
     },
     {
       "id": "ldh",
@@ -2675,7 +2714,8 @@
       "siren": "784578726",
       "rna": "W751030432",
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "amnesty_france",
@@ -2745,7 +2785,8 @@
       "siren": "308238401",
       "rna": "W759000092",
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.amnesty.fr/nous-connaitre/"
     },
     {
       "id": "gisti",
@@ -2803,7 +2844,8 @@
       "siren": "315131573",
       "rna": "W751034263",
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     },
     {
       "id": "desarmons_les",
@@ -2861,7 +2903,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://desarmons.net/qui-sommes-nous/"
     },
     {
       "id": "anticor",
@@ -2924,7 +2967,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.anticor.org/a-propos/"
     },
     {
       "id": "transparency_france",
@@ -2987,7 +3031,8 @@
       "siren": "425138393",
       "rna": "W922001074",
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://transparency-france.org/qui-sommes-nous/notre-mission/"
     },
     {
       "id": "greenpeace_france",
@@ -3049,7 +3094,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": "https://www.greenpeace.fr/connaitre-greenpeace/"
     },
     {
       "id": "amis_de_la_terre",
@@ -3262,7 +3308,8 @@
           "lon": 5.39,
           "url": "https://www.amisdelaterre.org/groupe-local/bouches-du-rhone/"
         }
-      ]
+      ],
+      "presentation": "https://www.amisdelaterre.org/nous-connaitre/"
     },
     {
       "id": "notre_affaire_a_tous",
@@ -3350,7 +3397,8 @@
           "lon": 5.37,
           "url": "https://notreaffaireatous.org/groupes-locaux-3/"
         }
-      ]
+      ],
+      "presentation": null
     },
     {
       "id": "attac_france",
@@ -3414,7 +3462,8 @@
       "siren": null,
       "rna": null,
       "metiers": [],
-      "groupes_locaux": []
+      "groupes_locaux": [],
+      "presentation": null
     }
   ]
 }

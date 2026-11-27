@@ -153,6 +153,7 @@ export const fr = {
     localGroups: 'Groupes locaux',
     partOf: 'Fait partie de',
     seeAlso: 'Pour en savoir plus',
+    presentation: 'Présentation',
     wikiExternal: "Wikipédia est une source externe, non rédigée par ce site ; l'article peut être incomplet ou dépassé.",
     wikiTitle: 'Sur Wikipédia',
     wikiNote: 'Texte de Wikipédia, non rédigé par ce site.',

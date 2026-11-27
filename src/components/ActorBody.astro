@@ -137,6 +137,15 @@ const items = [
     <h3>{A.follow}</h3>
     <ul class="netlist">
       {
+        e.presentation && (
+          <li>
+            <a class="net" href={e.presentation} rel="noopener noreferrer nofollow" target="_blank">
+              <Icon name="site" /> <span>{A.presentation}</span>
+            </a>
+          </li>
+        )
+      }
+      {
         follow.map((x) => (
           <li>
             <a class="net" href={x.href as string} rel="noopener noreferrer nofollow" target="_blank">
