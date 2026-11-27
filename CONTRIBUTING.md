@@ -17,5 +17,5 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
 
 ## Règles
 - Liens officiels uniquement, en https, annoncés par l'acteur lui-même.
-- Uniquement des médias/personnes publiques agissant en tant que tels : pas de données personnelles.
+- Uniquement des comptes et sites publics, présentés tels qu'ils se présentent eux-mêmes : pas de données personnelles (e-mail de contact, adresse, téléphone, photo de profil).
 - Les mainteneurs vérifient chaque lien de financement avant de passer l'entrée en `verifiee`.
