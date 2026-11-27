@@ -1,4 +1,4 @@
-export type Section = { h: string; p?: string[]; ul?: string[] };
+export type Section = { h: string; p?: string[]; ul?: string[]; links?: { label: string; href: string }[] };
 
 const frAbout: Section[] = [
   {
@@ -6,6 +6,19 @@ const frAbout: Section[] = [
     p: [
       "Cet annuaire est né d'une inquiétude : à l'heure où les évolutions du cadre légal sur l'usage de la force par les forces de l'ordre suscitent des débats, il est essentiel que des journalistes et des créateurs d'information indépendants puissent documenter ce qui se passe sur le terrain, et que le public sache où les trouver.",
       "Une information libre dépend de moyens. Or une grande partie des médias français appartient à quelques milliardaires et grands groupes industriels ou financiers. L'indépendance éditoriale a un coût que seuls les lecteurs, les donateurs et les abonnés peuvent assumer, sans dépendre de riches mécènes, de familles propriétaires ou d'actionnaires de contrôle.",
+    ],
+  },
+  {
+    h: 'Contexte légal',
+    p: [
+      "Le texte en cause est la proposition de loi « visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions ». D'après le Sénat, son article unique crée une présomption simple d'usage légal de leur arme pour les agents de la police nationale et les militaires de la gendarmerie nationale : elle peut être renversée par toute preuve contraire.",
+      "Le Parlement l'a adoptée définitivement le 20 novembre 2026. Au 27 novembre 2026, le Conseil constitutionnel est saisi (par des députés puis des sénateurs) et ne s'est pas encore prononcé. Le texte est soutenu par des syndicats de police et critiqué notamment par Amnesty International France et la CNCDH, qui s'inquiètent de son effet sur le contrôle de l'usage de la force. Cette page sera mise à jour après la décision.",
+    ],
+    links: [
+      { label: 'Sénat : présentation de la loi', href: 'https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-reconnaitre-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-dans-lexercice-de-leurs-fonctions.html' },
+      { label: 'Assemblée nationale : dossier législatif', href: 'https://www.assemblee-nationale.fr/dyn/17/dossiers/presomption_legitime_defense_forces_ordre' },
+      { label: 'Amnesty International France : analyse', href: 'https://www.amnesty.fr/reperes/loi-presomption-legitime-defense-de-la-police-ce-qu-il-faut-savoir/' },
+      { label: 'CNCDH : lettre du 29 juin 2026', href: 'https://www.cncdh.fr/sites/default/files/2026-07/2026-06-29%20-%20Lettre%20CNCDH%20PPL%20pre%CC%81somption%20le%CC%81gitime%20d%C3%A9fense%20-%20Assembl%C3%A9e%20Nationale.pdf' },
     ],
   },
   {

@@ -10,6 +10,19 @@ const enAbout: Section[] = [
     ],
   },
   {
+    h: 'Legal background',
+    p: [
+      "The text in question is the bill \"visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions\" (to recognise a presumption of self-defence for law enforcement in the exercise of their duties). According to the Senate, its single article creates a rebuttable presumption that national police officers and national gendarmerie personnel used their weapon lawfully: any contrary evidence can overturn it.",
+      'Parliament definitively adopted it on 20 November 2026. As of 27 November 2026 the Constitutional Council has been seized (by deputies, then senators) and has not yet ruled. The text is backed by police unions and criticised notably by Amnesty International France and the CNCDH, who worry about its effect on oversight of the use of force. This page will be updated after the decision.',
+    ],
+    links: [
+      { label: 'Senate: presentation of the law (in French)', href: 'https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-reconnaitre-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-dans-lexercice-de-leurs-fonctions.html' },
+      { label: 'National Assembly: legislative file (in French)', href: 'https://www.assemblee-nationale.fr/dyn/17/dossiers/presomption_legitime_defense_forces_ordre' },
+      { label: 'Amnesty International France: analysis (in French)', href: 'https://www.amnesty.fr/reperes/loi-presomption-legitime-defense-de-la-police-ce-qu-il-faut-savoir/' },
+      { label: 'CNCDH: letter of 29 June 2026 (in French)', href: 'https://www.cncdh.fr/sites/default/files/2026-07/2026-06-29%20-%20Lettre%20CNCDH%20PPL%20pre%CC%81somption%20le%CC%81gitime%20d%C3%A9fense%20-%20Assembl%C3%A9e%20Nationale.pdf' },
+    ],
+  },
+  {
     h: 'What the site does',
     ul: [
       'Bring independent media, journalists and information creators together in one place.',

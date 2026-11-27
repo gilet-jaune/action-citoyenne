@@ -29,6 +29,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           {s.h && <h2>{s.h}</h2>}
           {s.p?.map((x) => <p>{x}</p>)}
           {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
+          {s.links && <ul class="sources">{s.links.map((l) => <li><a href={l.href} rel="noopener noreferrer" target="_blank">{l.label}</a></li>)}</ul>}
         </>
       ))
     }
