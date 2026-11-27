@@ -974,6 +974,64 @@
         "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-11-27. Catégorie « Journalist », bio « Reporter en terrain moins connu ». Contenu : photos et vidéos de manifestations ; stories à la une sur la France, la Serbie, l'Estonie, la Géorgie, la Macédoine du Nord et la Croatie. Nom affiché « Muller in DDR » : nom d'usage à confirmer. « Indépendant » non établi (financement, employeur). Personne physique : s'assurer qu'elle souhaite figurer dans l'annuaire. Origine, portée, lieux, autres réseaux et cagnotte à identifier."
       },
       "source_signalement": "fourni par l'utilisateur"
+    },
+    {
+      "id": "mlb_picturr",
+      "nom": "mlb_picturr",
+      "type": "createur_contenu",
+      "origine": {
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "metropole": "Lyon"
+      },
+      "portee": null,
+      "thematique": [
+        "a_determiner"
+      ],
+      "formats": [
+        "photo",
+        "video"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Lyon",
+          "pays": "France",
+          "lat": 45.76,
+          "lon": 4.84
+        }
+      ],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": null,
+        "youtube": null,
+        "instagram": "https://www.instagram.com/mlb_picturr",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-11-27. Bio : « Photographe sportif | Évènement », « basé sur Lyon », catégorie Photography/Videography. Contenu surtout sportif et événementiel, avec quelques images de forces de l'ordre et de manifestations. Pas de mention de journalisme ni de presse : pertinence pour l'annuaire à confirmer (périmètre). Lieu = ville de base indiquée en bio, à remplacer par les lieux d'action réels. Thématiques, portée, autres réseaux et cagnotte à identifier."
+      },
+      "source_signalement": "fourni par l'utilisateur"
     }
   ]
 }
