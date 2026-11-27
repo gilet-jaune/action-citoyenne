@@ -132,6 +132,7 @@ const clientStrings = {
       <a href="https://www.jeveuxaider.gouv.fr/organisations" rel="noopener noreferrer" target="_blank">JeVeuxAider.gouv.fr</a>
     </p>
     <div class="row">
+      <label><input type="checkbox" id="nolieu" /> {t.filters.noPlace}</label>
       <label><input type="checkbox" id="cagnotte" /> {t.filters.withFunding}</label>
       <label><input type="checkbox" id="verified" /> {t.filters.verifiedOnly}</label>
       <button type="button" id="reset">{t.filters.reset}</button>
@@ -232,6 +233,7 @@ const clientStrings = {
     const map = L.map('map', { worldCopyJump: true, minZoom: 1, maxZoom: 9, attributionControl: false, zoomSnap: 0.5 }).setView([30, 10], 2);
     map.getContainer().style.background = css('--sea');
     const markers = L.layerGroup().addTo(map);
+    let fitted = false;
 
     const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     fetch(`${base}/world.geojson`)
@@ -248,6 +250,7 @@ const clientStrings = {
 
     function drawMarkers(visible: Set<HTMLElement>) {
       markers.clearLayers();
+      const pts: [number, number][] = [];
       const byPos = new Map<string, { lat: number; lon: number; nom: string; cards: HTMLElement[] }>();
       for (const c of cards) {
         if (!visible.has(c)) continue;
@@ -277,6 +280,7 @@ const clientStrings = {
           ul.append(li);
         }
         box.append(ul);
+        pts.push([g.lat, g.lon]);
         L.circleMarker([g.lat, g.lon], {
           radius: 6 + Math.min(g.cards.length, 6),
           color: '#fff',
@@ -287,15 +291,21 @@ const clientStrings = {
           .bindPopup(box)
           .addTo(markers);
       }
-      const located = [...visible].filter((c) => lieuxOf(c).length).length;
-      $('mapinfo').textContent = f(S.mapInfo, { located, total: visible.size });
+      if (!fitted && pts.length) {
+        fitted = true;
+        map.fitBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 6 });
+      }
+      const noPoint = [...visible].filter((c) => !lieuxOf(c).length);
+      const located = visible.size - noPoint.length;
+      const national = noPoint.filter((c) => ['nationale', 'internationale'].includes(c.dataset.portee ?? '')).length;
+      $('mapinfo').textContent = f(S.mapInfo, { located, national, unknown: noPoint.length - national });
     }
 
     function apply() {
       const q = $('q').value.trim().toLowerCase();
       const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
       const themes = checked('theme'), formats = checked('format'), parts = checked('participer'), causes = checked('cause');
-      const cag = $('cagnotte').checked, ver = $('verified').checked;
+      const cag = $('cagnotte').checked, ver = $('verified').checked, noLieu = $('nolieu').checked;
       const visible = new Set<HTMLElement>();
       for (const c of cards) {
         const d = c.dataset;
@@ -309,6 +319,7 @@ const clientStrings = {
           (!formats.length || formats.some((x) => fo.includes(x))) &&
           (!causes.length || causes.some((x) => ca.includes(x))) &&
           (!parts.length || parts.some((x) => pa.includes(x))) &&
+          (!noLieu || !lieuxOf(c).length) &&
           (!cag || d.cagnotte === '1') &&
           (!ver || d.verified === '1');
         c.hidden = !ok;

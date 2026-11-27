@@ -84,7 +84,7 @@ export const en: DeepPartial<Translation> = {
     'Work in progress. Links marked "To verify" have not been checked: always make sure a fundraiser is official before donating. This site stores no data about you and loads no external service.',
   nav: { about: 'About', back: '← Back to the directory' },
   mapLabel: 'Map of places of action',
-  mapInfo: '{located} of {total} result(s) shown on the map. The others have no place of action yet.',
+  mapInfo: '{located} on the map · {national} national or international (no point) · {unknown} with no place given.',
   mapUnavailable: 'Base map unavailable; markers still work.',
   filters: {
     label: 'Filters',
@@ -97,6 +97,7 @@ export const en: DeepPartial<Translation> = {
     cause: 'Cause',
     participate: 'How to take part',
     volunteerHint: 'To search for volunteering missions, see',
+    noPlace: 'No specific place',
     withFunding: 'With fundraiser',
     verifiedOnly: 'Verified only',
     reset: 'Reset',

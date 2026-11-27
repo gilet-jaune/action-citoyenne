@@ -85,7 +85,7 @@ export const fr = {
   nav: { about: 'À propos', back: "← Retour à l'annuaire" },
   mapLabel: "Carte des lieux d'action",
   mapInfo:
-    "{located} sur {total} résultat(s) localisé(s) sur la carte. Les autres n'ont pas encore de lieu d'action renseigné.",
+    "{located} sur la carte · {national} de portée nationale ou internationale (pas de point) · {unknown} sans lieu renseigné.",
   mapUnavailable: 'Fond de carte indisponible, les repères restent utilisables.',
   filters: {
     label: 'Filtres',
@@ -98,6 +98,7 @@ export const fr = {
     cause: 'Cause défendue',
     participate: 'Comment participer',
     volunteerHint: 'Pour chercher une mission de bénévolat, voir',
+    noPlace: 'Sans lieu précis',
     withFunding: 'Avec cagnotte',
     verifiedOnly: 'Vérifiées uniquement',
     reset: 'Réinitialiser',

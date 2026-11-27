@@ -2196,7 +2196,14 @@
       ],
       "causes": [],
       "categorisation_a_valider": true,
-      "lieux": [],
+      "lieux": [
+        {
+          "nom": "Bretagne",
+          "pays": "France",
+          "lat": 48.2,
+          "lon": -2.93
+        }
+      ],
       "langues": [
         "fr",
         "br"
@@ -2232,7 +2239,7 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Enquêtes d'intérêt général en Bretagne, en français et en breton (selon son site). Statut juridique, financement, thématiques et portée à vérifier.",
+        "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Enquêtes d'intérêt général en Bretagne, en français et en breton (selon son site). Statut juridique, financement, thématiques et portée à vérifier. Marqueur de carte au centre approximatif de la région Bretagne (zone d'action déclarée), non lié à une adresse.",
         "alerte_juridique": false
       },
       "source_signalement": "liste proposée par le mainteneur",
