@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "derniere_mise_a_jour": "2026-11-27",
   "legende": {
     "statut_verification": [
@@ -97,7 +97,16 @@
       "securite"
     ],
     "causes_note": "Causes que l'acteur affiche lui-même (bio, site, statuts). Ne jamais déduire une cause. Proposer un ajout au vocabulaire via une issue.",
-    "identifiants": "siren (9 chiffres) et rna (W + 9 chiffres) : identifiants publics officiels de la structure, à renseigner seulement s'ils sont confirmés par la source officielle. Ne jamais stocker de données sur les dirigeants."
+    "identifiants": "siren (9 chiffres) et rna (W + 9 chiffres) : identifiants publics officiels de la structure, à renseigner seulement s'ils sont confirmés par la source officielle. Ne jamais stocker de données sur les dirigeants.",
+    "metiers": [
+      "journaliste",
+      "reporter",
+      "photographe",
+      "videaste",
+      "createur_contenu",
+      "redaction"
+    ],
+    "metiers_note": "Profession ou rôle tel que l'acteur se présente lui-même (bio, site). 'redaction' = média collectif. Vide pour les associations, ONG et collectifs. Ne jamais déduire un statut (ex. carte de presse)."
   },
   "entrees": [
     {
@@ -151,7 +160,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "pike",
@@ -208,7 +220,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "reporter"
+      ]
     },
     {
       "id": "glupatate",
@@ -263,7 +278,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "createur_contenu"
+      ]
     },
     {
       "id": "mediapart",
@@ -326,7 +344,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "cerveaux_non_disponibles",
@@ -385,7 +406,10 @@
         "climat_environnement"
       ],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "mediacites",
@@ -466,7 +490,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "next",
@@ -521,7 +548,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "politis",
@@ -577,7 +607,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "rue89_strasbourg",
@@ -639,7 +672,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "rue89_lyon",
@@ -701,7 +737,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "rue89_bordeaux",
@@ -763,7 +802,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "arret_sur_images",
@@ -820,7 +862,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "reflets",
@@ -876,7 +921,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "la_deferlante",
@@ -932,7 +980,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "marsactu",
@@ -995,7 +1046,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "le_poulpe",
@@ -1048,7 +1102,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "mirisklv",
@@ -1104,7 +1161,11 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "journaliste",
+        "reporter"
+      ]
     },
     {
       "id": "mlb_picturr",
@@ -1167,7 +1228,11 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "photographe",
+        "videaste"
+      ]
     },
     {
       "id": "svxd_mind",
@@ -1221,7 +1286,11 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "journaliste",
+        "photographe"
+      ]
     },
     {
       "id": "lephotographe_demetz",
@@ -1285,7 +1354,11 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "reporter",
+        "photographe"
+      ]
     },
     {
       "id": "radar_france",
@@ -1343,7 +1416,10 @@
       "participer": [],
       "causes": [],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "solidarites_cusset",
@@ -1414,7 +1490,8 @@
         "solidarite_precarite"
       ],
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "sea_shepherd_france",
@@ -1478,7 +1555,8 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "siren": "498870377",
-      "rna": "W751178577"
+      "rna": "W751178577",
+      "metiers": []
     },
     {
       "id": "extinction_rebellion_france",
@@ -1547,7 +1625,8 @@
       },
       "source_signalement": "fourni par l'utilisateur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "reporterre",
@@ -1603,7 +1682,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "basta",
@@ -1664,7 +1746,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "disclose",
@@ -1725,7 +1810,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "streetpress",
@@ -1786,7 +1874,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "les_jours",
@@ -1841,7 +1932,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "canard_enchaine",
@@ -1897,7 +1991,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "alternatives_economiques",
@@ -1953,7 +2050,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "monde_diplomatique",
@@ -2009,7 +2109,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "humanite",
@@ -2065,7 +2168,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "fakir",
@@ -2121,7 +2227,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "rapports_de_force",
@@ -2176,7 +2285,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "splann",
@@ -2244,7 +2356,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "redaction"
+      ]
     },
     {
       "id": "thinkerview",
@@ -2300,7 +2415,10 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": [
+        "createur_contenu"
+      ]
     },
     {
       "id": "rsf",
@@ -2364,7 +2482,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "ldh",
@@ -2429,7 +2548,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": "784578726",
-      "rna": "W751030432"
+      "rna": "W751030432",
+      "metiers": []
     },
     {
       "id": "amnesty_france",
@@ -2497,7 +2617,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": "308238401",
-      "rna": "W759000092"
+      "rna": "W759000092",
+      "metiers": []
     },
     {
       "id": "gisti",
@@ -2553,7 +2674,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": "315131573",
-      "rna": "W751034263"
+      "rna": "W751034263",
+      "metiers": []
     },
     {
       "id": "desarmons_les",
@@ -2609,7 +2731,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "anticor",
@@ -2670,7 +2793,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "transparency_france",
@@ -2731,7 +2855,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": "425138393",
-      "rna": "W922001074"
+      "rna": "W922001074",
+      "metiers": []
     },
     {
       "id": "greenpeace_france",
@@ -2791,7 +2916,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "amis_de_la_terre",
@@ -2851,7 +2977,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     },
     {
       "id": "notre_affaire_a_tous",
@@ -2918,7 +3045,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": "842790735",
-      "rna": "W751230397"
+      "rna": "W751230397",
+      "metiers": []
     },
     {
       "id": "attac_france",
@@ -2980,7 +3108,8 @@
       },
       "source_signalement": "liste proposée par le mainteneur",
       "siren": null,
-      "rna": null
+      "rna": null,
+      "metiers": []
     }
   ]
 }

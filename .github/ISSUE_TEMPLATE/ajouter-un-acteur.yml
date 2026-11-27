@@ -70,6 +70,11 @@ body:
     attributes:
       label: Portée et lieu (local, régional, national… + ville/région)
   - type: input
+    id: metiers
+    attributes:
+      label: Profession ou rôle (tel que la personne ou le média se présente)
+      description: Journaliste, reporter, photographe, vidéaste, créateur de contenu, rédaction… Ne rien déduire.
+  - type: input
     id: causes
     attributes:
       label: Causes défendues (telles que l'acteur les affiche lui-même)

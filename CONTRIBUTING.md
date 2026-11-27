@@ -7,6 +7,7 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
 1. Forkez, puis ajoutez un objet dans `entrees` de `src/data/annuaire.json` en copiant une entrée existante.
 2. `id` : minuscules, chiffres et `_` ; unique.
 3. Valeurs de `type` (journaliste, média, créateur, association, ong, collectif_citoyen), `portee`, `thematique`, `formats` : voir `legende` dans le fichier.
+   - `metiers` : profession ou rôle que la personne ou le média affiche lui-même (journaliste, reporter, photographe, vidéaste, créateur de contenu, rédaction), parmi `legende.metiers`. Vide pour une association ou un collectif. Ne jamais déduire un statut.
    - `causes` : causes que l'acteur affiche **lui-même** (bio, site, statuts), parmi `legende.causes`. Ne jamais en déduire une. Pour ajouter une cause au vocabulaire, ouvrez une issue.
    - `participer` : façons de s'impliquer `{ type, url }` (adherer, benevolat, petition, evenement, newsletter, rejoindre_groupe).
    - `lieux` : lieux d'action `{ nom, pays, lat, lon }`, 2 décimales max (ville ou région, jamais une adresse).
