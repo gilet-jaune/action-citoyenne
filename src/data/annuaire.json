@@ -1140,6 +1140,59 @@
         "notes": "Compte Instagram public fourni par l'utilisateur, consulté le 2026-11-27. Nom affiché « Sacha orlandini · Le photographe de Metz », catégorie « Journalist », bio « Reporter », basé à Metz. Contenu mixte : photos de manifestations (Paris), concerts, sport, publications sur le matériel photo. La bio annonce des partenariats de marque (Fujifilm France, Insta360, Digit-photo) : indépendance économique à examiner. Liens de la bio non retenus : site d'un partenaire (digit-photo.com) et lien d'affiliation Insta360. Lieu = ville de base, à remplacer par les lieux d'action. Thématiques, autres réseaux et cagnotte à identifier."
       },
       "source_signalement": "fourni par l'utilisateur"
+    },
+    {
+      "id": "radar_france",
+      "nom": "Radar France",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "social",
+        "manifestations"
+      ],
+      "formats": [
+        "video",
+        "infographie"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [
+        "fr"
+      ],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": "https://radarfrance.com",
+        "youtube": "https://www.youtube.com/@RadarFrance",
+        "instagram": "https://www.instagram.com/radarfrancemedia/",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": "https://x.com/radarenfrance",
+        "linkedin": null,
+        "tiktok": "https://www.tiktok.com/@radarfrancemedia",
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": "tipeee",
+        "url": "https://fr.tipeee.com/radar-france",
+        "statut": "a_verifier"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Compte Instagram public fourni par l'utilisateur, consulté le 2026-11-27. Bio : « Média indépendant d'actu. Cartes et vidéos à l'appui », avec lien Tipeee. Lien Tipeee, site radarfrance.com et réseaux croisés entre la bio Instagram, la page Tipeee et le site (liens réciproques). Selon sa page Tipeee, le média est né le 25 octobre 2026, refuse la publicité et vise un financement par son public ; à la consultation la page affichait 0 soutien. Ces déclarations ne sont pas vérifiées. Lien Facebook du site non retenu (URL par identifiant). Portée, thématiques et lieux à valider."
+      },
+      "source_signalement": "fourni par l'utilisateur"
     }
   ]
 }
