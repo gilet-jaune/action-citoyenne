@@ -1032,6 +1032,55 @@
         "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-11-27. Bio : « Photographe sportif | Évènement », « basé sur Lyon », catégorie Photography/Videography. Contenu surtout sportif et événementiel, avec quelques images de forces de l'ordre et de manifestations. Pas de mention de journalisme ni de presse ; le mainteneur a choisi de le conserver (2026-11-27). Lieu = ville de base indiquée en bio, à remplacer par les lieux d'action réels. Thématiques, portée, autres réseaux et cagnotte à identifier."
       },
       "source_signalement": "fourni par l'utilisateur"
+    },
+    {
+      "id": "svxd_mind",
+      "nom": "Selma Sadkane (@svxd.mind)",
+      "type": "journaliste_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "manifestations",
+        "a_determiner"
+      ],
+      "formats": [
+        "photo"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "langues": [],
+      "description": {
+        "fr": null,
+        "en": null
+      },
+      "reseaux": {
+        "site": null,
+        "youtube": null,
+        "instagram": "https://www.instagram.com/svxd.mind",
+        "facebook": null,
+        "bluesky": null,
+        "mastodon": null,
+        "x": null,
+        "linkedin": null,
+        "tiktok": null,
+        "threads": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Compte Instagram public fourni par l'utilisateur, consulté le 2026-11-27. Nom affiché « Selma Sadkane ». Bio (en anglais) : « Photojournalist and Documentary photographer based in southern France / Morocco », mention de l'Université de Perpignan Via Domitia. Contenu : photographies, dont des scènes de manifestations et de forces de l'ordre. « Indépendant » non établi (statut, employeur, financement). Langue de publication, lieux d'action précis, thématiques, autres réseaux et cagnotte à identifier."
+      },
+      "source_signalement": "fourni par l'utilisateur"
     }
   ]
 }
