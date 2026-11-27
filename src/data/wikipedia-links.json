@@ -1,4 +1,19 @@
 {
+  "alternatives_economiques": {
+    "qid": "Q2840427",
+    "sitelinks": {
+      "en": "Alternatives économiques",
+      "fr": "Alternatives économiques"
+    },
+    "verified": "2026-11-27"
+  },
+  "amnesty_france": {
+    "qid": "Q20666304",
+    "sitelinks": {
+      "fr": "Amnesty International France"
+    },
+    "verified": "2026-11-27"
+  },
   "arret_sur_images": {
     "qid": "Q703888",
     "sitelinks": {
@@ -7,6 +22,10 @@
     },
     "verified": "2026-11-27"
   },
+  "basta": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
   "blast": {
     "qid": "Q107907866",
     "sitelinks": {
@@ -14,14 +33,55 @@
     },
     "verified": "2026-11-27"
   },
+  "canard_enchaine": {
+    "qid": "Q13709",
+    "sitelinks": {
+      "en": "Le Canard enchaîné",
+      "fr": "Le Canard enchaîné"
+    },
+    "verified": "2026-11-27"
+  },
   "cerveaux_non_disponibles": {
     "qid": null,
     "checked": "2026-11-27"
+  },
+  "disclose": {
+    "qid": "Q65149621",
+    "sitelinks": {
+      "fr": "Disclose"
+    },
+    "verified": "2026-11-27"
+  },
+  "extinction_rebellion_france": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "fakir": {
+    "qid": "Q3064698",
+    "sitelinks": {
+      "fr": "Fakir (journal)"
+    },
+    "verified": "2026-11-27"
   },
   "la_deferlante": {
     "qid": "Q108680087",
     "sitelinks": {
       "fr": "La Déferlante (magazine)"
+    },
+    "verified": "2026-11-27"
+  },
+  "ldh": {
+    "qid": "Q1429947",
+    "sitelinks": {
+      "en": "Human Rights League (France)",
+      "fr": "Ligue des droits de l'Homme (France)"
+    },
+    "verified": "2026-11-27"
+  },
+  "les_jours": {
+    "qid": "Q22681427",
+    "sitelinks": {
+      "fr": "Les Jours"
     },
     "verified": "2026-11-27"
   },
@@ -47,6 +107,14 @@
     },
     "verified": "2026-11-27"
   },
+  "monde_diplomatique": {
+    "qid": "Q858121",
+    "sitelinks": {
+      "en": "Le Monde diplomatique",
+      "fr": "Le Monde diplomatique"
+    },
+    "verified": "2026-11-27"
+  },
   "next": {
     "qid": "Q85788885",
     "sitelinks": {
@@ -62,9 +130,32 @@
     },
     "verified": "2026-11-27"
   },
+  "radar_france": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "rapports_de_force": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
   "reflets": {
     "qid": null,
     "checked": "2026-11-27"
+  },
+  "reporterre": {
+    "qid": "Q28495146",
+    "sitelinks": {
+      "fr": "Reporterre"
+    },
+    "verified": "2026-11-27"
+  },
+  "rsf": {
+    "qid": "Q154330",
+    "sitelinks": {
+      "en": "Reporters Without Borders",
+      "fr": "Reporters sans frontières"
+    },
+    "verified": "2026-11-27"
   },
   "rue89_bordeaux": {
     "qid": null,
@@ -81,6 +172,35 @@
     "qid": "Q121031954",
     "sitelinks": {
       "fr": "Rue89 Strasbourg"
+    },
+    "verified": "2026-11-27"
+  },
+  "sea_shepherd_france": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "solidarites_cusset": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "splann": {
+    "qid": "Q115645900",
+    "sitelinks": {
+      "fr": "Splann !"
+    },
+    "verified": "2026-11-27"
+  },
+  "streetpress": {
+    "qid": "Q3500224",
+    "sitelinks": {
+      "fr": "StreetPress"
+    },
+    "verified": "2026-11-27"
+  },
+  "thinkerview": {
+    "qid": "Q49271419",
+    "sitelinks": {
+      "fr": "Thinkerview"
     },
     "verified": "2026-11-27"
   }
