@@ -105,6 +105,32 @@ export const fr = {
   participateLabel: 'Participer',
   footer:
     'Données mises à jour le {date}. Une erreur, un oubli ? Proposez une correction via une issue ou une Pull Request.',
+  resources: {
+    title: 'Aller plus loin',
+    intro: "Ces plateformes externes complètent l'annuaire. Elles sont indépendantes de ce site, qui ne contrôle pas leur contenu.",
+    groups: [
+      {
+        h: 'Trouver une mission de bénévolat',
+        items: [
+          { label: 'JeVeuxAider.gouv.fr', href: 'https://www.jeveuxaider.gouv.fr/organisations', desc: 'Plateforme publique : associations et missions, sur le terrain ou à distance.' },
+          { label: 'HelloAsso', href: 'https://www.helloasso.com/e/cat/benevolat', desc: "Annuaire d'associations : bénévolat, adhésions et événements." },
+        ],
+      },
+      {
+        h: 'Donner à une association',
+        items: [
+          { label: 'Dons-legs.com', href: 'https://www.dons-legs.com/v2/', desc: 'Guide des organismes habilités à recevoir des dons déductibles.' },
+        ],
+      },
+      {
+        h: "Vérifier l'indépendance d'un média",
+        items: [
+          { label: 'Qui possède les médias ?', href: 'https://quipossede.fr/index.html', desc: 'Les propriétaires des médias français.' },
+          { label: 'Spiil : liste des médias indépendants', href: 'https://www.spiil.org/liste-medias-independants/', desc: "Liste tenue par le Syndicat de la presse indépendante d'information en ligne." },
+        ],
+      },
+    ],
+  },
   aboutTitle: 'À propos',
   aboutDescription:
     "Pourquoi cet annuaire existe : centraliser comment suivre, rejoindre et financer les acteurs qui œuvrent pour la population, à l'abri des milliardaires et des grands groupes qui possèdent les médias.",

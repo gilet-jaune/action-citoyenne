@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import data from '../data/annuaire.json';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
+import Resources from './Resources.astro';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
 
 interface Props {
@@ -188,6 +189,8 @@ const clientStrings = {
       })
     }
   </main>
+
+  <Resources lang={lang} />
 
   <footer>
     <p>

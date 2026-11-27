@@ -1,0 +1,31 @@
+---
+import { getUi, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const r = getUi(lang).resources;
+---
+
+<section class="resources" aria-labelledby="resources-title">
+  <h2 id="resources-title">{r.title}</h2>
+  <p class="hint">{r.intro}</p>
+  <div class="rgrid">
+    {
+      r.groups.map((g) => (
+        <div>
+          <h3>{g.h}</h3>
+          <ul>
+            {g.items.map((i) => (
+              <li>
+                <a href={i.href} rel="noopener noreferrer" target="_blank">{i.label}</a>
+                <span>{i.desc}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</section>

@@ -103,6 +103,32 @@ export const en: DeepPartial<Translation> = {
   legalAlert: 'Legal review in progress: no funding link shown.',
   participateLabel: 'Take part',
   footer: 'Data last updated {date}. A mistake or an omission? Suggest a fix with an issue or a pull request.',
+  resources: {
+    title: 'Go further',
+    intro: 'These external platforms complement the directory. They are independent of this site, which does not control their content.',
+    groups: [
+      {
+        h: 'Find a volunteering mission',
+        items: [
+          { label: 'JeVeuxAider.gouv.fr', href: 'https://www.jeveuxaider.gouv.fr/organisations', desc: 'Public platform: associations and missions, on site or remote (in French).' },
+          { label: 'HelloAsso', href: 'https://www.helloasso.com/e/cat/benevolat', desc: 'Association directory: volunteering, memberships and events (in French).' },
+        ],
+      },
+      {
+        h: 'Donate to an association',
+        items: [
+          { label: 'Dons-legs.com', href: 'https://www.dons-legs.com/v2/', desc: 'Guide to organisations authorised to receive tax-deductible gifts (in French).' },
+        ],
+      },
+      {
+        h: "Check a media outlet's independence",
+        items: [
+          { label: 'Qui possède les médias ?', href: 'https://quipossede.fr/index.html', desc: 'Who owns the French media (in French).' },
+          { label: 'Spiil: independent media list', href: 'https://www.spiil.org/liste-medias-independants/', desc: 'List kept by the union of independent online news publishers (in French).' },
+        ],
+      },
+    ],
+  },
   aboutTitle: 'About',
   aboutDescription:
     'Why this directory exists: to centralise how to follow, join and fund the people and groups working for the population, away from the billionaires and large groups that own the media.',

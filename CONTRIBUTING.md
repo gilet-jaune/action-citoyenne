@@ -25,6 +25,11 @@ Critères sur la structure, le financement et la licéité, jamais sur la cause 
 
 Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `verification.alerte_juridique` à `true` : aucun lien de financement n'est alors accepté ni affiché. En cas de doute, ouvrez une issue plutôt que d'ajouter le lien.
 
+## Sources utiles pour vérifier
+- Propriété d'un média : [Qui possède les médias ?](https://quipossede.fr/index.html)
+- Page de don ou d'adhésion d'une association : la page officielle sur HelloAsso, ou le site de l'association.
+- Missions de bénévolat : [JeVeuxAider.gouv.fr](https://www.jeveuxaider.gouv.fr/organisations).
+
 ## Règles
 - Liens officiels uniquement, en https, annoncés par l'acteur lui-même.
 - Uniquement des comptes et sites publics, présentés tels qu'ils se présentent eux-mêmes : pas de données personnelles (e-mail de contact, adresse, téléphone, photo de profil).
