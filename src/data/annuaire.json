@@ -229,6 +229,462 @@
       "source_signalement": "fourni par l'utilisateur",
       "formats": [],
       "lieux": []
+    },
+    {
+      "id": "mediacites",
+      "nom": "Mediacités",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "regionale",
+      "thematique": [
+        "enquetes",
+        "politique"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Lille",
+          "pays": "France",
+          "lat": 50.63,
+          "lon": 3.06
+        },
+        {
+          "nom": "Lyon",
+          "pays": "France",
+          "lat": 45.76,
+          "lon": 4.84
+        },
+        {
+          "nom": "Nantes",
+          "pays": "France",
+          "lat": 47.22,
+          "lon": -1.55
+        },
+        {
+          "nom": "Toulouse",
+          "pays": "France",
+          "lat": 43.6,
+          "lon": 1.44
+        }
+      ],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/mediacitesinvestigation/",
+        "site": "https://www.mediacites.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "next",
+      "nom": "Next",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": null,
+        "site": "https://next.ink",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "politis",
+      "nom": "Politis",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "politique",
+        "social"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": null,
+        "site": "https://www.politis.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre. Site vérifié. YouTube et Instagram non ajoutés : liens non confirmés sur la page. À compléter."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "rue89_strasbourg",
+      "nom": "Rue89 Strasbourg",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Grand Est",
+        "metropole": "Strasbourg"
+      },
+      "portee": "metropolitaine",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Strasbourg",
+          "pays": "France",
+          "lat": 48.57,
+          "lon": 7.75
+        }
+      ],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/rue89strasbourg/",
+        "site": "https://www.rue89strasbourg.com",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "rue89_lyon",
+      "nom": "Rue89 Lyon",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "metropole": "Lyon"
+      },
+      "portee": "metropolitaine",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Lyon",
+          "pays": "France",
+          "lat": 45.76,
+          "lon": 4.84
+        }
+      ],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/rue89lyon/",
+        "site": "https://www.rue89lyon.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "rue89_bordeaux",
+      "nom": "Rue89 Bordeaux",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "metropole": "Bordeaux"
+      },
+      "portee": "metropolitaine",
+      "thematique": [
+        "information_generale"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Bordeaux",
+          "pays": "France",
+          "lat": 44.84,
+          "lon": -0.58
+        }
+      ],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/rue89_bordeaux/",
+        "site": "https://rue89bordeaux.com",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "arret_sur_images",
+      "nom": "Arrêt sur images",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "politique"
+      ],
+      "formats": [
+        "video",
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/arretsurimages_net/",
+        "site": "https://www.arretsurimages.net",
+        "youtube": "https://www.youtube.com/arretsurimagesmedia"
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "reflets",
+      "nom": "Reflets",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "information_generale",
+        "enquetes"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": "https://www.instagram.com/reflets.info/",
+        "site": "https://reflets.info",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "la_deferlante",
+      "nom": "La Déferlante",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": "nationale",
+      "thematique": [
+        "social",
+        "droits_humains"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": null,
+        "site": "https://revueladeferlante.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre. Site vérifié ; réseaux non relevés (page tronquée à la vérification). Thématiques à valider."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "marsactu",
+      "nom": "Marsactu",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "metropole": "Marseille"
+      },
+      "portee": "metropolitaine",
+      "thematique": [
+        "information_generale",
+        "enquetes"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [
+        {
+          "nom": "Marseille",
+          "pays": "France",
+          "lat": 43.3,
+          "lon": 5.37
+        }
+      ],
+      "reseaux": {
+        "instagram": "https://instagram.com/Marsactu",
+        "site": "https://marsactu.fr",
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner."
+      },
+      "source_signalement": "membre de La Presse Libre"
+    },
+    {
+      "id": "le_poulpe",
+      "nom": "Le Poulpe",
+      "type": "media_independant",
+      "origine": {
+        "pays": "France",
+        "region": null,
+        "metropole": null
+      },
+      "portee": null,
+      "thematique": [
+        "a_determiner"
+      ],
+      "formats": [
+        "article"
+      ],
+      "categorisation_a_valider": true,
+      "lieux": [],
+      "reseaux": {
+        "instagram": null,
+        "site": null,
+        "youtube": null
+      },
+      "cagnotte": {
+        "plateforme": null,
+        "url": null,
+        "statut": "non_renseignee"
+      },
+      "verification": {
+        "statut": "a_verifier",
+        "date": null,
+        "verifie_par": null,
+        "notes": "Membre de La Presse Libre. Domaine le-poulpe.info testé : ne résout pas. Adresse officielle à confirmer avant tout lien."
+      },
+      "source_signalement": "membre de La Presse Libre"
     }
   ]
 }
