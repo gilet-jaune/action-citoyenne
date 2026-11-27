@@ -3,6 +3,7 @@ import data from '../data/annuaire.json';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import ActorBody from './ActorBody.astro';
+import wikiLinks from '../data/wikipedia-links.json';
 import { NETWORKS, pathFor, getUi, type Lang } from '../i18n';
 
 interface Props {
@@ -20,7 +21,14 @@ const parent = parentEntry ? { nom: parentEntry.nom, href: `${base}${pathFor('ac
 const description =
   (e.description as Record<string, string | null> | undefined)?.[lang] ??
   `${e.nom} : ${L(e.type)}${e.portee ? `, ${L(e.portee)}` : ''}. ${t.actor.seoTail}`;
-const links = NETWORKS.map(([k]) => (e.reseaux as Record<string, string | null>)[k]).filter(Boolean);
+const wl = (wikiLinks as Record<string, { qid?: string | null; sitelinks?: Record<string, string> }>)[id];
+const qid = wl?.qid;
+const wikiUrls = Object.entries(wl?.sitelinks ?? {}).map(([l, title]) => `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`);
+const links = [
+  ...NETWORKS.map(([k]) => (e.reseaux as Record<string, string | null>)[k]).filter(Boolean),
+  ...wikiUrls,
+  ...(qid ? [`https://www.wikidata.org/entity/${qid}`] : []),
+];
 const abs = (href: string) => (Astro.site ? new URL(href, Astro.site).href : undefined);
 const homeHref = `${base}${pathFor('home', lang)}`;
 const crumbs = [

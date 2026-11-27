@@ -2,7 +2,9 @@
 // Fiche détaillée d'un acteur. Utilisée par la boîte de dialogue (embeds=false) et par la page dédiée (embeds=true).
 import Icon from './Icon.astro';
 import youtubeIds from '../data/youtube-ids.json';
-import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
+import wikipedia from '../data/wikipedia.json';
+import wikiLinks from '../data/wikipedia-links.json';
+import { NETWORKS, DEFAULT_LANG, pathFor, getUi, fmt, type Lang } from '../i18n';
 import { groupSlug, hasOwnContent } from '../lib/groups';
 
 interface Props {
@@ -41,6 +43,26 @@ const rawTags = [
 
 const seenTag = new Set<string>();
 const tagList = rawTags.filter(([, x]) => !seenTag.has(x) && !!seenTag.add(x));
+
+// Extrait Wikipédia : instantané daté (voir scripts/fetch-wikipedia.mjs). Jamais d'appel réseau au chargement.
+// Un extrait plus vieux que 180 jours n'est plus affiché (le renouvellement a lieu tous les 90 jours).
+type Wiki = { title: string; extract: string; url: string; fetched: string };
+const MAX_AGE_DAYS = 180;
+const wikiAll = ((wikipedia as Record<string, Record<string, Wiki>>)[e.id] ?? {}) as Record<string, Wiki>;
+const wikiFresh = (x?: Wiki) => !!x && (Date.now() - Date.parse(x.fetched)) / 864e5 <= MAX_AGE_DAYS;
+const wikiLang = [lang, DEFAULT_LANG, 'en', ...Object.keys(wikiAll)].find((l) => wikiFresh(wikiAll[l]));
+const wiki = wikiLang ? wikiAll[wikiLang] : null;
+const wikiLangName = wikiLang ? (new Intl.DisplayNames([lang], { type: 'language' }).of(wikiLang) ?? wikiLang) : '';
+// Liens d'articles (vérifiés par le site officiel Wikidata, voir scripts/lookup-wikipedia.mjs) : langue de la page d'abord.
+const sitelinks = ((wikiLinks as Record<string, { qid?: string | null; sitelinks?: Record<string, string> }>)[e.id]?.sitelinks ?? {}) as Record<string, string>;
+const wikiRow = Object.entries(sitelinks)
+  .sort(([a], [b]) => (a === lang ? -1 : b === lang ? 1 : a.localeCompare(b)))
+  .map(([l, title]) => ({
+    l,
+    href: `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`,
+    name: new Intl.DisplayNames([lang], { type: 'language' }).of(l) ?? l,
+  }));
+const wikiHistory = wiki && wikiLang ? `https://${wikiLang}.wikipedia.org/w/index.php?title=${encodeURIComponent(wiki.title.replace(/ /g, '_'))}&action=history` : '';
 
 // Contenus intégrables sans clé d'API (chargés seulement après un clic).
 const seg = (u: string | null, i: number) => {
@@ -81,6 +103,35 @@ const items = [
   </p>
   {tagList.length > 0 && <ul class="tags">{tagList.map(([c, x]) => <li class={c}>{L(x)}</li>)}</ul>}
   {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
+
+  {
+    wikiRow.length > 0 && (
+      <section>
+        <h3>{A.seeAlso}</h3>
+        <ul class="netlist">
+          {wikiRow.map((w) => <li><a class="net" href={w.href} hreflang={w.l} rel="noopener noreferrer" target="_blank"><Icon name="wikipedia" /> <span>Wikipedia · {w.name}</span></a></li>)}
+        </ul>
+        <p class="hint">{A.wikiExternal}</p>
+      </section>
+    )
+  }
+
+  {
+    wiki && wikiLang && (
+      <section class="wiki">
+        <h3>{A.wikiTitle}</h3>
+        <blockquote class="wiki-extract" lang={wikiLang}>{wiki.extract}</blockquote>
+        <p class="wiki-src">
+          {A.wikiSource} <a href={wiki.url} rel="noopener noreferrer" target="_blank">Wikipedia · {wiki.title}</a>
+          · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer license" target="_blank">CC BY-SA 4.0</a>
+          · <a href={wikiHistory} rel="noopener noreferrer" target="_blank">{A.wikiHistory}</a>
+          · {fmt(A.wikiFetched, { date: wiki.fetched })}
+          {wikiLang !== lang && <> · {fmt(A.wikiOtherLang, { language: wikiLangName })}</>}
+          · {A.wikiNote}
+        </p>
+      </section>
+    )
+  }
 
   <section>
     <h3>{A.follow}</h3>

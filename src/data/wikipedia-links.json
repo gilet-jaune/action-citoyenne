@@ -1,0 +1,87 @@
+{
+  "arret_sur_images": {
+    "qid": "Q703888",
+    "sitelinks": {
+      "en": "Arrêt sur images",
+      "fr": "Arrêt sur images"
+    },
+    "verified": "2026-11-27"
+  },
+  "blast": {
+    "qid": "Q107907866",
+    "sitelinks": {
+      "fr": "Blast (média)"
+    },
+    "verified": "2026-11-27"
+  },
+  "cerveaux_non_disponibles": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "la_deferlante": {
+    "qid": "Q108680087",
+    "sitelinks": {
+      "fr": "La Déferlante (magazine)"
+    },
+    "verified": "2026-11-27"
+  },
+  "marsactu": {
+    "qid": "Q16663511",
+    "sitelinks": {
+      "fr": "Marsactu"
+    },
+    "verified": "2026-11-27"
+  },
+  "mediacites": {
+    "qid": "Q47529515",
+    "sitelinks": {
+      "fr": "Mediacités"
+    },
+    "verified": "2026-11-27"
+  },
+  "mediapart": {
+    "qid": "Q619342",
+    "sitelinks": {
+      "en": "Mediapart",
+      "fr": "Mediapart"
+    },
+    "verified": "2026-11-27"
+  },
+  "next": {
+    "qid": "Q85788885",
+    "sitelinks": {
+      "fr": "Next (site web)"
+    },
+    "verified": "2026-11-27"
+  },
+  "politis": {
+    "qid": "Q511952",
+    "sitelinks": {
+      "en": "Politis (magazine)",
+      "fr": "Politis"
+    },
+    "verified": "2026-11-27"
+  },
+  "reflets": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "rue89_bordeaux": {
+    "qid": null,
+    "checked": "2026-11-27"
+  },
+  "rue89_lyon": {
+    "qid": "Q121031939",
+    "sitelinks": {
+      "fr": "Rue89 Lyon"
+    },
+    "verified": "2026-11-27"
+  },
+  "rue89_strasbourg": {
+    "qid": "Q121031954",
+    "sitelinks": {
+      "fr": "Rue89 Strasbourg"
+    },
+    "verified": "2026-11-27"
+  }
+}
