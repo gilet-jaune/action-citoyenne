@@ -35,3 +35,8 @@ Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `
 - Liens officiels uniquement, en https, annoncés par l'acteur lui-même.
 - Uniquement des comptes et sites publics, présentés tels qu'ils se présentent eux-mêmes : pas de données personnelles (e-mail de contact, adresse, téléphone, photo de profil).
 - Les mainteneurs vérifient chaque lien de financement avant de passer l'entrée en `verifiee`.
+
+## Maintenance
+- `npm run health` : vérifie les liens (site, YouTube, financement, participation) et, pour les entrées avec `siren`, le statut au registre officiel. Écrit `health-report.md` ; ne modifie aucune donnée.
+- `node scripts/lookup-ids.mjs [id…]` : propose des `siren` / `rna` depuis l'API ouverte Recherche d'entreprises, à valider à la main (jamais de données sur les dirigeants).
+- Le workflow `health.yml` lance le contrôle chaque lundi et met à jour une issue « Rapport de santé » si quelque chose est à examiner.

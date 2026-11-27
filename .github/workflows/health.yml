@@ -1,0 +1,40 @@
+name: Health check
+
+# Contrôle hebdomadaire des liens et du statut officiel des structures.
+# Ne modifie aucune donnée : ouvre ou met à jour UNE issue « Rapport de santé » pour le mainteneur.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # chaque lundi, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: health
+  cancel-in-progress: true
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: check
+        run: node scripts/check-health.mjs
+      - name: Open or update the maintenance issue
+        if: steps.check.outputs.has_findings == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create maintenance --description "Contrôles automatiques" --color 5319e7 --force
+          existing=$(gh issue list --label maintenance --state open --search "Rapport de santé in:title" --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file health-report.md
+          else
+            gh issue create --title "Rapport de santé des liens et des statuts" --label maintenance --body-file health-report.md
+          fi
