@@ -49,7 +49,13 @@
     ],
     "lieux": "Lieux d'action : [{ \"nom\": \"Paris\", \"pays\": \"France\", \"lat\": 48.86, \"lon\": 2.35 }]. Précision max 2 décimales (ville/région, jamais une adresse).",
     "langues": "Codes ISO 639-1 des langues de publication, ex. [\"fr\",\"en\"]. [] = inconnu.",
-    "description": "Texte court facultatif par langue : { \"fr\": \"…\", \"en\": \"…\" }. Pas de contenu promotionnel."
+    "description": "Texte court facultatif par langue : { \"fr\": \"…\", \"en\": \"…\" }. Pas de contenu promotionnel.",
+    "statut_cagnotte": [
+      "non_renseignee",
+      "a_verifier",
+      "active",
+      "fermee"
+    ]
   },
   "entrees": [
     {
@@ -75,7 +81,8 @@
         "mastodon": null,
         "x": "https://x.com/blast_france",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -101,8 +108,8 @@
     },
     {
       "id": "pike",
-      "nom": "Pike (orthographe à confirmer)",
-      "type": "createur_contenu",
+      "nom": "Pike",
+      "type": "journaliste_independant",
       "origine": {
         "pays": null,
         "region": null,
@@ -110,7 +117,8 @@
       },
       "portee": null,
       "thematique": [
-        "a_determiner"
+        "information_generale",
+        "social"
       ],
       "categorisation_a_valider": true,
       "reseaux": {
@@ -122,7 +130,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": null,
-        "tiktok": null
+        "tiktok": "https://www.tiktok.com/@pikefr",
+        "threads": "https://www.threads.net/@pikefr"
       },
       "cagnotte": {
         "plateforme": null,
@@ -133,12 +142,17 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Signalé à l'oral, orthographe incertaine. Compte Instagram fourni par l'utilisateur, non vérifié : la page n'a pas pu être consultée automatiquement (accès refusé par robots.txt). Origine, portée, tags et cagnotte à identifier."
+        "notes": "Signalé à l'oral. Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Nom affiché « PIKE. » : orthographe confirmée. Se présente comme « reporter indépendant », « images originales », « actu & société » : type, thématiques et formats déduits de cette bio, à valider. Origine, portée, lieux et cagnotte à identifier."
       },
       "source_signalement": "mention orale",
-      "formats": [],
+      "formats": [
+        "photo",
+        "video"
+      ],
       "lieux": [],
-      "langues": [],
+      "langues": [
+        "fr"
+      ],
       "description": {
         "fr": null,
         "en": null
@@ -160,30 +174,35 @@
       "categorisation_a_valider": true,
       "reseaux": {
         "site": null,
-        "youtube": null,
+        "youtube": "https://www.youtube.com/@glupatate",
         "instagram": "https://www.instagram.com/glupatate",
-        "facebook": null,
+        "facebook": "https://www.facebook.com/GlupatateShorts/",
         "bluesky": null,
         "mastodon": null,
-        "x": null,
+        "x": "https://x.com/glupatate",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": "https://www.tiktok.com/@glupatate",
+        "threads": "https://www.threads.net/@glupatate"
       },
       "cagnotte": {
-        "plateforme": null,
-        "url": null,
-        "statut": "non_renseignee"
+        "plateforme": "tipeee",
+        "url": "https://fr.tipeee.com/glupatate",
+        "statut": "a_verifier"
       },
       "verification": {
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Signalé à l'oral. Compte Instagram fourni par l'utilisateur, non vérifié. Chaîne YouTube mentionnée sans URL : à compléter. Origine, portée, tags et cagnotte à identifier."
+        "notes": "Signalé à l'oral. Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Réseaux et lien Tipeee repris de la page Linktree officielle, elle-même liée dans la bio Instagram (« actu, montages & shitpost »). Tipeee non encore contrôlé (page active, destinataire). Thématique, origine, portée et lieux à identifier."
       },
       "source_signalement": "mention orale",
-      "formats": [],
+      "formats": [
+        "video"
+      ],
       "lieux": [],
-      "langues": [],
+      "langues": [
+        "fr"
+      ],
       "description": {
         "fr": null,
         "en": null
@@ -213,7 +232,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -248,8 +268,8 @@
     },
     {
       "id": "cerveaux_non_disponibles",
-      "nom": "Cerveaux non disponibles (nom à confirmer)",
-      "type": "createur_contenu",
+      "nom": "Cerveaux Non Disponibles",
+      "type": "media_independant",
       "origine": {
         "pays": null,
         "region": null,
@@ -257,19 +277,22 @@
       },
       "portee": null,
       "thematique": [
-        "sciences"
+        "social",
+        "droits_humains",
+        "environnement"
       ],
       "categorisation_a_valider": true,
       "reseaux": {
-        "site": null,
-        "youtube": null,
+        "site": "https://cerveauxnondisponibles.net",
+        "youtube": "https://www.youtube.com/@cerveauxnondisponibles2687",
         "instagram": "https://www.instagram.com/cerveaux_non_disponibles",
-        "facebook": null,
+        "facebook": "https://www.facebook.com/cerveauxnondisponibles",
         "bluesky": null,
         "mastodon": null,
-        "x": null,
+        "x": "https://x.com/CerveauxNon",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": "https://www.threads.net/@cerveaux_non_disponibles"
       },
       "cagnotte": {
         "plateforme": null,
@@ -280,12 +303,14 @@
         "statut": "a_verifier",
         "date": null,
         "verifie_par": null,
-        "notes": "Compte Instagram fourni par l'utilisateur, non vérifié. Thématique proposée d'après le nom du compte seulement. Nom affiché, origine, portée, tags et cagnotte à identifier. Recherche de cagnotte sans résultat à ce stade."
+        "notes": "Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Nom confirmé. Bio : « luttes sociales, antiracistes et climatiques via des contenus indépendants et alternatifs » ; catégorie Instagram « média/presse ». Réseaux relevés sur le site officiel lié dans la bio. Aucune cagnotte repérée. Origine, portée, formats et lieux à identifier."
       },
       "source_signalement": "fourni par l'utilisateur",
       "formats": [],
       "lieux": [],
-      "langues": [],
+      "langues": [
+        "fr"
+      ],
       "description": {
         "fr": null,
         "en": null
@@ -344,7 +369,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": "https://www.linkedin.com/company/mediacit%C3%A9s/",
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -393,7 +419,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": "https://www.linkedin.com/company/nextinpact/",
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -443,7 +470,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -499,7 +527,8 @@
         "mastodon": null,
         "x": "https://twitter.com/rue89strasbourg",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -555,7 +584,8 @@
         "mastodon": null,
         "x": "https://twitter.com/Rue89Lyon",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -611,7 +641,8 @@
         "mastodon": null,
         "x": "https://twitter.com/Rue89Bordeaux",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -662,7 +693,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": "https://www.linkedin.com/company/arretsurimages",
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -712,7 +744,8 @@
         "mastodon": "https://mastodon.social/@reflets",
         "x": "https://twitter.com/_reflets_",
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -762,7 +795,8 @@
         "mastodon": "https://mastodon.social/@ladeferlante",
         "x": null,
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -819,7 +853,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": "https://www.linkedin.com/company/marsactu",
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,
@@ -868,7 +903,8 @@
         "mastodon": null,
         "x": null,
         "linkedin": null,
-        "tiktok": null
+        "tiktok": null,
+        "threads": null
       },
       "cagnotte": {
         "plateforme": null,

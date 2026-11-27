@@ -15,6 +15,7 @@ const HOSTS = {
   x: ['x.com', 'twitter.com'],
   linkedin: ['linkedin.com'],
   tiktok: ['tiktok.com'],
+  threads: ['threads.net', 'threads.com'],
   mastodon: null, // instance libre : seule la validité de l'URL est vérifiée
 };
 // Plateformes de financement reconnues ; toute autre valeur est refusée pour revue manuelle.
@@ -80,6 +81,7 @@ for (const e of data.entrees) {
   }
 
   const c = e.cagnotte ?? {};
+  inList(id, 'cagnotte.statut', c.statut, L.statut_cagnotte);
   if (c.url) {
     if (!c.plateforme) err(id, 'cagnotte.plateforme requise quand une url est fournie');
     else if (!(c.plateforme in FUNDING)) err(id, `cagnotte.plateforme inconnue "${c.plateforme}" (${Object.keys(FUNDING).join(', ')})`);
