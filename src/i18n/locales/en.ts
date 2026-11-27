@@ -74,7 +74,7 @@ const enAbout: Section[] = [
 ];
 
 export const en: DeepPartial<Translation> = {
-  slugs: { home: '', about: 'about', actor: 'actor' },
+  slugs: { home: '', about: 'about', actor: 'actor', group: 'group' },
   siteName: 'Civic Action Directory',
   homeDescription:
     'Independent media, journalists, associations, NGOs and collectives: find them by place, topic, format and language, then follow them, take part and support them directly.',
@@ -150,6 +150,10 @@ export const en: DeepPartial<Translation> = {
     place: 'Place',
     localGroups: 'Local groups',
     partOf: 'Part of',
+    localGroup: 'Local group',
+    supportParent: 'Support {name}',
+    groupInherits: "This group's information is taken from the organisation's official page. Verification, funding and legal status are those of the organisation.",
+    seeParent: "See the organisation's page",
     breadcrumb: 'Breadcrumb',
     crumbHome: 'Directory',
     groupPage: 'Group page',

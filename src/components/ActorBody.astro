@@ -2,7 +2,8 @@
 // Fiche détaillée d'un acteur. Utilisée par la boîte de dialogue (embeds=false) et par la page dédiée (embeds=true).
 import Icon from './Icon.astro';
 import youtubeIds from '../data/youtube-ids.json';
-import { NETWORKS, getUi, fmt, type Lang } from '../i18n';
+import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
+import { groupSlug, hasOwnContent } from '../lib/groups';
 
 interface Props {
   e: any;
@@ -25,7 +26,12 @@ const text = e.description?.[lang] ?? e.description?.fr ?? null;
 const part = (e.participer ?? []) as { type: string; url: string }[];
 const places = (e.lieux ?? []) as { nom: string }[];
 type Group = { nom: string; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
-const groups = (e.groupes_locaux ?? []) as Group[];
+const gbase = import.meta.env.BASE_URL.replace(/\/$/, '');
+const groups = ((e.groupes_locaux ?? []) as Group[]).map((g) => ({
+  ...g,
+  slug: groupSlug(g as { id?: string; nom: string }),
+  page: hasOwnContent(g) ? `${gbase}${pathFor('group', lang, e.id, groupSlug(g as { id?: string; nom: string }))}` : null,
+}));
 const rawTags = [
   ...e.metiers.map((x: string) => ['metier', x]),
   ...e.causes.map((x: string) => ['cause', x]),
@@ -125,8 +131,8 @@ const items = [
         <ul class="grouplist">
           {
             groups.map((g) => (
-              <li>
-                {g.url ? <a class="gname" href={g.url} rel="noopener noreferrer nofollow" target="_blank">{g.nom}</a> : <strong class="gname">{g.nom}</strong>}
+              <li id={`groupe-${g.slug}`}>
+                {g.page ? <a class="gname" href={g.page}>{g.nom}</a> : g.url ? <a class="gname" href={g.url} rel="noopener noreferrer nofollow" target="_blank">{g.nom}</a> : <strong class="gname">{g.nom}</strong>}
                 <span class="gicons">
                   {
                     NETWORKS.filter(([k]) => g.reseaux?.[k]).map(([k, label]) => (

@@ -22,7 +22,7 @@ const TRANSLATIONS: Record<keyof typeof LANG_META, DeepPartial<Translation>> = {
 
 export type Lang = keyof typeof LANG_META;
 export const LANGS = Object.keys(LANG_META) as Lang[];
-export type PageKey = 'home' | 'about' | 'actor';
+export type PageKey = 'home' | 'about' | 'actor' | 'group';
 export const PAGES: PageKey[] = ['home', 'about'];
 
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -41,8 +41,10 @@ export function getUi(lang: Lang): Translation {
 }
 
 /** Chemin d'une page (avec slash final, sans base) : `/`, `/a-propos/`, `/en/`, `/en/about/`. */
-export function pathFor(page: PageKey, lang: Lang, id?: string): string {
-  const slug = getUi(lang).slugs[page];
+export function pathFor(page: PageKey, lang: Lang, id?: string, sub?: string): string {
+  const ui = getUi(lang);
+  const slug = ui.slugs[page];
+  if (page === 'group') return `${lang === DEFAULT_LANG ? '' : `/${lang}`}/${ui.slugs.actor}/${id}/${ui.slugs.group}/${sub}/`;
   const prefix = lang === DEFAULT_LANG ? '' : `/${lang}`;
   return `${prefix}/${slug ? `${slug}/` : ''}${id ? `${id}/` : ''}`.replace(/^$/, '/');
 }

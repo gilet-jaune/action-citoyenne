@@ -5,11 +5,12 @@ interface Props {
   lang: Lang;
   page: PageKey;
   actorId?: string;
+  subId?: string;
 }
-const { lang, page, actorId } = Astro.props;
+const { lang, page, actorId, subId } = Astro.props;
 const t = getUi(lang);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const href = (p: PageKey, l: Lang, id?: string) => `${base}${pathFor(p, l, id)}`;
+const href = (p: PageKey, l: Lang, id?: string, sub?: string) => `${base}${pathFor(p, l, id, sub)}`;
 ---
 
 <nav class="top" aria-label="Navigation">
@@ -17,7 +18,7 @@ const href = (p: PageKey, l: Lang, id?: string) => `${base}${pathFor(p, l, id)}`
   <a href={href('about', lang)}>{t.nav.about}</a>
   {
     LANGS.filter((l) => l !== lang).map((l) => (
-      <a class="langswitch" href={href(page, l, actorId)} hreflang={l} lang={l} aria-label={LANG_META[l].switchLabel}>
+      <a class="langswitch" href={href(page, l, actorId, subId)} hreflang={l} lang={l} aria-label={LANG_META[l].switchLabel}>
         {LANG_META[l].nativeName}
       </a>
     ))

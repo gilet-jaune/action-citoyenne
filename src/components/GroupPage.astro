@@ -1,0 +1,127 @@
+---
+// Page d'un groupe local qui porte ses propres liens (générée depuis les données, rien à maintenir à la main).
+import data from '../data/annuaire.json';
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import Icon from './Icon.astro';
+import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
+import { groupSlug, type LocalGroup } from '../lib/groups';
+
+interface Props {
+  lang: Lang;
+  id: string;
+  sub: string;
+}
+const { lang, id, sub } = Astro.props;
+const t = getUi(lang);
+const A = t.actor;
+const L = (k: string) => t.labels[k] ?? k;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const e = data.entrees.find((x) => x.id === id)!;
+const g = ((e.groupes_locaux ?? []) as LocalGroup[]).find((x) => groupSlug(x) === sub)!;
+
+const homeHref = `${base}${pathFor('home', lang)}`;
+const parentHref = `${base}${pathFor('actor', lang, id)}`;
+const abs = (href: string) => (Astro.site ? new URL(href, Astro.site).href : undefined);
+const nets = NETWORKS.filter(([k]) => g.reseaux?.[k]).map(([k, label]) => ({ k, label, href: g.reseaux?.[k] as string }));
+const part = g.participer ?? [];
+const legal = !!e.verification.alerte_juridique;
+const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
+
+const description = `${g.nom} : ${A.localGroup} ${e.nom}. ${A.seoTail}`;
+const crumbs = [
+  { name: A.crumbHome, href: homeHref },
+  { name: e.nom, href: parentHref },
+  { name: g.nom, href: undefined as string | undefined },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: g.nom,
+    parentOrganization: { '@type': 'Organization', name: e.nom, ...(e.reseaux.site && { url: e.reseaux.site }) },
+    sameAs: [g.url, ...nets.map((n) => n.href)].filter(Boolean),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      ...(c.href && abs(c.href) && { item: abs(c.href) }),
+    })),
+  },
+];
+---
+
+<Base lang={lang} page="group" actorId={id} subId={sub} title={`${g.nom} · ${e.nom} · ${t.siteName}`} description={description} jsonLd={jsonLd} ogType="profile">
+  <Header lang={lang} page="group" actorId={id} subId={sub} />
+  <main class="actor-page">
+    <nav class="crumbs" aria-label={A.breadcrumb}>
+      <ol>
+        {crumbs.slice(0, -1).map((c) => <li><a href={c.href}>{c.name}</a></li>)}
+        <li aria-current="page">{g.nom}</li>
+      </ol>
+    </nav>
+
+    <article class="actor">
+      <header class="actor-head">
+        <h1 class="actor-name">{g.nom}</h1>
+        <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
+      </header>
+      <p class="meta">{A.localGroup} · {A.partOf} <a href={parentHref}>{e.nom}</a></p>
+
+      <section>
+        <h3>{A.follow}</h3>
+        <ul class="netlist">
+          {
+            g.url && (
+              <li>
+                <a class="net" href={g.url} rel="noopener noreferrer nofollow" target="_blank"><Icon name="site" /> <span>{A.groupPage}</span></a>
+              </li>
+            )
+          }
+          {
+            nets.map((n) => (
+              <li>
+                <a class="net" href={n.href} rel="noopener noreferrer nofollow" target="_blank"><Icon name={n.k} /> <span>{n.label}</span></a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      {
+        part.length > 0 && (
+          <section>
+            <h3>{A.participate}</h3>
+            <ul class="netlist">
+              {part.map((a) => <li><a class="net" href={a.url} rel="noopener noreferrer nofollow" target="_blank"><span>{L(a.type)}</span></a></li>)}
+            </ul>
+          </section>
+        )
+      }
+
+      <section>
+        <h3>{A.fund}</h3>
+        {
+          funding ? (
+            <>
+              <a class="donate" href={funding.url} rel="noopener noreferrer nofollow" target="_blank">{fmt(A.supportParent, { name: e.nom })}</a>
+              <p class="hint">{A.checkBeforeDonate}</p>
+            </>
+          ) : (
+            <p class="muted">{legal ? t.legalAlert : A.fundingNone}</p>
+          )
+        }
+      </section>
+
+      <section>
+        <h3>{A.verifyTitle}</h3>
+        <p class="muted">{A.groupInherits}</p>
+        <p><a href={parentHref}>{A.seeParent} →</a></p>
+      </section>
+    </article>
+  </main>
+</Base>

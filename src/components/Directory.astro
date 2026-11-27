@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Resources from './Resources.astro';
 import ActorBody from './ActorBody.astro';
+import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
 
 interface Props {
@@ -49,6 +50,12 @@ const parentOf = (e: (typeof entries)[number]) => {
   const p = pid ? entries.find((x) => x.id === pid) : null;
   return p ? { nom: p.nom, href: `${base}${pathFor('actor', lang, p.id)}` } : undefined;
 };
+const groupsFor = (e: (typeof entries)[number]) =>
+  ((e.groupes_locaux ?? []) as LocalGroup[]).map((g) => ({
+    ...g,
+    slug: groupSlug(g),
+    page: hasOwnContent(g) ? `${base}${pathFor('group', lang, e.id, groupSlug(g))}` : null,
+  }));
 const actorHref = (id: string) => `${base}${pathFor('actor', lang, id)}`;
 const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
 
@@ -81,6 +88,7 @@ const clientStrings = {
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
+  details: t.actor.details,
   netLabels: Object.fromEntries(NETWORKS),
   partLabels: Object.fromEntries(data.legende.participation.map((k) => [k, L(k)])),
 };
@@ -190,7 +198,7 @@ const clientStrings = {
             data-participer={part(e).map((a) => a.type).join(' ')}
             data-langue={e.langues.join(' ')}
             data-lieux={JSON.stringify(e.lieux)}
-            data-groupes={JSON.stringify(e.groupes_locaux)}
+            data-groupes={JSON.stringify(groupsFor(e))}
             data-cagnotte={hasFunding ? '1' : '0'}
             data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
           >
@@ -272,7 +280,7 @@ const clientStrings = {
 
     type Lieu = { nom: string; lat: number; lon: number };
     const lieuxOf = (c: HTMLElement) => JSON.parse(c.dataset.lieux ?? '[]') as Lieu[];
-    type Groupe = { nom: string; lat: number; lon: number; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
+    type Groupe = { nom: string; lat: number; lon: number; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[]; page?: string | null };
     const groupsOf = (c: HTMLElement) => JSON.parse(c.dataset.groupes ?? '[]') as Groupe[];
     const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || groupsOf(c).length > 0;
 
@@ -358,7 +366,14 @@ const clientStrings = {
           crumb.className = 'pop-crumb';
           crumb.append(parent, ' › ', h);
           box.append(crumb);
+          if (g.page) {
+            const det = document.createElement('a');
+            det.href = g.page;
+            det.textContent = `${S.details} →`;
+            p.append(det);
+          }
           if (g.url) {
+            if (p.childNodes.length) p.append(' · ');
             const ext = document.createElement('a');
             ext.href = g.url;
             ext.target = '_blank';

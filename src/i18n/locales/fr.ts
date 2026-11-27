@@ -74,7 +74,7 @@ const frAbout: Section[] = [
 
 /** Langue de référence : toutes les clés sont obligatoires ici. Les autres langues peuvent être partielles. */
 export const fr = {
-  slugs: { home: '', about: 'a-propos', actor: 'acteur' },
+  slugs: { home: '', about: 'a-propos', actor: 'acteur', group: 'groupe' },
   siteName: "Annuaire de l'action citoyenne",
   homeDescription:
     "Médias indépendants, journalistes, associations, ONG et collectifs : trouvez-les par lieu, thématique, format et langue, puis suivez-les, participez et soutenez-les directement.",
@@ -152,6 +152,10 @@ export const fr = {
     place: 'Lieu',
     localGroups: 'Groupes locaux',
     partOf: 'Fait partie de',
+    localGroup: 'Groupe local',
+    supportParent: 'Soutenir {name}',
+    groupInherits: "Les informations de ce groupe sont reprises de la page officielle de l'organisation. La vérification, le financement et le statut juridique sont ceux de l'organisation.",
+    seeParent: "Voir la fiche de l'organisation",
     breadcrumb: "Fil d'Ariane",
     crumbHome: 'Annuaire',
     groupPage: 'Page du groupe',

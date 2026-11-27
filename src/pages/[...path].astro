@@ -3,20 +3,31 @@ import data from '../data/annuaire.json';
 import Directory from '../components/Directory.astro';
 import About from '../components/About.astro';
 import ActorPage from '../components/ActorPage.astro';
+import GroupPage from '../components/GroupPage.astro';
+import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { LANGS, PAGES, pathFor, type Lang, type PageKey } from '../i18n';
 
 // Une page statique par (langue × page) et par (langue × acteur) ; la langue par défaut vit à la racine,
 // les autres sous /<code>/.
 export function getStaticPaths() {
   const strip = (p: string) => p.replace(/^\/|\/$/g, '') || undefined;
-  const pages = LANGS.flatMap((lang) => PAGES.map((page) => ({ params: { path: strip(pathFor(page, lang)) }, props: { lang, page, id: '' } })));
+  const pages = LANGS.flatMap((lang) => PAGES.map((page) => ({ params: { path: strip(pathFor(page, lang)) }, props: { lang, page, id: '', sub: '' } })));
   const actors = LANGS.flatMap((lang) =>
     data.entrees
       .filter((e) => e.verification.statut !== 'rejetee')
       .map((e) => ({ params: { path: strip(pathFor('actor', lang, e.id)) }, props: { lang, page: 'actor' as PageKey, id: e.id } })),
   );
-  return [...pages, ...actors];
+  const groups = LANGS.flatMap((lang) =>
+    data.entrees
+      .filter((e) => e.verification.statut !== 'rejetee')
+      .flatMap((e) =>
+        ((e.groupes_locaux ?? []) as LocalGroup[])
+          .filter(hasOwnContent)
+          .map((g) => ({ params: { path: strip(pathFor('group', lang, e.id, groupSlug(g))) }, props: { lang, page: 'group' as PageKey, id: e.id, sub: groupSlug(g) } })),
+      ),
+  );
+  return [...pages, ...actors, ...groups];
 }
-const { lang, page, id } = Astro.props as { lang: Lang; page: PageKey; id: string };
+const { lang, page, id, sub } = Astro.props as { lang: Lang; page: PageKey; id: string; sub: string };
 ---
-{page === 'home' ? <Directory lang={lang} /> : page === 'about' ? <About lang={lang} /> : <ActorPage lang={lang} id={id} />}
+{page === 'home' ? <Directory lang={lang} /> : page === 'about' ? <About lang={lang} /> : page === 'group' ? <GroupPage lang={lang} id={id} sub={sub} /> : <ActorPage lang={lang} id={id} />}

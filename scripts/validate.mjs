@@ -63,9 +63,15 @@ for (const e of data.entrees) {
   for (const t of e.formats ?? []) inList(id, 'formats', t, L.formats);
   for (const t of e.causes ?? []) inList(id, 'causes', t, L.causes);
   for (const t of e.metiers ?? []) inList(id, 'metiers', t, L.metiers);
+  const seenSlugs = new Set();
   for (const [i, g] of (e.groupes_locaux ?? []).entries()) {
     const w = `groupes_locaux[${i}]`;
     if (!g.nom?.trim()) err(id, `${w}: nom requis`);
+    const slug = g.id ?? String(g.nom ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    if (!slug) err(id, `${w}: identifiant vide (nom sans lettres ni chiffres ?)`);
+    else if (seenSlugs.has(slug)) err(id, `${w}: identifiant de groupe en double ("${slug}") — ajouter un champ id`);
+    seenSlugs.add(slug);
+    if (g.id != null && !/^[a-z0-9-]+$/.test(g.id)) err(id, `${w}: id : minuscules, chiffres et tirets`);
     for (const [k, max] of [['lat', 90], ['lon', 180]]) {
       if (typeof g[k] !== 'number' || Math.abs(g[k]) > max) err(id, `${w}: ${k} invalide`);
       else if (Math.round(g[k] * 100) / 100 !== g[k]) err(id, `${w}: ${k} limité à 2 décimales (pas d'adresse précise)`);
