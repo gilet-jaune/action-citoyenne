@@ -9,6 +9,7 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
 3. Valeurs de `type` (journaliste, média, créateur, association, ong, collectif_citoyen), `portee`, `thematique`, `formats` : voir `legende` dans le fichier.
    - `metiers` : profession ou rôle que la personne ou le média affiche lui-même (journaliste, reporter, photographe, vidéaste, créateur de contenu, rédaction), parmi `legende.metiers`. Vide pour une association ou un collectif. Ne jamais déduire un statut.
    - `causes` : causes que l'acteur affiche **lui-même** (bio, site, statuts), parmi `legende.causes`. Ne jamais en déduire une. Pour ajouter une cause au vocabulaire, ouvrez une issue.
+   - `groupes_locaux` : groupes locaux d'une organisation `{ nom, lat, lon, url }`, repris de **sa page publique** ; position au niveau d'une ville (2 décimales), jamais d'adresse précise ni de contact (e-mail, téléphone). Les groupes s'affichent sur la carte en cercles creux.
    - `participer` : façons de s'impliquer `{ type, url }` (adherer, benevolat, petition, evenement, newsletter, rejoindre_groupe).
    - `lieux` : lieux d'action `{ nom, pays, lat, lon }`, 2 décimales max (ville ou région, jamais une adresse).
    - `langues` : codes ISO 639-1 des langues de publication (`["fr"]`, `["fr","en"]`).

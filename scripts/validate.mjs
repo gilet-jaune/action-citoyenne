@@ -62,6 +62,15 @@ for (const e of data.entrees) {
   for (const t of e.formats ?? []) inList(id, 'formats', t, L.formats);
   for (const t of e.causes ?? []) inList(id, 'causes', t, L.causes);
   for (const t of e.metiers ?? []) inList(id, 'metiers', t, L.metiers);
+  for (const [i, g] of (e.groupes_locaux ?? []).entries()) {
+    const w = `groupes_locaux[${i}]`;
+    if (!g.nom?.trim()) err(id, `${w}: nom requis`);
+    for (const [k, max] of [['lat', 90], ['lon', 180]]) {
+      if (typeof g[k] !== 'number' || Math.abs(g[k]) > max) err(id, `${w}: ${k} invalide`);
+      else if (Math.round(g[k] * 100) / 100 !== g[k]) err(id, `${w}: ${k} limité à 2 décimales (pas d'adresse précise)`);
+    }
+    checkUrl(id, `${w}.url`, g.url);
+  }
   if (e.siren != null && !/^\d{9}$/.test(String(e.siren))) err(id, 'siren : 9 chiffres attendus');
   if (e.rna != null && !/^W\d{9}$/.test(String(e.rna))) err(id, 'rna : format W + 9 chiffres attendu');
   for (const [i, l] of (e.lieux ?? []).entries()) {

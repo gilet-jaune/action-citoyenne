@@ -98,3 +98,5 @@ a.net:hover { border-color: var(--fg); }
 .bsky-feed p { margin: 0 0 .25rem; white-space: pre-wrap; }
 .bsky-feed a { font-size: .8rem; }
 .actor-name:focus { outline: none; }
+.legend { margin-top: 0; }
+.pop-p { margin: .3rem 0 0; font-size: .85rem; }

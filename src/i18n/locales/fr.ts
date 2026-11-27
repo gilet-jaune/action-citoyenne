@@ -87,6 +87,7 @@ export const fr = {
   mapInfo:
     "{located} sur la carte · {national} de portée nationale ou internationale (pas de point) · {unknown} sans lieu renseigné.",
   mapUnavailable: 'Fond de carte indisponible, les repères restent utilisables.',
+  mapLegend: "● lieu d'action · ○ groupe local",
   filters: {
     label: 'Filtres',
     search: 'Rechercher un nom…',
@@ -149,6 +150,8 @@ export const fr = {
     fund: 'Financer',
     participate: 'Participer',
     place: 'Lieu',
+    localGroups: 'Groupes locaux',
+    groupPage: 'Page du groupe',
     noDescription: '',
     verifyTitle: 'Vérification',
     notVerified: "Pas encore vérifié par un mainteneur : les liens sont repris des pages officielles de l'acteur mais n'ont pas été contrôlés un par un.",

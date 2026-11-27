@@ -23,6 +23,7 @@ const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
 const text = e.description?.[lang] ?? e.description?.fr ?? null;
 const part = (e.participer ?? []) as { type: string; url: string }[];
 const places = (e.lieux ?? []) as { nom: string }[];
+const groups = (e.groupes_locaux ?? []) as { nom: string; url?: string | null }[];
 const rawTags = [
   ...e.metiers.map((x: string) => ['metier', x]),
   ...e.causes.map((x: string) => ['cause', x]),
@@ -109,6 +110,17 @@ const items = [
         <h3>{A.participate}</h3>
         <ul class="netlist">
           {part.map((a) => <li><a class="net" href={a.url} rel="noopener noreferrer nofollow" target="_blank"><span>{L(a.type)}</span></a></li>)}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    groups.length > 0 && (
+      <section>
+        <h3>{A.localGroups} ({groups.length})</h3>
+        <ul class="netlist">
+          {groups.map((g) => <li>{g.url ? <a class="net" href={g.url} rel="noopener noreferrer nofollow" target="_blank"><span>{g.nom}</span></a> : <span class="net"><span>{g.nom}</span></span>}</li>)}
         </ul>
       </section>
     )

@@ -75,6 +75,7 @@ const clientStrings = {
   countOther: t.count_other,
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
+  groupPage: t.actor.groupPage,
 };
 ---
 
@@ -89,6 +90,7 @@ const clientStrings = {
   <section aria-label={t.mapLabel}>
     <div id="map" role="region" aria-label={t.mapLabel}></div>
     <p class="hint" id="mapinfo"></p>
+    <p class="hint legend">{t.mapLegend}</p>
   </section>
 
   <form id="filters" aria-label={t.filters.label}>
@@ -181,6 +183,7 @@ const clientStrings = {
             data-participer={part(e).map((a) => a.type).join(' ')}
             data-langue={e.langues.join(' ')}
             data-lieux={JSON.stringify(e.lieux)}
+            data-groupes={JSON.stringify(e.groupes_locaux)}
             data-cagnotte={hasFunding ? '1' : '0'}
             data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
           >
@@ -261,6 +264,9 @@ const clientStrings = {
 
     type Lieu = { nom: string; lat: number; lon: number };
     const lieuxOf = (c: HTMLElement) => JSON.parse(c.dataset.lieux ?? '[]') as Lieu[];
+    type Groupe = { nom: string; lat: number; lon: number; url?: string | null };
+    const groupsOf = (c: HTMLElement) => JSON.parse(c.dataset.groupes ?? '[]') as Groupe[];
+    const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || groupsOf(c).length > 0;
 
     const map = L.map('map', { worldCopyJump: true, minZoom: 1, maxZoom: 9, attributionControl: false, zoomSnap: 0.5 }).setView([30, 10], 2);
     map.getContainer().style.background = css('--sea');
@@ -324,11 +330,43 @@ const clientStrings = {
           .bindPopup(box)
           .addTo(markers);
       }
+      for (const c of visible) {
+        for (const g of groupsOf(c)) {
+          pts.push([g.lat, g.lon]);
+          const box = document.createElement('div');
+          const h = document.createElement('strong');
+          h.textContent = g.nom;
+          box.append(h);
+          const p = document.createElement('p');
+          p.className = 'pop-p';
+          const parent = document.createElement('a');
+          parent.href = (c.querySelector('a.open') as HTMLAnchorElement).href;
+          parent.textContent = c.querySelector('h2')!.textContent;
+          parent.addEventListener('click', (ev) => {
+            if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+            ev.preventDefault();
+            openActor(c.id, parent);
+          });
+          p.append(parent);
+          if (g.url) {
+            const ext = document.createElement('a');
+            ext.href = g.url;
+            ext.target = '_blank';
+            ext.rel = 'noopener noreferrer';
+            ext.textContent = S.groupPage;
+            p.append(' · ', ext);
+          }
+          box.append(p);
+          L.circleMarker([g.lat, g.lon], { radius: 4, color: css('--accent'), weight: 2, fillColor: css('--card'), fillOpacity: 1 })
+            .bindPopup(box)
+            .addTo(markers);
+        }
+      }
       if (!fitted && pts.length) {
         fitted = true;
         map.fitBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 6 });
       }
-      const noPoint = [...visible].filter((c) => !lieuxOf(c).length);
+      const noPoint = [...visible].filter((c) => !hasPoint(c));
       const located = visible.size - noPoint.length;
       const national = noPoint.filter((c) => ['nationale', 'internationale'].includes(c.dataset.portee ?? '')).length;
       $('mapinfo').textContent = f(S.mapInfo, { located, national, unknown: noPoint.length - national });
@@ -353,7 +391,7 @@ const clientStrings = {
           (!metiers.length || metiers.some((x) => me.includes(x))) &&
           (!causes.length || causes.some((x) => ca.includes(x))) &&
           (!parts.length || parts.some((x) => pa.includes(x))) &&
-          (!noLieu || !lieuxOf(c).length) &&
+          (!noLieu || !hasPoint(c)) &&
           (!cag || d.cagnotte === '1') &&
           (!ver || d.verified === '1');
         c.hidden = !ok;

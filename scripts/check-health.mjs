@@ -22,6 +22,7 @@ for (const e of data.entrees) {
   add('youtube', e.reseaux?.youtube);
   add('financement', e.cagnotte?.url);
   for (const a of e.participer ?? []) add(`participer:${a.type}`, a.url);
+  for (const g of e.groupes_locaux ?? []) add('groupe local', g.url);
 }
 
 const regDomain = (host) => host.replace(/^www\./, '').split('.').slice(-2).join('.');

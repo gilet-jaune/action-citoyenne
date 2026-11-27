@@ -86,6 +86,7 @@ export const en: DeepPartial<Translation> = {
   mapLabel: 'Map of places of action',
   mapInfo: '{located} on the map · {national} national or international (no point) · {unknown} with no place given.',
   mapUnavailable: 'Base map unavailable; markers still work.',
+  mapLegend: '● place of action · ○ local group',
   filters: {
     label: 'Filters',
     search: 'Search by name…',
@@ -147,6 +148,8 @@ export const en: DeepPartial<Translation> = {
     fund: 'Fund',
     participate: 'Take part',
     place: 'Place',
+    localGroups: 'Local groups',
+    groupPage: 'Group page',
     verifyTitle: 'Verification',
     notVerified: "Not yet checked by a maintainer: the links come from the actor's own official pages but have not been checked one by one.",
     verified: 'Checked by a maintainer.',
