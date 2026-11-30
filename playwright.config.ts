@@ -7,6 +7,7 @@ const PORT = 4321;
 
 export default defineConfig({
   testDir: './tests',
+  testIgnore: '**/unit/**', // tests unitaires : Vitest
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
@@ -25,7 +26,7 @@ export default defineConfig({
     timeout: 60_000,
   },
   projects: [
-    { name: 'desktop', testIgnore: /mobile\.spec\.ts/, use: { ...devices['Desktop Chrome'], channel, viewport: { width: 1280, height: 860 } } },
+    { name: 'desktop', testIgnore: ['**/unit/**', /mobile\.spec\.ts/], use: { ...devices['Desktop Chrome'], channel, viewport: { width: 1280, height: 860 } } },
     { name: 'mobile', testMatch: /mobile\.spec\.ts/, use: { ...devices['Pixel 7'], channel } },
   ],
 });

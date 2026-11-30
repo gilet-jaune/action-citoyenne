@@ -295,6 +295,7 @@ const clientStrings = {
   <script>
     import L from '../lib/leaflet-global';
     import 'leaflet.markercluster';
+    import { GROUPS, SELECTS, TOGGLES, cardMatches, parseState, rank, serializeState, tokensOf, type CardData, type FilterState } from '../lib/filters';
 
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -553,96 +554,80 @@ const clientStrings = {
       badge.hidden = items.length === 0;
     }
 
-    // Recherche : sans accents ni majuscules, tous les mots doivent correspondre, une faute de frappe est tolérée.
-    const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    const tokensOf = (x: string) => norm(x).split(/[^a-z0-9]+/).filter(Boolean);
-    const within1 = (a: string, b: string) => {
-      if (a === b) return true;
-      if (Math.abs(a.length - b.length) > 1) return false;
-      let i = 0;
-      while (i < a.length && i < b.length && a[i] === b[i]) i++;
-      if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1);
-      return a.length > b.length ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i);
-    };
-    const wordsOf = new WeakMap<HTMLElement, string[]>();
-    function matches(c: HTMLElement, tokens: string[]) {
-      if (!tokens.length) return true;
-      const hay = c.dataset.search ?? '';
-      let words = wordsOf.get(c);
-      if (!words) wordsOf.set(c, (words = hay.split(/[^a-z0-9]+/).filter(Boolean)));
-      return tokens.every((t) => hay.includes(t) || (t.length >= 4 && words!.some((w) => within1(w, t))));
-    }
+    // Données de chaque carte, lues une fois pour toutes ; la logique de recherche est dans src/lib/filters.ts.
+    const words = (x: string) => x.split(/[^a-z0-9]+/).filter(Boolean);
+    const list_ = (x?: string) => (x ?? '').split(' ').filter(Boolean);
+    const dataOf = new Map<HTMLElement, { card: CardData; words: string[] }>(
+      cards.map((c) => {
+        const d = c.dataset;
+        const card: CardData = {
+          name: d.name ?? '',
+          search: d.search ?? '',
+          type: d.type ?? '',
+          portee: d.portee ?? '',
+          langue: list_(d.langue),
+          theme: list_(d.theme),
+          format: list_(d.format),
+          metier: list_(d.metier),
+          cause: list_(d.cause),
+          participer: list_(d.participer),
+          cagnotte: d.cagnotte === '1',
+          verified: d.verified === '1',
+          hasPoint: hasPoint(c),
+        };
+        return [c, { card, words: words(card.search) }];
+      }),
+    );
     const order = new Map(cards.map((c, i) => [c, i]));
     const list = document.getElementById('list')!;
 
     // Adresse partageable : l'état des filtres vit dans l'URL (?q=…&theme=…&soutien=1).
-    const GROUPS = ['metier', 'format', 'theme', 'cause', 'participer'];
-    const SELECTS = ['type', 'portee', 'langue'];
-    const TOGGLES: [string, string][] = [['cagnotte', 'soutien'], ['verified', 'verifiees'], ['nolieu', 'sans-lieu']];
     function readUrl() {
-      const p = new URLSearchParams(location.search);
-      $('q').value = p.get('q') ?? '';
+      const st = parseState(location.search);
+      $('q').value = st.q;
       for (const id of SELECTS) {
         const el = $(id) as unknown as HTMLSelectElement;
-        const v = p.get(id) ?? '';
-        el.value = [...el.options].some((o) => o.value === v) ? v : '';
+        el.value = [...el.options].some((o) => o.value === st.selects[id]) ? st.selects[id] : '';
       }
       for (const name of GROUPS) {
-        const vals = (p.get(name) ?? '').split(',').filter(Boolean);
-        document.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((i) => (i.checked = vals.includes(i.value)));
+        document.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((i) => (i.checked = st.groups[name].includes(i.value)));
       }
-      for (const [id, key] of TOGGLES) $(id).checked = p.get(key) === '1';
+      for (const [id] of TOGGLES) $(id).checked = st.toggles[id];
       const inPanel = SELECTS.some((id) => $(id).value) || GROUPS.some((n) => document.querySelector(`input[name=${n}]:checked`));
       if (inPanel) {
         panel.hidden = false;
         toggle.setAttribute('aria-expanded', 'true');
       }
     }
-    function writeUrl() {
-      const p = new URLSearchParams();
-      const q = $('q').value.trim();
-      if (q) p.set('q', q);
-      for (const id of SELECTS) if ($(id).value) p.set(id, $(id).value);
-      for (const name of GROUPS) {
-        const v = checked(name);
-        if (v.length) p.set(name, v.join(','));
-      }
-      for (const [id, key] of TOGGLES) if ($(id).checked) p.set(key, '1');
-      const qs = p.toString();
+    function stateFromDom(): FilterState {
+      return {
+        q: $('q').value,
+        selects: { type: $('type').value, portee: $('portee').value, langue: $('langue').value },
+        groups: { metier: checked('metier'), format: checked('format'), theme: checked('theme'), cause: checked('cause'), participer: checked('participer') },
+        toggles: { cagnotte: $('cagnotte').checked, verified: $('verified').checked, nolieu: $('nolieu').checked },
+      };
+    }
+    function writeUrl(st: FilterState) {
+      const qs = serializeState(st);
       history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     }
 
     function apply() {
-      const tokens = tokensOf($('q').value);
-      const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
-      const themes = checked('theme'), formats = checked('format'), parts = checked('participer'), causes = checked('cause'), metiers = checked('metier');
-      const cag = $('cagnotte').checked, ver = $('verified').checked, noLieu = $('nolieu').checked;
+      const st = stateFromDom();
+      const tokens = tokensOf(st.q);
       const visible = new Set<HTMLElement>();
       for (const c of cards) {
-        const d = c.dataset;
-        const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' '), pa = (d.participer ?? '').split(' '), ca = (d.cause ?? '').split(' '), me = (d.metier ?? '').split(' ');
-        const ok =
-          matches(c, tokens) &&
-          (!type || d.type === type) &&
-          (!portee || d.portee === portee) &&
-          (!langue || la.includes(langue)) &&
-          (!themes.length || themes.some((x) => th.includes(x))) &&
-          (!formats.length || formats.some((x) => fo.includes(x))) &&
-          (!metiers.length || metiers.some((x) => me.includes(x))) &&
-          (!causes.length || causes.some((x) => ca.includes(x))) &&
-          (!parts.length || parts.some((x) => pa.includes(x))) &&
-          (!noLieu || !hasPoint(c)) &&
-          (!cag || d.cagnotte === '1') &&
-          (!ver || d.verified === '1');
+        const { card, words: w } = dataOf.get(c)!;
+        const ok = cardMatches(card, st, tokens, w);
         c.hidden = !ok;
         if (ok) visible.add(c);
       }
       // Avec une recherche : meilleurs noms d'abord ; sinon ordre alphabétique d'origine.
-      const rank = (c: HTMLElement) => (tokens.length === 0 ? 0 : tokens.every((t) => c.dataset.name!.startsWith(t) || c.dataset.name!.includes(' ' + t)) ? 0 : tokens.every((t) => c.dataset.name!.includes(t)) ? 1 : 2);
-      list.append(...[...cards].sort((x, y) => rank(x) - rank(y) || order.get(x)! - order.get(y)!));
+      const rk = (c: HTMLElement) => rank(dataOf.get(c)!.card.name, tokens);
+      list.append(...[...cards].sort((x, y) => rk(x) - rk(y) || order.get(x)! - order.get(y)!));
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
       renderActive();
-      writeUrl();
+      writeUrl(st);
       drawMarkers(visible);
     }
 
