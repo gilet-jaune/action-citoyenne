@@ -98,7 +98,7 @@ a:hover { text-decoration-thickness: 2px; }
 .logo-bg { fill: var(--accent); }
 .logo-fg { stroke: var(--accent-ink); }
 .nav-links { display: flex; gap: 0.15rem; }
-.nav-links a { padding: 0.45rem 0.8rem; border-radius: 99px; color: var(--fg); font-size: 0.92rem; text-decoration: none; }
+.nav-links a { white-space: nowrap; padding: 0.45rem 0.8rem; border-radius: 99px; color: var(--fg); font-size: 0.92rem; text-decoration: none; }
 .nav-links a:hover { background: var(--accent-soft); }
 .nav-links a[aria-current='page'] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 
@@ -212,7 +212,8 @@ a[aria-disabled='true'] { opacity: 0.45; pointer-events: none; }
 .icons { display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 0 -6px; padding: 0; list-style: none; }
 .icons a { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; color: var(--fg); }
 .icons a:hover { background: var(--accent-soft); color: var(--accent); }
-.card .more { margin: 0; font-size: 0.85rem; }
+.card .more { margin: 0; padding: 0.4rem 0; font-size: 0.85rem; }
+details > summary { padding-block: 0.35rem; }
 
 /* ---- 6. Fiche acteur et dialogue --------------------------------------- */
 dialog#actor-dialog { width: min(660px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--fg); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35); }
@@ -305,9 +306,11 @@ ul.pop { margin: 0.3rem 0 0; padding-inline-start: 1.1rem; }
   .contrib-page { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
   .contrib-out { position: sticky; top: 76px; }
 }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .nav-links { display: none; }
   .navmenu { display: block; }
+}
+@media (max-width: 760px) {
   .langmenu summary span { display: none; }
   .brand span { font-size: 0.95rem; }
   .hero h1 { max-width: none; }

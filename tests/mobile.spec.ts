@@ -44,3 +44,12 @@ test('au toucher, la carte ne capture pas le défilement de la page', async ({ p
   });
   expect(canDrag).toBe(false);
 });
+
+test('à la largeur d’une tablette, l’en-tête ne se casse pas : menu replié, nom du site entier', async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 900 });
+  await page.goto('/');
+  await expect(page.locator('.nav-links')).toBeHidden();
+  await expect(page.locator('.navmenu summary')).toBeVisible();
+  const brand = page.locator('.brand span');
+  expect(await brand.evaluate((el) => el.scrollWidth <= el.clientWidth), 'nom du site tronqué').toBe(true);
+});
