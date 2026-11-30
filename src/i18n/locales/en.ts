@@ -86,6 +86,9 @@ export const en: DeepPartial<Translation> = {
   mapLabel: 'Map of places of action',
   mapInfo: '{located} on the map · {national} national or international (no point) · {unknown} with no place given.',
   mapUnavailable: 'Base map unavailable; markers still work.',
+  mapHintCtrl: 'Use Ctrl + scroll to zoom the map',
+  mapHintMac: 'Use ⌘ + scroll to zoom the map',
+  mapHintTouch: 'Use two fingers to move the map',
   mapLegend: '● place of action · ○ local group',
   filters: {
     label: 'Filters',

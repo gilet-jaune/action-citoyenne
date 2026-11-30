@@ -126,3 +126,16 @@ a.gnet:hover { border-color: var(--fg); }
 .contrib-out pre { max-height: 360px; overflow: auto; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-size: .75rem; white-space: pre-wrap; word-break: break-all; }
 .contrib-out .row { margin: .75rem 0; }
 a[aria-disabled=true] { opacity: .45; pointer-events: none; }
+
+/* --- carte : pins, regroupements, aide au défilement --- */
+.pin, .gpin, .cluster { background: none; border: 0; }
+.pin { position: relative; color: var(--accent); }
+.pin svg { display: block; fill: currentColor; stroke: var(--card); stroke-width: 1.5; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .4)); }
+.pin svg circle { fill: var(--card); stroke: none; }
+.pin b { position: absolute; top: -5px; inset-inline-end: -7px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: var(--fg); color: var(--bg); font: 700 10px/17px system-ui, sans-serif; text-align: center; }
+.gpin i { display: block; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; border: 2.5px solid var(--accent); background: var(--card); box-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+.cluster { display: flex; align-items: center; justify-content: center; border-radius: 50%; color: #fff; font: 700 .85rem/1 system-ui, sans-serif; background: var(--accent); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 30%, transparent), 0 1px 3px rgba(0, 0, 0, .4); }
+.pin:focus-visible, .gpin:focus-visible, .cluster:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; border-radius: 50%; }
+.map-hint { position: absolute; inset: auto 12px 12px 12px; z-index: 1000; margin: 0 auto; width: fit-content; max-width: 100%; padding: .4rem .8rem; border-radius: 8px; background: rgba(20, 20, 20, .85); color: #fff; font-size: .85rem; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.map-hint.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .map-hint { transition: none; } }

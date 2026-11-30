@@ -87,6 +87,9 @@ export const fr = {
   mapInfo:
     "{located} sur la carte · {national} de portée nationale ou internationale (pas de point) · {unknown} sans lieu renseigné.",
   mapUnavailable: 'Fond de carte indisponible, les repères restent utilisables.',
+  mapHintCtrl: 'Ctrl + molette pour zoomer la carte',
+  mapHintMac: '⌘ + molette pour zoomer la carte',
+  mapHintTouch: 'Deux doigts pour déplacer la carte',
   mapLegend: "● lieu d'action · ○ groupe local",
   filters: {
     label: 'Filtres',

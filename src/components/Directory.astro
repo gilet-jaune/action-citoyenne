@@ -1,5 +1,6 @@
 ---
 import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
 import data from '../lib/data';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
@@ -88,6 +89,9 @@ const clientStrings = {
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
+  mapHintCtrl: t.mapHintCtrl,
+  mapHintMac: t.mapHintMac,
+  mapHintTouch: t.mapHintTouch,
   details: t.actor.details,
   netLabels: Object.fromEntries(NETWORKS),
   partLabels: Object.fromEntries(data.legende.participation.map((k) => [k, L(k)])),
@@ -267,7 +271,8 @@ const clientStrings = {
   <script type="application/json" id="i18n" set:html={JSON.stringify(clientStrings)} />
 
   <script>
-    import L from 'leaflet';
+    import L from '../lib/leaflet-global';
+    import 'leaflet.markercluster';
 
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -284,22 +289,106 @@ const clientStrings = {
     const groupsOf = (c: HTMLElement) => JSON.parse(c.dataset.groupes ?? '[]') as Groupe[];
     const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || groupsOf(c).length > 0;
 
-    const map = L.map('map', { worldCopyJump: true, minZoom: 1, maxZoom: 9, attributionControl: false, zoomSnap: 0.5 }).setView([30, 10], 2);
-    map.getContainer().style.background = css('--sea');
-    const markers = L.layerGroup().addTo(map);
+    const touch = L.Browser.mobile;
+    const map = L.map('map', {
+      worldCopyJump: true,
+      minZoom: 1,
+      maxZoom: 12,
+      attributionControl: false,
+      zoomSnap: 0.5,
+      scrollWheelZoom: false, // la molette fait défiler la page ; Ctrl/⌘ + molette zoome la carte
+      dragging: !touch, // au toucher : un doigt fait défiler la page, deux doigts déplacent la carte
+      tap: false,
+    }).setView([30, 10], 2);
+    const container = map.getContainer();
+
+    // Pins et regroupements : tout est dessiné en CSS/SVG intégré, couleurs suivant le thème.
+    const PIN =
+      '<svg viewBox="0 0 28 36" width="28" height="36" aria-hidden="true" focusable="false"><path d="M14 0C6.3 0 0 6.2 0 13.9 0 24 14 36 14 36s14-12 14-22.1C28 6.2 21.7 0 14 0z"/><circle cx="14" cy="14" r="5.5"/></svg>';
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const markers = (L as any).markerClusterGroup({
+      showCoverageOnHover: false,
+      spiderfyOnMaxZoom: true,
+      zoomToBoundsOnClick: true,
+      maxClusterRadius: 44,
+      chunkedLoading: true,
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      iconCreateFunction: (c: any) => {
+        const n: number = c.getChildCount();
+        const size = n < 5 ? 34 : n < 15 ? 42 : 50;
+        return L.divIcon({ html: `<span>${n}</span>`, className: 'cluster', iconSize: [size, size] });
+      },
+    }).addTo(map);
+    const placePin = (lat: number, lon: number, title: string, count: number) =>
+      L.marker([lat, lon], {
+        icon: L.divIcon({ className: 'pin', html: `${PIN}${count > 1 ? `<b>${count}</b>` : ''}`, iconSize: [28, 36], iconAnchor: [14, 36], popupAnchor: [0, -30] }),
+        title,
+        alt: title,
+        keyboard: true,
+      });
+    const groupPin = (lat: number, lon: number, title: string) =>
+      L.marker([lat, lon], {
+        icon: L.divIcon({ className: 'gpin', html: '<i></i>', iconSize: [16, 16], iconAnchor: [8, 8], popupAnchor: [0, -9] }),
+        title,
+        alt: title,
+        keyboard: true,
+      });
     let fitted = false;
+
+    // Aide sous la carte : on n'avale jamais le défilement de la page.
+    const hint = document.createElement('div');
+    hint.className = 'map-hint';
+    hint.setAttribute('role', 'status');
+    container.append(hint);
+    let hideHint: ReturnType<typeof setTimeout>;
+    const showHint = (text: string) => {
+      hint.textContent = text;
+      hint.classList.add('on');
+      clearTimeout(hideHint);
+      hideHint = setTimeout(() => hint.classList.remove('on'), 1500);
+    };
+    const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+    container.addEventListener(
+      'wheel',
+      (e) => {
+        if (e.ctrlKey || e.metaKey) {
+          e.preventDefault();
+          const z = Math.max(map.getMinZoom(), Math.min(map.getMaxZoom(), map.getZoom() + (e.deltaY < 0 ? 0.5 : -0.5)));
+          map.setZoomAround(map.mouseEventToContainerPoint(e), z);
+        } else {
+          showHint(mac ? S.mapHintMac : S.mapHintCtrl);
+        }
+      },
+      { passive: false },
+    );
+    if (touch) {
+      container.addEventListener('touchstart', (e) => {
+        if (e.touches.length >= 2) map.dragging.enable();
+        else showHint(S.mapHintTouch);
+      }, { passive: true });
+      container.addEventListener('touchend', (e) => {
+        if (e.touches.length < 2) map.dragging.disable();
+      }, { passive: true });
+    }
+
+    // Fond de carte (contours intégrés, sans serveur de tuiles) ; couleurs relues quand le thème change.
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let geo: any = null;
+    const paintTheme = () => {
+      container.style.background = css('--sea');
+      geo?.setStyle({ color: css('--line'), fillColor: css('--land') });
+    };
+    paintTheme();
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTheme);
+    new MutationObserver(paintTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
     const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     fetch(`${base}/world.geojson`)
       .then((r) => r.json())
-      .then((g) =>
-        L.geoJSON(g, {
-          style: { color: css('--line'), weight: 0.6, fillColor: css('--land'), fillOpacity: 1 },
-          interactive: false,
-        })
-          .addTo(map)
-          .bringToBack(),
-      )
+      .then((g) => {
+        geo = L.geoJSON(g, { style: { weight: 0.6, fillOpacity: 1 }, interactive: false }).addTo(map).bringToBack();
+        paintTheme();
+      })
       .catch(() => ($('mapinfo').textContent = S.mapUnavailable));
 
     function drawMarkers(visible: Set<HTMLElement>) {
@@ -336,15 +425,7 @@ const clientStrings = {
         }
         box.append(ul);
         pts.push([g.lat, g.lon]);
-        L.circleMarker([g.lat, g.lon], {
-          radius: 6 + Math.min(g.cards.length, 6),
-          color: '#fff',
-          weight: 1.5,
-          fillColor: css('--accent'),
-          fillOpacity: 0.9,
-        })
-          .bindPopup(box)
-          .addTo(markers);
+        placePin(g.lat, g.lon, g.nom, g.cards.length).bindPopup(box).addTo(markers);
       }
       for (const c of visible) {
         for (const g of groupsOf(c)) {
@@ -400,9 +481,7 @@ const clientStrings = {
             });
             box.append(q);
           }
-          L.circleMarker([g.lat, g.lon], { radius: 4, color: css('--accent'), weight: 2, fillColor: css('--card'), fillOpacity: 1 })
-            .bindPopup(box)
-            .addTo(markers);
+          groupPin(g.lat, g.lon, g.nom).bindPopup(box).addTo(markers);
         }
       }
       if (!fitted && pts.length) {
