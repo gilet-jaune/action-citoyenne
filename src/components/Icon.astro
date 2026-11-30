@@ -34,8 +34,6 @@ const icon = icons[name];
       <path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" />
     </svg>
   ) : (
-    <span class="ico-text" aria-hidden="true" style={`width:${size}px;height:${size}px`}>
-      {name === 'linkedin' ? 'in' : '↗'}
-    </span>
+    <span class="ico-text" aria-hidden="true" data-t={name === 'linkedin' ? 'in' : '↗'} style={`width:${size}px;height:${size}px`}></span>
   )
 }

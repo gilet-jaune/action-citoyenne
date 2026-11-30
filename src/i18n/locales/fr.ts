@@ -312,7 +312,6 @@ export const fr = {
     reporter: 'Reporter',
     photographe: 'Photographe',
     videaste: 'Vidéaste',
-    createur_contenu: 'Créateur·rice de contenu',
     redaction: 'Rédaction',
     adherer: 'Adhérer',
     benevolat: 'Bénévolat',

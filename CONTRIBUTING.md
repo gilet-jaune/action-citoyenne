@@ -48,6 +48,7 @@ Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `
 - Les mainteneurs vérifient chaque lien de financement avant de passer l'entrée en `verifiee`.
 
 ## Maintenance
+- `npm run test:full` : construit le site puis lance les tests dans un vrai navigateur (`tests/`) : recherche, filtres et adresse partageable, carte, fiches, formulaire de contribution, téléphone (Pixel 7 émulé) et accessibilité (WCAG 2.1 A/AA, thèmes clair et sombre, via axe). En local ils utilisent votre Chrome ; la CI (`test.yml`) installe Chromium. Aucun test n'accède à Internet : les requêtes externes sont bloquées, et un test vérifie qu'aucun hôte externe n'est contacté avant un clic.
 - `npm run health` : vérifie les liens (site, YouTube, financement, participation) et, pour les entrées avec `siren`, le statut au registre officiel. Écrit `health-report.md` ; ne modifie aucune donnée.
 - `node scripts/lookup-ids.mjs [id…]` : propose des `siren` / `rna` depuis l'API ouverte Recherche d'entreprises, à valider à la main (jamais de données sur les dirigeants).
 - Le workflow `health.yml` lance le contrôle chaque lundi et met à jour une issue « Rapport de santé » si quelque chose est à examiner.

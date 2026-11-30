@@ -296,7 +296,6 @@ export const en: DeepPartial<Translation> = {
     reporter: 'Reporter',
     photographe: 'Photographer',
     videaste: 'Videographer',
-    createur_contenu: 'Content creator',
     redaction: 'Newsroom',
     adherer: 'Join',
     benevolat: 'Volunteer',
