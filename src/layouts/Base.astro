@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import { LANGS, LANG_META, DEFAULT_LANG, pathFor, type Lang, type PageKey } from '../i18n';
+import Footer from '../components/Footer.astro';
+import { LANGS, LANG_META, DEFAULT_LANG, pathFor, getUi, type Lang, type PageKey } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -17,6 +18,7 @@ const { lang, page, actorId, subId, title, description, jsonLd, ogType = 'websit
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const abs = (path: string) => (Astro.site ? new URL(`${base}${path}`, Astro.site).href : undefined);
 const canonical = abs(pathFor(page, lang, actorId, subId));
+const ui = getUi(lang);
 const ogImage = abs('/og.png');
 ---
 
@@ -39,6 +41,10 @@ const ogImage = abs('/og.png');
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     {Astro.site && <link rel="sitemap" href={`${base}/sitemap-index.xml`} />}
     <meta name="theme-color" content="#b3261e" />
+    <script is:inline>
+      /* Thème choisi à la main : appliqué avant l'affichage pour éviter un flash. */
+      try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
     <meta property="og:type" content={ogType} />
     <meta property="og:locale" content={LANG_META[lang].locale} />
     {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LANG_META[l].locale} />)}
@@ -57,6 +63,11 @@ const ogImage = abs('/og.png');
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>
-    <slot />
+    <a class="skip" href="#content">{ui.nav.skip}</a>
+    <slot name="header" />
+    <div class="wrap" id="content" tabindex="-1">
+      <slot />
+    </div>
+    <Footer lang={lang} />
   </body>
 </html>

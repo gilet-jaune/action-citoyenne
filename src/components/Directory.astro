@@ -6,6 +6,7 @@ import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Resources from './Resources.astro';
 import ActorBody from './ActorBody.astro';
+import Icon from './Icon.astro';
 import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
 
@@ -21,8 +22,8 @@ const entries = data.entrees
   .sort((a, b) => a.nom.localeCompare(b.nom, lang));
 
 const links = (e: (typeof entries)[number]) =>
-  NETWORKS.map(([k, label]) => ({ label, href: (e.reseaux as Record<string, string | null>)[k] })).filter(
-    (l): l is { label: string; href: string } => !!l.href,
+  NETWORKS.map(([k, label]) => ({ k, label, href: (e.reseaux as Record<string, string | null>)[k] })).filter(
+    (l): l is { k: string; label: string; href: string } => !!l.href,
   );
 
 const langNames = new Intl.DisplayNames([lang], { type: 'language' });
@@ -57,6 +58,9 @@ const groupsFor = (e: (typeof entries)[number]) =>
     slug: groupSlug(g),
     page: hasOwnContent(g) ? `${base}${pathFor('group', lang, e.id, groupSlug(g))}` : null,
   }));
+const nGroups = entries.reduce((n, e) => n + ((e.groupes_locaux ?? []) as unknown[]).length, 0);
+const nFunding = entries.filter((e) => e.cagnotte.url && !e.verification.alerte_juridique).length;
+const MAX_TAGS = 4;
 const actorHref = (id: string) => `${base}${pathFor('actor', lang, id)}`;
 const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
 
@@ -89,6 +93,7 @@ const clientStrings = {
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
+  removeFilter: t.filters.remove,
   mapHintCtrl: t.mapHintCtrl,
   mapHintMac: t.mapHintMac,
   mapHintTouch: t.mapHintTouch,
@@ -99,12 +104,21 @@ const clientStrings = {
 ---
 
 <Base lang={lang} page="home" title={t.siteName} description={t.homeDescription} jsonLd={jsonLd}>
-  <Header lang={lang} page="home" />
-  <header>
+  <Header slot="header" lang={lang} page="home" />
+  <section class="hero">
     <h1>{t.siteName}</h1>
-    <p>{t.intro}</p>
+    <p class="lead">{t.intro}</p>
+    <ul class="stats">
+      <li><strong>{entries.length}</strong> {t.stats.actors}</li>
+      <li><strong>{nGroups}</strong> {t.stats.groups}</li>
+      <li><strong>{nFunding}</strong> {t.stats.funding}</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href={`${base}${pathFor('contribute', lang)}`}>{t.contribute.title}</a>
+      <a class="btn" href={`${base}${pathFor('about', lang)}`}>{t.nav.about}</a>
+    </div>
     <p class="notice">{t.notice}</p>
-  </header>
+  </section>
 
   <section aria-label={t.mapLabel}>
     <div id="map" role="region" aria-label={t.mapLabel}></div>
@@ -112,75 +126,80 @@ const clientStrings = {
     <p class="hint legend">{t.mapLegend}</p>
   </section>
 
-  <form id="filters" aria-label={t.filters.label}>
-    <div class="row">
-      <input type="search" id="q" placeholder={t.filters.search} aria-label={t.filters.search} />
-      <select id="type" aria-label={t.filters.type}>
-        <option value="">{t.filters.allTypes}</option>
-        {data.legende.type.map((v) => <option value={v}>{L(v)}</option>)}
-      </select>
-      <select id="portee" aria-label={t.filters.scope}>
-        <option value="">{t.filters.allScopes}</option>
-        {data.legende.portee.map((v) => <option value={v}>{L(v)}</option>)}
-      </select>
-      <select id="langue" aria-label={t.filters.lang}>
-        <option value="">{t.filters.allLangs}</option>
-        {contentLangs.map((v) => <option value={v}>{langNames.of(v)}</option>)}
-      </select>
+  <form id="filters" class="filters" aria-label={t.filters.label}>
+    <div class="filterbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        <input type="search" id="q" placeholder={t.filters.search} aria-label={t.filters.search} />
+      </div>
+      <button type="button" class="btn" id="filters-toggle" aria-expanded="false" aria-controls="filters-panel">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18l-7 8v6l-4-2v-4z" /></svg>
+        {t.filters.label}
+        <span id="filter-count" class="count-badge" hidden></span>
+      </button>
     </div>
-    <fieldset>
-      <legend>{t.filters.metier}</legend>
-      {
-        data.legende.metiers.map((v) => (
-          <label class="chip"><input type="checkbox" name="metier" value={v} /><span>{L(v)}</span></label>
-        ))
-      }
-    </fieldset>
-    <fieldset>
-      <legend>{t.filters.format}</legend>
-      {
-        data.legende.formats.map((v) => (
-          <label class="chip"><input type="checkbox" name="format" value={v} /><span>{L(v)}</span></label>
-        ))
-      }
-    </fieldset>
-    <fieldset>
-      <legend>{t.filters.theme}</legend>
-      {
-        data.legende.thematiques_proposees
-          .filter((x) => x !== 'a_determiner')
-          .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span>{L(v)}</span></label>)
-      }
-    </fieldset>
-    <fieldset>
-      <legend>{t.filters.cause}</legend>
-      {
-        data.legende.causes.map((v) => (
-          <label class="chip"><input type="checkbox" name="cause" value={v} /><span>{L(v)}</span></label>
-        ))
-      }
-    </fieldset>
-    <fieldset>
-      <legend>{t.filters.participate}</legend>
-      {
-        data.legende.participation.map((v) => (
-          <label class="chip"><input type="checkbox" name="participer" value={v} /><span>{L(v)}</span></label>
-        ))
-      }
-    </fieldset>
-    <p class="hint">
-      {t.filters.volunteerHint}
-      <a href="https://www.jeveuxaider.gouv.fr/organisations" rel="noopener noreferrer" target="_blank">JeVeuxAider.gouv.fr</a>
-    </p>
-    <div class="row">
-      <label><input type="checkbox" id="nolieu" /> {t.filters.noPlace}</label>
-      <label><input type="checkbox" id="cagnotte" /> {t.filters.withFunding}</label>
-      <label><input type="checkbox" id="verified" /> {t.filters.verifiedOnly}</label>
-      <button type="button" id="reset">{t.filters.reset}</button>
+    <div class="quick">
+      <label class="chip"><input type="checkbox" id="cagnotte" /><span>{t.filters.withFunding}</span></label>
+      <label class="chip"><input type="checkbox" id="verified" /><span>{t.filters.verifiedOnly}</span></label>
+      <label class="chip"><input type="checkbox" id="nolieu" /><span>{t.filters.noPlace}</span></label>
     </div>
+    <div id="filters-panel" class="panel-grid" hidden>
+      <div class="selects wide">
+        <label class="field"><span>{t.filters.type}</span>
+          <select id="type">
+            <option value="">{t.filters.allTypes}</option>
+            {data.legende.type.map((v) => <option value={v}>{L(v)}</option>)}
+          </select>
+        </label>
+        <label class="field"><span>{t.filters.scope}</span>
+          <select id="portee">
+            <option value="">{t.filters.allScopes}</option>
+            {data.legende.portee.map((v) => <option value={v}>{L(v)}</option>)}
+          </select>
+        </label>
+        <label class="field"><span>{t.filters.lang}</span>
+          <select id="langue">
+            <option value="">{t.filters.allLangs}</option>
+            {contentLangs.map((v) => <option value={v}>{langNames.of(v)}</option>)}
+          </select>
+        </label>
+      </div>
+      <fieldset>
+        <legend>{t.filters.metier}</legend>
+        {data.legende.metiers.map((v) => <label class="chip"><input type="checkbox" name="metier" value={v} /><span>{L(v)}</span></label>)}
+      </fieldset>
+      <fieldset>
+        <legend>{t.filters.format}</legend>
+        {data.legende.formats.map((v) => <label class="chip"><input type="checkbox" name="format" value={v} /><span>{L(v)}</span></label>)}
+      </fieldset>
+      <fieldset class="wide">
+        <legend>{t.filters.theme}</legend>
+        {
+          data.legende.thematiques_proposees
+            .filter((x) => x !== 'a_determiner')
+            .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span>{L(v)}</span></label>)
+        }
+      </fieldset>
+      <fieldset class="wide">
+        <legend>{t.filters.cause}</legend>
+        {data.legende.causes.map((v) => <label class="chip"><input type="checkbox" name="cause" value={v} /><span>{L(v)}</span></label>)}
+      </fieldset>
+      <fieldset class="wide">
+        <legend>{t.filters.participate}</legend>
+        {data.legende.participation.map((v) => <label class="chip"><input type="checkbox" name="participer" value={v} /><span>{L(v)}</span></label>)}
+        <p class="hint">
+          {t.filters.volunteerHint}
+          <a href="https://www.jeveuxaider.gouv.fr/organisations" rel="noopener noreferrer" target="_blank">JeVeuxAider.gouv.fr</a>
+        </p>
+      </fieldset>
+    </div>
+    <div id="active" class="active" hidden></div>
   </form>
 
-  <p id="count" aria-live="polite"></p>
+  <div class="results-head">
+    <p id="count" aria-live="polite"></p>
+    <button type="button" id="reset" class="link-btn">{t.filters.reset}</button>
+  </div>
 
   <main id="list">
     {
@@ -206,11 +225,11 @@ const clientStrings = {
             data-cagnotte={hasFunding ? '1' : '0'}
             data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
           >
-            <div class="head">
+            <header class="card-head">
               <h2><a class="open" data-id={e.id} href={actorHref(e.id)}>{e.nom}</a></h2>
               <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
-            </div>
-            <p class="meta">
+            </header>
+            <p class="kind">
               {L(e.type)}
               {e.portee && <> · {L(e.portee)}</>}
               {e.lieux.length > 0 && <> · {e.lieux.map((l) => l.nom).join(', ')}</>}
@@ -218,29 +237,30 @@ const clientStrings = {
             </p>
             {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
             <ul class="tags">
-              {tagsOf(e).map(([c, x]) => <li class={c}>{L(x)}</li>)}
+              {tagsOf(e).slice(0, MAX_TAGS).map(([c, x]) => <li class={c}>{L(x)}</li>)}
+              {tagsOf(e).length > MAX_TAGS && <li class="more-tags">+{tagsOf(e).length - MAX_TAGS}</li>}
             </ul>
-            <div class="links">
-              {links(e).map((l) => (
-                <a href={l.href} rel="noopener noreferrer nofollow" target="_blank">{l.label}</a>
-              ))}
-              {hasFunding ? (
-                <a class="donate" href={e.cagnotte.url ?? ''} rel="noopener noreferrer nofollow" target="_blank">
-                  {t.donate}{e.cagnotte.plateforme && e.cagnotte.plateforme !== 'autre' ? ` (${e.cagnotte.plateforme})` : ''}
-                </a>
-              ) : (
-                <span class="nodonate">{legal ? t.legalAlert : t.noFunding}</span>
-              )}
-            </div>
             {part(e).length > 0 && (
-              <div class="links part">
+              <p class="part">
                 <span class="plabel">{t.participateLabel}</span>
-                {part(e).map((a) => (
-                  <a href={a.url} rel="noopener noreferrer nofollow" target="_blank">{L(a.type)}</a>
-                ))}
-              </div>
+                {part(e).map((a, i) => <>{i > 0 && ' · '}<a href={a.url} rel="noopener noreferrer nofollow" target="_blank">{L(a.type)}</a></>)}
+              </p>
             )}
-            <p class="more"><a class="open" data-id={e.id} href={actorHref(e.id)}>{t.actor.details} →</a></p>
+            <div class="card-foot">
+              <ul class="icons">
+                {links(e).map((l) => (
+                  <li><a href={l.href} rel="noopener noreferrer nofollow" target="_blank" aria-label={l.label} title={l.label}><Icon name={l.k} size={18} /></a></li>
+                ))}
+              </ul>
+              <div class="actions">
+                {hasFunding ? (
+                  <a class="donate" href={e.cagnotte.url ?? ''} rel="noopener noreferrer nofollow" target="_blank">{t.donate}</a>
+                ) : (
+                  <span class="nodonate">{legal ? t.legalAlert : t.noFunding}</span>
+                )}
+                <a class="open more" data-id={e.id} href={actorHref(e.id)}>{t.actor.details} →</a>
+              </div>
+            </div>
           </article>
         );
       })
@@ -261,12 +281,6 @@ const clientStrings = {
 
   <Resources lang={lang} />
 
-  <footer>
-    <p>
-      {fmt(t.footer, { date: data.derniere_mise_a_jour })}
-      <a href={`${base}${pathFor('about', lang)}`}>{t.nav.about}</a>
-    </p>
-  </footer>
 
   <script type="application/json" id="i18n" set:html={JSON.stringify(clientStrings)} />
 
@@ -494,6 +508,43 @@ const clientStrings = {
       $('mapinfo').textContent = f(S.mapInfo, { located, national, unknown: noPoint.length - national });
     }
 
+    // Panneau de filtres (replié par défaut), filtres actifs retirables, pastille du nombre de filtres.
+    const panel = $('filters-panel');
+    const toggle = $('filters-toggle');
+    toggle.addEventListener('click', () => {
+      const open = panel.hidden;
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    function renderActive() {
+      const box = $('active');
+      box.replaceChildren();
+      const items: { label: string; undo: () => void }[] = [];
+      for (const id of ['type', 'portee', 'langue']) {
+        const el = $(id) as unknown as HTMLSelectElement;
+        if (el.value) items.push({ label: el.selectedOptions[0].textContent!.trim(), undo: () => (el.value = '') });
+      }
+      for (const i of document.querySelectorAll<HTMLInputElement>('#filters input[type=checkbox]:checked')) {
+        items.push({ label: (i.closest('label')?.textContent ?? i.value).trim(), undo: () => (i.checked = false) });
+      }
+      for (const it of items) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'active-chip';
+        b.textContent = `${it.label} ×`;
+        b.setAttribute('aria-label', f(S.removeFilter, { name: it.label }));
+        b.addEventListener('click', () => {
+          it.undo();
+          apply();
+        });
+        box.append(b);
+      }
+      box.hidden = items.length === 0;
+      const badge = $('filter-count');
+      badge.textContent = String(items.length);
+      badge.hidden = items.length === 0;
+    }
+
     function apply() {
       const q = $('q').value.trim().toLowerCase();
       const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
@@ -520,6 +571,7 @@ const clientStrings = {
         if (ok) visible.add(c);
       }
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
+      renderActive();
       drawMarkers(visible);
     }
 

@@ -59,7 +59,7 @@ const jsonLd = [entityLd, breadcrumbLd];
 ---
 
 <Base lang={lang} page="actor" actorId={id} title={`${e.nom} · ${t.siteName}`} description={description} jsonLd={jsonLd} ogType="profile">
-  <Header lang={lang} page="actor" actorId={id} />
+  <Header slot="header" lang={lang} page="actor" actorId={id} />
   <main class="actor-page">
     <nav class="crumbs" aria-label={t.actor.breadcrumb}>
       <ol>

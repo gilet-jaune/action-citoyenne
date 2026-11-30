@@ -106,18 +106,6 @@ const items = [
   {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
 
   {
-    wikiRow.length > 0 && (
-      <section>
-        <h3>{A.seeAlso}</h3>
-        <ul class="netlist">
-          {wikiRow.map((w) => <li><a class="net" href={w.href} hreflang={w.l} rel="noopener noreferrer" target="_blank"><Icon name="wikipedia" /> <span>Wikipedia · {w.name}</span></a></li>)}
-        </ul>
-        <p class="hint">{A.wikiExternal}</p>
-      </section>
-    )
-  }
-
-  {
     wiki && wikiLang && (
       <section class="wiki">
         <h3>{A.wikiTitle}</h3>
@@ -181,6 +169,18 @@ const items = [
         <ul class="netlist">
           {part.map((a) => <li><a class="net" href={a.url} rel="noopener noreferrer nofollow" target="_blank"><span>{L(a.type)}</span></a></li>)}
         </ul>
+      </section>
+    )
+  }
+
+  {
+    wikiRow.length > 0 && (
+      <section>
+        <h3>{A.seeAlso}</h3>
+        <ul class="netlist">
+          {wikiRow.map((w) => <li><a class="net" href={w.href} hreflang={w.l} rel="noopener noreferrer" target="_blank"><Icon name="wikipedia" /> <span>Wikipedia · {w.name}</span></a></li>)}
+        </ul>
+        <p class="hint">{A.wikiExternal}</p>
       </section>
     )
   }

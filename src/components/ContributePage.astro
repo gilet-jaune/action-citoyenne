@@ -30,7 +30,7 @@ const config = {
 ---
 
 <Base lang={lang} page="contribute" title={`${C.title} · ${t.siteName}`} description={C.description}>
-  <Header lang={lang} page="contribute" />
+  <Header slot="header" lang={lang} page="contribute" />
   <header>
     <h1>{C.title}</h1>
     <p>{C.intro}</p>
@@ -88,7 +88,7 @@ const config = {
       <p id="f-status" class="hint"></p>
       <pre id="f-json" tabindex="0"></pre>
       <div class="row">
-        <button type="button" id="f-copy">{C.copy}</button>
+        <button type="button" class="btn" id="f-copy">{C.copy}</button>
         <a id="f-open" class="donate" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">{C.open}</a>
       </div>
       <p class="hint">{C.afterOpen}</p>
