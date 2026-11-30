@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "la_deferlante",
+  "nom": "La Déferlante",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social",
+    "droits_humains"
+  ],
+  "formats": [
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "reseaux": {
+    "site": "https://revueladeferlante.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/ladeferlanterevue/",
+    "facebook": "https://www.facebook.com/LaDeferlanteRevue/",
+    "bluesky": "https://bsky.app/profile/ladeferlante.bsky.social",
+    "mastodon": "https://mastodon.social/@ladeferlante",
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre. Site vérifié ; réseaux non relevés (page tronquée à la vérification). Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://revueladeferlante.fr/a-propos/"
+}

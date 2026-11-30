@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "splann",
+  "nom": "Splann !",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Bretagne",
+    "metropole": null
+  },
+  "portee": "regionale",
+  "thematique": [
+    "enquetes"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Bretagne",
+      "pays": "France",
+      "lat": 48.2,
+      "lon": -2.93
+    }
+  ],
+  "langues": [
+    "fr",
+    "br"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://splann.org",
+    "youtube": "https://www.youtube.com/@SplannEnquetes",
+    "instagram": "https://www.instagram.com/splannenquetes/",
+    "facebook": "https://www.facebook.com/splannenquetes",
+    "bluesky": "https://bsky.app/profile/splann.org",
+    "mastodon": "https://mamot.fr/@splann",
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/splannenquetes/",
+    "tiktok": "https://www.tiktok.com/@splannenquetes",
+    "threads": "https://www.threads.net/@splannenquetes"
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://splann.org/faire-un-don/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://splann.org/a-propos/infolettre/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Enquêtes d'intérêt général en Bretagne, en français et en breton (selon son site). Statut juridique, financement, thématiques et portée à vérifier. Marqueur de carte au centre approximatif de la région Bretagne (zone d'action déclarée), non lié à une adresse.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

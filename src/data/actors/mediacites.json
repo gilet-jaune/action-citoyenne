@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "mediacites",
+  "nom": "Mediacités",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "regionale",
+  "thematique": [
+    "enquetes",
+    "politique"
+  ],
+  "formats": [
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Lille",
+      "pays": "France",
+      "lat": 50.63,
+      "lon": 3.06
+    },
+    {
+      "nom": "Lyon",
+      "pays": "France",
+      "lat": 45.76,
+      "lon": 4.84
+    },
+    {
+      "nom": "Nantes",
+      "pays": "France",
+      "lat": 47.22,
+      "lon": -1.55
+    },
+    {
+      "nom": "Toulouse",
+      "pays": "France",
+      "lat": 43.6,
+      "lon": 1.44
+    }
+  ],
+  "reseaux": {
+    "site": "https://www.mediacites.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/mediacitesinvestigation/",
+    "facebook": "https://www.facebook.com/mediacites/",
+    "bluesky": "https://bsky.app/profile/mediacites.fr",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/mediacit%C3%A9s/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

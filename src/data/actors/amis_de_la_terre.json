@@ -1,0 +1,215 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "amis_de_la_terre",
+  "nom": "Les Amis de la Terre France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement"
+  ],
+  "formats": [],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.amisdelaterre.org",
+    "youtube": "https://www.youtube.com/user/AmisdelaTerreFrance",
+    "instagram": "https://www.instagram.com/amisdelaterrefr/",
+    "facebook": "https://www.facebook.com/amisdelaterrefrance",
+    "bluesky": "https://bsky.app/profile/amisdelaterre.org",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/les-amis-de-la-terre-france",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://www.amisdelaterre.org/je-minscris-a-la-newsletter/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association créée en 1970 pour protéger l'environnement (selon son site). Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier. Groupes locaux (25) : nom, page du groupe et position approximative repris de la carte publiée sur amisdelaterre.org/comment-agir/groupes-locaux/ le 2026-11-27 ; coordonnées arrondies au niveau d'une ville ; aucune donnée de contact copiée.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [
+    {
+      "nom": "Alpes-Maritimes",
+      "lat": 43.7,
+      "lon": 7.27,
+      "url": "https://www.amisdelaterre.org/groupe-local/alpes-maritimes/"
+    },
+    {
+      "nom": "Pays de Redon",
+      "lat": 47.64,
+      "lon": -2.17,
+      "url": "https://www.amisdelaterre.org/groupe-local/pays-de-redon/"
+    },
+    {
+      "nom": "Besançon",
+      "lat": 47.24,
+      "lon": 6.02,
+      "url": "https://www.amisdelaterre.org/groupe-local/besancon/"
+    },
+    {
+      "nom": "Nord",
+      "lat": 50.63,
+      "lon": 3.09,
+      "url": "https://www.amisdelaterre.org/groupe-local/nord/"
+    },
+    {
+      "nom": "Gers",
+      "lat": 43.67,
+      "lon": 0.53,
+      "url": "https://www.amisdelaterre.org/groupe-local/gers/"
+    },
+    {
+      "nom": "Val d’Ysieux",
+      "lat": 49.1,
+      "lon": 2.52,
+      "url": "https://www.amisdelaterre.org/groupe-local/val-dysieux/"
+    },
+    {
+      "nom": "Normandie",
+      "lat": 49.44,
+      "lon": 1.1,
+      "url": "https://www.amisdelaterre.org/groupe-local/rouen/"
+    },
+    {
+      "nom": "Essonne",
+      "lat": 48.69,
+      "lon": 2.37,
+      "url": "https://www.amisdelaterre.org/groupe-local/essonne/"
+    },
+    {
+      "nom": "Drôme",
+      "lat": 44.53,
+      "lon": 5.07,
+      "url": "https://www.amisdelaterre.org/groupe-local/drome/"
+    },
+    {
+      "nom": "Val d’Oise",
+      "lat": 48.98,
+      "lon": 2.33,
+      "url": "https://www.amisdelaterre.org/groupe-local/val-doise/"
+    },
+    {
+      "nom": "Val de l’Eyre – Gironde",
+      "lat": 44.49,
+      "lon": -0.78,
+      "url": "https://www.amisdelaterre.org/groupe-local/val-de-leyre/"
+    },
+    {
+      "nom": "Val de Bièvre",
+      "lat": 48.76,
+      "lon": 2.31,
+      "url": "https://www.amisdelaterre.org/groupe-local/val-de-bievre/"
+    },
+    {
+      "nom": "Savoie",
+      "lat": 45.69,
+      "lon": 5.91,
+      "url": "https://www.amisdelaterre.org/groupe-local/savoie/"
+    },
+    {
+      "nom": "Rhône",
+      "lat": 45.73,
+      "lon": 4.82,
+      "url": "https://www.amisdelaterre.org/groupe-local/rhone/"
+    },
+    {
+      "nom": "Pays Viganais",
+      "lat": 43.99,
+      "lon": 3.61,
+      "url": "https://www.amisdelaterre.org/groupe-local/pays-viganais/"
+    },
+    {
+      "nom": "Paris",
+      "lat": 48.89,
+      "lon": 2.33,
+      "url": "https://www.amisdelaterre.org/groupe-local/paris/"
+    },
+    {
+      "nom": "Moselle",
+      "lat": 49.12,
+      "lon": 6.18,
+      "url": "https://www.amisdelaterre.org/groupe-local/moselle/"
+    },
+    {
+      "nom": "En Occitanie",
+      "lat": 43.55,
+      "lon": 1.49,
+      "url": "https://www.amisdelaterre.org/groupe-local/en-occitanie/"
+    },
+    {
+      "nom": "Meurthe-et-Moselle",
+      "lat": 48.67,
+      "lon": 5.89,
+      "url": "https://www.amisdelaterre.org/groupe-local/meurthe-et-moselle/"
+    },
+    {
+      "nom": "Limousin",
+      "lat": 45.84,
+      "lon": 1.26,
+      "url": "https://www.amisdelaterre.org/groupe-local/limousin/"
+    },
+    {
+      "nom": "Landes",
+      "lat": 43.9,
+      "lon": -0.49,
+      "url": "https://www.amisdelaterre.org/groupe-local/landes/"
+    },
+    {
+      "nom": "Haute-Savoie",
+      "lat": 45.91,
+      "lon": 6.1,
+      "url": "https://www.amisdelaterre.org/groupe-local/haute-savoie/"
+    },
+    {
+      "nom": "Dunkerque",
+      "lat": 51.04,
+      "lon": 2.39,
+      "url": "https://www.amisdelaterre.org/groupe-local/dunkerque/"
+    },
+    {
+      "nom": "Côte-d’Or",
+      "lat": 47.32,
+      "lon": 5.03,
+      "url": "https://www.amisdelaterre.org/groupe-local/cote-dor/"
+    },
+    {
+      "nom": "Bouches-du-Rhône / Provence",
+      "lat": 43.3,
+      "lon": 5.39,
+      "url": "https://www.amisdelaterre.org/groupe-local/bouches-du-rhone/"
+    }
+  ],
+  "presentation": "https://www.amisdelaterre.org/nous-connaitre/"
+}

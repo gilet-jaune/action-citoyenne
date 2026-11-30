@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Merci ! Seuls les liens **officiels** sont acceptés. Pour une cagnotte, indiquez où le lien est annoncé par l'acteur lui-même (site, bio, vidéo…).
-        Vous préférez une Pull Request ? Éditez `src/data/annuaire.json` (voir CONTRIBUTING.md).
+        Vous préférez une Pull Request ? Ajoutez un fichier dans `src/data/actors/` (voir CONTRIBUTING.md).
   - type: input
     id: nom
     attributes:

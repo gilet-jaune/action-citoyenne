@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "blast",
+  "nom": "Blast",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "information_generale"
+  ],
+  "categorisation_a_valider": true,
+  "reseaux": {
+    "site": "https://www.blast-info.fr",
+    "youtube": "https://www.youtube.com/channel/UC__xRB5L4toU9yYawt_lIKg",
+    "instagram": "https://www.instagram.com/blastofficiel/",
+    "facebook": "https://www.facebook.com/blastofficiel/",
+    "bluesky": "https://bsky.app/profile/blast-info.fr",
+    "mastodon": null,
+    "x": "https://x.com/blast_france",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "mention orale",
+  "formats": [],
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://www.blast-info.fr/presentation"
+}

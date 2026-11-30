@@ -1,12 +1,12 @@
 # Annuaire de l'action citoyenne
 
-Annuaire statique (Astro) des acteurs qui œuvrent pour la population (médias indépendants, journalistes, associations, ONG, collectifs) : comment les suivre, y participer et les financer. Alimenté par `src/data/annuaire.json`.
+Annuaire statique (Astro) des acteurs qui œuvrent pour la population (médias indépendants, journalistes, associations, ONG, collectifs) : comment les suivre, y participer et les financer. Alimenté par un fichier par acteur dans `src/data/actors/`.
 
 - `npm install` puis `npm run dev` : développement
 - `npm run build` : génère `dist/` (hébergeable sur GitHub Pages, Netlify, Cloudflare Pages…)
 
 ## Ajouter une entrée
-Ajouter un objet dans `entrees` de `src/data/annuaire.json` (voir `legende` pour les valeurs permises).
+Créer `src/data/actors/<id>.json` en copiant une fiche existante (valeurs permises : `src/data/legende.json` ; schéma : `schema/actor.schema.json`), puis `npm run validate`. Détails dans `CONTRIBUTING.md`.
 Une cagnotte n'est affichée que si `cagnotte.url` est renseigné ; passer `verification.statut`
 à `verifiee` uniquement après contrôle manuel du lien officiel.
 

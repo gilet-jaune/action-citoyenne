@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "politis",
+  "nom": "Politis",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "politique",
+    "social"
+  ],
+  "formats": [
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "reseaux": {
+    "site": "https://www.politis.fr",
+    "youtube": "https://www.youtube.com/user/Politisvideos",
+    "instagram": "https://www.instagram.com/politis_fr/",
+    "facebook": "https://www.facebook.com/Politismag/",
+    "bluesky": "https://bsky.app/profile/politis.fr",
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre. Site vérifié. À compléter. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

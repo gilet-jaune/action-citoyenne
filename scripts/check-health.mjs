@@ -7,9 +7,10 @@
 // - Statut officiel : pour chaque entrée avec un SIREN, interroge l'API ouverte
 //   « Recherche d'entreprises » (sans clé). Aucune donnée sur les dirigeants n'est lue ni stockée.
 
-import { readFileSync, writeFileSync, appendFileSync } from 'node:fs';
+import { writeFileSync, appendFileSync } from 'node:fs';
+import { loadData } from './lib/data.mjs';
 
-const data = JSON.parse(readFileSync(new URL('../src/data/annuaire.json', import.meta.url), 'utf8'));
+const data = loadData();
 const UA = 'annuaire-action-citoyenne/health-check (maintenance hebdomadaire)';
 const TIMEOUT_MS = 20000;
 const CONCURRENCY = 6;

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "rsf",
+  "nom": "Reporters sans frontières",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "internationale",
+  "thematique": [
+    "information_generale"
+  ],
+  "formats": [],
+  "causes": [
+    "liberte_presse"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://rsf.org/fr",
+    "youtube": "https://www.youtube.com/user/RSFinternet",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Reporterssansfrontieres/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/reporters-without-borders/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "petition",
+      "url": "https://rsf.org/nos-petitions"
+    },
+    {
+      "type": "newsletter",
+      "url": "https://rsf.org/fr/newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme défenseur de la liberté d'informer. Lien X relevé (compte espagnol) non retenu. Lien de don à repérer. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://rsf.org/fr/qui-sommes-nous"
+}

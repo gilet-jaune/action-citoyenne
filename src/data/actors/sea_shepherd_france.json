@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "sea_shepherd_france",
+  "nom": "Sea Shepherd France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement"
+  ],
+  "formats": [],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://seashepherd.fr",
+    "youtube": "https://www.youtube.com/c/SeaShepherdFranceOfficiel",
+    "instagram": "https://www.instagram.com/seashepherdfrance/",
+    "facebook": "https://www.facebook.com/SeaShepherdFrance/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/SeaShepherdFran",
+    "linkedin": "https://www.linkedin.com/company/sea-shepherd-france",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://seashepherd.fr/faire-un-don",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://seashepherd.fr/nous-rejoindre"
+    },
+    {
+      "type": "petition",
+      "url": "https://seashepherd.fr/petitions"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Site officiel consulté le 2026-11-27. Se présente comme « association de défense et de protection des océans », spécialisée dans la lutte contre le braconnage et la sensibilisation. Réseaux, page de don, page « nous rejoindre » (équipage, groupes locaux) et pétitions relevés sur le site officiel. Cause « protection des océans » rattachée au libellé « climat & environnement » faute de libellé plus précis : à ajuster. Entité française : d'autres entités nationales de Sea Shepherd existent et ne sont pas référencées ici. Le site propose aussi une boutique : part de l'autofinancement par rapport aux dons, statut juridique exact (association déclarée, reconnaissance éventuelle) et destinataire du don à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : SEA SHEPHERD FRANCE) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": "498870377",
+  "rna": "W751178577",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://seashepherd.fr/qui-sommes-nous"
+}

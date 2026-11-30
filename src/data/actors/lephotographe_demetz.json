@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "lephotographe_demetz",
+  "nom": "Sacha Orlandini · Le photographe de Metz",
+  "type": "journaliste_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Grand Est",
+    "metropole": "Metz"
+  },
+  "portee": "local",
+  "thematique": [
+    "manifestations",
+    "a_determiner"
+  ],
+  "formats": [
+    "photo",
+    "video"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Metz",
+      "pays": "France",
+      "lat": 49.12,
+      "lon": 6.18
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": null,
+    "youtube": null,
+    "instagram": "https://www.instagram.com/lephotographe_demetz",
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte Instagram public fourni par l'utilisateur, consulté le 2026-11-27. Nom affiché « Sacha orlandini · Le photographe de Metz », catégorie « Journalist », bio « Reporter », basé à Metz. Contenu mixte : photos de manifestations (Paris), concerts, sport, publications sur le matériel photo. La bio annonce des partenariats de marque (Fujifilm France, Insta360, Digit-photo) : indépendance économique à examiner. Liens de la bio non retenus : site d'un partenaire (digit-photo.com) et lien d'affiliation Insta360. Lieu = ville de base, à remplacer par les lieux d'action. Thématiques, autres réseaux et cagnotte à identifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "reporter",
+    "photographe"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

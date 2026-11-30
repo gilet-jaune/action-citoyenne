@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "cerveaux_non_disponibles",
+  "nom": "Cerveaux Non Disponibles",
+  "type": "media_independant",
+  "origine": {
+    "pays": null,
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "social",
+    "droits_humains",
+    "environnement"
+  ],
+  "categorisation_a_valider": true,
+  "reseaux": {
+    "site": "https://cerveauxnondisponibles.net",
+    "youtube": "https://www.youtube.com/@cerveauxnondisponibles2687",
+    "instagram": "https://www.instagram.com/cerveaux_non_disponibles",
+    "facebook": "https://www.facebook.com/cerveauxnondisponibles",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/CerveauxNon",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": "https://www.threads.net/@cerveaux_non_disponibles"
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Nom confirmé. Bio : « luttes sociales, antiracistes et climatiques via des contenus indépendants et alternatifs » ; catégorie Instagram « média/presse ». Réseaux relevés sur le site officiel lié dans la bio. Aucune cagnotte repérée. Origine, portée, formats et lieux à identifier. Causes reprises de la bio Instagram : « luttes sociales, antiracistes et climatiques ».",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "formats": [],
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [
+    "justice_sociale",
+    "antiracisme",
+    "climat_environnement"
+  ],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

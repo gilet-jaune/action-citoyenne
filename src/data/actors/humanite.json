@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "humanite",
+  "nom": "L'Humanité",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "information_generale",
+    "politique"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.humanite.fr",
+    "youtube": "https://www.youtube.com/user/humanitefr",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/humanite.fr/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/humanite_fr",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Quotidien ayant un lien historique avec le Parti communiste français : actionnariat et financement à vérifier. Lien de don non retenu (faux positif). Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://www.humanite.fr/a-propos"
+}

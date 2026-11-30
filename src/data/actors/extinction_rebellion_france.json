@@ -1,0 +1,157 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "extinction_rebellion_france",
+  "nom": "Extinction Rebellion France",
+  "type": "collectif_citoyen",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement",
+    "manifestations"
+  ],
+  "formats": [],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://extinctionrebellion.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/extinctionrebellionfrance",
+    "facebook": "https://facebook.com/xrfrance",
+    "bluesky": "https://bsky.app/profile/xrfrance.bsky.social",
+    "mastodon": null,
+    "x": "https://twitter.com/xrFrance",
+    "linkedin": "https://www.linkedin.com/company/extinction-rebellion-france",
+    "tiktok": "https://www.tiktok.com/@extinctionrebellionfr",
+    "threads": "https://www.threads.net/@extinctionrebellionfrance"
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://extinctionrebellion.fr/faire-un-don/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "rejoindre_groupe",
+      "url": "https://extinctionrebellion.fr/branches/"
+    },
+    {
+      "type": "evenement",
+      "url": "https://extinctionrebellion.fr/agenda/"
+    },
+    {
+      "type": "newsletter",
+      "url": "https://extinctionrebellion.fr/newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Site officiel consulté le 2026-11-27 : réseaux, page de don, groupes locaux, agenda et newsletters relevés sur extinctionrebellion.fr. Selon sa page de don, l'organisation « n'est financée que par les dons de particuliers » (déclaration non vérifiée ; politique financière à lire). Plateforme de paiement et structure juridique du destinataire (association ?) à vérifier. Contexte juridique (recherche presse du 2026-11-27, non exhaustive) : le mouvement pratique des actions de désobéissance civile et des militants font l'objet de poursuites individuelles (interpellations, procès) ; aucune procédure de dissolution du mouvement n'a été trouvée. À réexaminer avant passage en « vérifiée » ; passer alerte_juridique à true en cas de procédure visant la structure. Groupes locaux (6, échantillon) : liens propres à chaque groupe relevés sur les pages extinctionrebellion.fr/branches/… le 2026-11-27 ; liens nationaux du pied de page écartés ; position au centre de la commune (API officielle des communes). Les autres groupes restent à ajouter.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [
+    {
+      "nom": "XR Lyon Rhône",
+      "lat": 45.76,
+      "lon": 4.84,
+      "url": "https://extinctionrebellion.fr/branches/lyon-rhone/",
+      "reseaux": {
+        "instagram": "https://www.instagram.com/xrlyon/",
+        "telegram": "https://t.me/xrlyon",
+        "bluesky": "https://bsky.app/profile/xr-lyon.bsky.social"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://listes.extinctionrebellion.fr/subscription/obsSDncYbf/"
+        }
+      ]
+    },
+    {
+      "nom": "XR Saint-Étienne",
+      "lat": 45.42,
+      "lon": 4.37,
+      "url": "https://extinctionrebellion.fr/branches/saint-etienne/",
+      "reseaux": {
+        "instagram": "https://www.instagram.com/xrstetienne/",
+        "facebook": "https://www.facebook.com/xrsaintetienne42/",
+        "bluesky": "https://bsky.app/profile/xr-saint-etienne.bsky.social"
+      }
+    },
+    {
+      "nom": "XR Marseille",
+      "lat": 43.28,
+      "lon": 5.38,
+      "url": "https://extinctionrebellion.fr/branches/marseille/",
+      "reseaux": {
+        "instagram": "https://www.instagram.com/xrmarseille/"
+      }
+    },
+    {
+      "nom": "XR Toulouse",
+      "lat": 43.6,
+      "lon": 1.43,
+      "url": "https://extinctionrebellion.fr/branches/toulouse/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/xrToulouse/",
+        "x": "https://twitter.com/xrToulouse",
+        "instagram": "https://www.instagram.com/xr_toulouse/",
+        "bluesky": "https://bsky.app/profile/xr-toulouse.bsky.social"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://framalistes.org/sympa/subscribe/xrtoulouse"
+        }
+      ]
+    },
+    {
+      "nom": "XR Bordeaux",
+      "lat": 44.86,
+      "lon": -0.58,
+      "url": "https://extinctionrebellion.fr/branches/bordeaux/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Extinction-Rebellion-Bordeaux-XR-Bordeaux-101414385760901/",
+        "x": "https://twitter.com/XR_Bordeaux",
+        "instagram": "https://instagram.com/extinctionrebellion_bordeaux"
+      }
+    },
+    {
+      "nom": "XR Nantes",
+      "lat": 47.24,
+      "lon": -1.56,
+      "url": "https://extinctionrebellion.fr/branches/nantes/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/xrnantes",
+        "instagram": "https://instagram.com/xrnantes/",
+        "bluesky": "https://bsky.app/profile/xrnantes.bsky.social"
+      },
+      "participer": [
+        {
+          "type": "newsletter",
+          "url": "https://listes.extinctionrebellion.fr/subscription/CkcRiSbCmT/"
+        }
+      ]
+    }
+  ],
+  "presentation": null
+}

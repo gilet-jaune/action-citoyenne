@@ -5,14 +5,14 @@
 //
 // Usage : node scripts/find-presentation.mjs [--apply] [id …]
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { loadData, saveActor } from './lib/data.mjs';
 
 const UA = 'annuaire-action-citoyenne/1.0 (script de maintenance, annuaire open source)';
 const args = process.argv.slice(2);
 const apply = args.includes('--apply');
 const only = args.filter((a) => !a.startsWith('--'));
-const dataUrl = new URL('../src/data/annuaire.json', import.meta.url);
-const data = JSON.parse(readFileSync(dataUrl, 'utf8'));
+const data = loadData();
+const changed = [];
 
 const domain = (u) => {
   try {
@@ -89,10 +89,11 @@ for (const r of results) {
   console.log(`${r.e.id}: ${top.url}  [${top.score}${sure ? ', retenu' : ', à valider'}] « ${top.text} »${r.found[1] ? `  | autre : ${r.found[1].url} [${r.found[1].score}]` : ''}`);
   if (apply && sure && !r.e.presentation) {
     r.e.presentation = top.url;
+    changed.push(r.e);
     applied++;
   }
 }
 if (apply) {
-  writeFileSync(dataUrl, JSON.stringify(data, null, 2) + '\n');
+  for (const e of changed) saveActor(e);
   console.log(`\n${applied} entrée(s) renseignée(s).`);
 }

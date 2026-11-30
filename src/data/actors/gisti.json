@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "gisti",
+  "nom": "Gisti",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "droits_humains",
+    "justice"
+  ],
+  "formats": [],
+  "causes": [
+    "migrations_exil"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.gisti.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/gisti_asso",
+    "facebook": "https://www.facebook.com/pages/Gisti/179469575398244",
+    "bluesky": "https://bsky.app/profile/legisti.bsky.social",
+    "mastodon": "https://piaille.fr/@gisti",
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/gisti-org",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.gisti.org/don",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Groupe d'information et de soutien des immigrés ; conseils juridiques pour les personnes étrangères (selon son site). Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : GROUPE INFORM SOUTIEN TRAVAIL IMMIGRES (GISTI)) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": "315131573",
+  "rna": "W751034263",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}

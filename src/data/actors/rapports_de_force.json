@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "rapports_de_force",
+  "nom": "Rapports de Force",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://rapportsdeforce.fr",
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://rapportsdeforce.fr/je-soutiens",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme « l'info pour les mouvements sociaux ». Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://rapportsdeforce.fr/a-propos"
+}

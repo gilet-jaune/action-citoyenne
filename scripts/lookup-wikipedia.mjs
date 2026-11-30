@@ -10,6 +10,7 @@
 // Usage : node scripts/lookup-wikipedia.mjs [--refresh] [id …]
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { loadData } from './lib/data.mjs';
 
 const UA = 'annuaire-action-citoyenne/1.0 (script de maintenance, annuaire open source)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -17,7 +18,7 @@ const args = process.argv.slice(2);
 const refresh = args.includes('--refresh');
 const only = args.filter((a) => !a.startsWith('--'));
 
-const data = JSON.parse(readFileSync(new URL('../src/data/annuaire.json', import.meta.url), 'utf8'));
+const data = loadData();
 const outUrl = new URL('../src/data/wikipedia-links.json', import.meta.url);
 const out = existsSync(outUrl) ? JSON.parse(readFileSync(outUrl, 'utf8')) : {};
 const today = new Date().toISOString().slice(0, 10);

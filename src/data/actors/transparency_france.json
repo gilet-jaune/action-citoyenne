@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "transparency_france",
+  "nom": "Transparency International France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "politique",
+    "justice"
+  ],
+  "formats": [],
+  "causes": [
+    "democratie_participation"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://transparency-france.org",
+    "youtube": "https://www.youtube.com/channel/UCfKkO44spHhAdHkwjeR4lQg",
+    "instagram": "https://www.instagram.com/transparency.fr/",
+    "facebook": "https://www.facebook.com/TransparencyInternationalFrance",
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/transparency-international-france/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "adherer",
+      "url": "https://transparency-france.org/devenir-adherent/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Association de lutte contre la corruption ; financement (dont mécénat d'entreprises) à examiner au regard du critère d'indépendance. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : TRANSPARENCY INTERNATIONAL FRANCE (TRANSPARENCY FRANCE)) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": "425138393",
+  "rna": "W922001074",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://transparency-france.org/qui-sommes-nous/notre-mission/"
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "rue89_lyon",
+  "nom": "Rue89 Lyon",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Auvergne-Rhône-Alpes",
+    "metropole": "Lyon"
+  },
+  "portee": "metropolitaine",
+  "thematique": [
+    "information_generale"
+  ],
+  "formats": [
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Lyon",
+      "pays": "France",
+      "lat": 45.76,
+      "lon": 4.84
+    }
+  ],
+  "reseaux": {
+    "site": "https://www.rue89lyon.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/rue89lyon/",
+    "facebook": "https://www.facebook.com/Rue89Lyon",
+    "bluesky": "https://bsky.app/profile/rue89lyon.fr",
+    "mastodon": null,
+    "x": "https://twitter.com/Rue89Lyon",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://www.rue89lyon.fr/qui-sommes-nous/"
+}

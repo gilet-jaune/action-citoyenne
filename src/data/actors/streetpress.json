@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "streetpress",
+  "nom": "StreetPress",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "enquetes",
+    "social"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.streetpress.com",
+    "youtube": "https://www.youtube.com/user/StreetPressTV",
+    "instagram": "https://www.instagram.com/streetpress",
+    "facebook": "https://www.facebook.com/StreetPress/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/streetpress",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.streetpress.com/1741967617-page-club-streetpress-soutien-donateurs",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://www.streetpress.com/newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média d'investigation indépendant financé par ses lecteurs (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

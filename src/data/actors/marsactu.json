@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "marsactu",
+  "nom": "Marsactu",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "metropole": "Marseille"
+  },
+  "portee": "metropolitaine",
+  "thematique": [
+    "information_generale",
+    "enquetes"
+  ],
+  "formats": [
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Marseille",
+      "pays": "France",
+      "lat": 43.3,
+      "lon": 5.37
+    }
+  ],
+  "reseaux": {
+    "site": "https://marsactu.fr",
+    "youtube": null,
+    "instagram": "https://instagram.com/Marsactu",
+    "facebook": "https://www.facebook.com/Marsactu",
+    "bluesky": "https://bsky.app/profile/marsactu.fr",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/marsactu",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://marsactu.fr/qui-sommes-nous/"
+}

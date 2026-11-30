@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "attac_france",
+  "nom": "Attac France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "economie",
+    "politique"
+  ],
+  "formats": [],
+  "causes": [
+    "justice_sociale",
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://france.attac.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/attac_fr/",
+    "facebook": "https://www.facebook.com/pages/Attac-France-Officiel/129474087122948",
+    "bluesky": "https://bsky.app/profile/attac.org",
+    "mastodon": "https://mamot.fr/@Attac",
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://france.attac.org/agir-avec-attac/faire-un-don",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "adherer",
+      "url": "https://france.attac.org/agir-avec-attac/adherer"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme engagée pour la justice sociale et environnementale et contre le pouvoir de la finance. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}

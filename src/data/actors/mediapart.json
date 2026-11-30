@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "mediapart",
+  "nom": "Mediapart",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Île-de-France",
+    "metropole": "Paris"
+  },
+  "portee": "nationale",
+  "thematique": [
+    "information_generale",
+    "enquetes"
+  ],
+  "categorisation_a_valider": true,
+  "reseaux": {
+    "site": "https://www.mediapart.fr",
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé à l'oral. Site fourni sans vérification. Média financé principalement par abonnement : vérifier s'il existe réellement une cagnotte active avant de l'ajouter. Ne pas inscrire d'entrée de cagnotte sans lien officiel. Catégorisation et tags à partir de connaissances générales, à valider.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "mention orale",
+  "formats": [
+    "interview"
+  ],
+  "lieux": [
+    {
+      "nom": "Paris",
+      "pays": "France",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://www.mediapart.fr/qui-sommes-nous"
+}

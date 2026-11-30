@@ -1,0 +1,599 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "actor.schema.json",
+  "title": "Acteur de l’annuaire de l’action citoyenne",
+  "type": "object",
+  "required": [
+    "id",
+    "nom",
+    "type",
+    "reseaux",
+    "cagnotte",
+    "verification"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Identifiant stable ; doit être égal au nom du fichier."
+    },
+    "nom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "journaliste_independant",
+        "media_independant",
+        "createur_contenu",
+        "association",
+        "ong",
+        "collectif_citoyen"
+      ]
+    },
+    "origine": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pays": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "metropole": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "portee": {
+      "enum": [
+        "local",
+        "metropolitaine",
+        "regionale",
+        "nationale",
+        "internationale",
+        null
+      ]
+    },
+    "thematique": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "information_generale",
+          "enquetes",
+          "guerre_conflits",
+          "manifestations",
+          "civisme",
+          "politique",
+          "justice",
+          "droits_humains",
+          "social",
+          "economie",
+          "environnement",
+          "sciences",
+          "culture",
+          "international",
+          "a_determiner"
+        ]
+      }
+    },
+    "formats": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "video",
+          "photo",
+          "infographie",
+          "podcast",
+          "article",
+          "interview",
+          "live",
+          "newsletter"
+        ]
+      }
+    },
+    "causes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "climat_environnement",
+          "droits_humains",
+          "antiracisme",
+          "feminisme_egalite",
+          "lgbtqi",
+          "justice_sociale",
+          "logement",
+          "migrations_exil",
+          "sante",
+          "education",
+          "handicap",
+          "animaux",
+          "paix",
+          "liberte_presse",
+          "droits_numeriques",
+          "solidarite_precarite",
+          "agriculture_alimentation",
+          "democratie_participation",
+          "travail_syndicalisme",
+          "territoires_ruralite",
+          "jeunesse",
+          "aines",
+          "culture_patrimoine",
+          "consommation",
+          "securite"
+        ]
+      },
+      "description": "Causes que l’acteur affiche lui-même ; ne jamais en déduire."
+    },
+    "metiers": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "journaliste",
+          "reporter",
+          "photographe",
+          "videaste",
+          "createur_contenu",
+          "redaction"
+        ]
+      },
+      "description": "Profession ou rôle tel que l’acteur se présente ; ne jamais déduire un statut."
+    },
+    "categorisation_a_valider": {
+      "type": "boolean"
+    },
+    "lieux": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nom",
+          "lat",
+          "lon"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90,
+            "description": "Au plus 2 décimales (ville, jamais une adresse précise)."
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180,
+            "description": "Au plus 2 décimales (ville, jamais une adresse précise)."
+          },
+          "pays": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "langues": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}$"
+      }
+    },
+    "description": {
+      "type": "object",
+      "patternProperties": {
+        "^[a-z]{2}$": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 280
+        }
+      },
+      "additionalProperties": false
+    },
+    "reseaux": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "site": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "instagram": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "youtube": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "facebook": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "bluesky": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "x": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "linkedin": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "tiktok": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "telegram": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "threads": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "mastodon": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        }
+      }
+    },
+    "cagnotte": {
+      "type": "object",
+      "required": [
+        "plateforme",
+        "url",
+        "statut"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "plateforme": {
+          "enum": [
+            "helloasso",
+            "tipeee",
+            "utip",
+            "patreon",
+            "ulule",
+            "kisskissbankbank",
+            "liberapay",
+            "paypal",
+            "gofundme",
+            "leetchi",
+            "lepotcommun",
+            "donorbox",
+            "autre",
+            null
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "statut": {
+          "enum": [
+            "non_renseignee",
+            "a_verifier",
+            "active",
+            "fermee"
+          ]
+        }
+      }
+    },
+    "participer": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "enum": [
+              "adherer",
+              "benevolat",
+              "petition",
+              "evenement",
+              "newsletter",
+              "rejoindre_groupe"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "presentation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://",
+      "description": "Page « Qui sommes-nous / À propos » du site officiel (même domaine que reseaux.site)."
+    },
+    "siren": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{9}$"
+    },
+    "rna": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^W[0-9]{9}$"
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "groupes_locaux": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nom",
+          "lat",
+          "lon"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90,
+            "description": "Au plus 2 décimales (ville, jamais une adresse précise)."
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180,
+            "description": "Au plus 2 décimales (ville, jamais une adresse précise)."
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://"
+          },
+          "reseaux": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "site": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "instagram": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "youtube": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "facebook": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "bluesky": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "x": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "linkedin": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "tiktok": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "telegram": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "threads": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "mastodon": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              }
+            }
+          },
+          "participer": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "url"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "enum": [
+                    "adherer",
+                    "benevolat",
+                    "petition",
+                    "evenement",
+                    "newsletter",
+                    "rejoindre_groupe"
+                  ]
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "statut"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "statut": {
+          "enum": [
+            "a_verifier",
+            "verifiee",
+            "fermee",
+            "rejetee"
+          ]
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verifie_par": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alerte_juridique": {
+          "type": "boolean"
+        }
+      }
+    },
+    "source_signalement": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

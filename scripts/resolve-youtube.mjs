@@ -4,10 +4,10 @@
 // Quelques requêtes espacées vers des pages publiques ; jamais exécuté pendant le build.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { loadData } from './lib/data.mjs';
 
-const dataUrl = new URL('../src/data/annuaire.json', import.meta.url);
 const outUrl = new URL('../src/data/youtube-ids.json', import.meta.url);
-const data = JSON.parse(readFileSync(dataUrl, 'utf8'));
+const data = loadData();
 const out = existsSync(outUrl) ? JSON.parse(readFileSync(outUrl, 'utf8')) : {};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const UC = /^UC[\w-]{22}$/;

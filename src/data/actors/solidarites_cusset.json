@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "solidarites_cusset",
+  "nom": "Collectif Solidarités Cusset",
+  "type": "collectif_citoyen",
+  "origine": {
+    "pays": "France",
+    "region": "Auvergne-Rhône-Alpes",
+    "metropole": null
+  },
+  "portee": "local",
+  "thematique": [
+    "social"
+  ],
+  "formats": [],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Cusset",
+      "pays": "France",
+      "lat": 46.13,
+      "lon": 3.45
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.solidarites-cusset.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/collectif_solidarites_cusset/",
+    "facebook": "https://www.facebook.com/collectifsolidaritescusset",
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "evenement",
+      "url": "https://www.solidarites-cusset.org/evenements/"
+    },
+    {
+      "type": "rejoindre_groupe",
+      "url": "https://www.solidarites-cusset.org/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Site fourni par l'utilisateur, consulté le 2026-11-27. Se présente comme un collectif d'habitant·es de Cusset et alentours, né au premier confinement (2020), activités auto-gérées et ouvertes à toutes et tous autour du lieu « l'Île Égalité » ; assemblée hebdomadaire le jeudi à 18h ; agenda public. Facebook et Instagram liés depuis la page d'accueil. Aucun lien de don repéré sur la page d'accueil. Adresse e-mail de contact du collectif non reprise. Statut juridique (association déclarée ou non) et financement à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "causes": [
+    "solidarite_precarite"
+  ],
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.solidarites-cusset.org/qui-sommes-nous/"
+}

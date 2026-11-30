@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "disclose",
+  "nom": "Disclose",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "enquetes"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr",
+    "en"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://disclose.ngo",
+    "youtube": "https://youtube.com/c/Disclose_ngo",
+    "instagram": "https://www.instagram.com/disclose.ngo/",
+    "facebook": "https://www.facebook.com/disclose.ngo/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/Disclose_ngo",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://disclose.ngo/en/page/newsletters"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme rédaction d'investigation à but non lucratif. Aucun lien de don relevé sur la page d'accueil. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

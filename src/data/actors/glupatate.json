@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "glupatate",
+  "nom": "Glupatate",
+  "type": "createur_contenu",
+  "origine": {
+    "pays": null,
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "a_determiner"
+  ],
+  "categorisation_a_valider": true,
+  "reseaux": {
+    "site": null,
+    "youtube": "https://www.youtube.com/@glupatate",
+    "instagram": "https://www.instagram.com/glupatate",
+    "facebook": "https://www.facebook.com/GlupatateShorts/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/glupatate",
+    "linkedin": null,
+    "tiktok": "https://www.tiktok.com/@glupatate",
+    "threads": "https://www.threads.net/@glupatate"
+  },
+  "cagnotte": {
+    "plateforme": "tipeee",
+    "url": "https://fr.tipeee.com/glupatate",
+    "statut": "a_verifier"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé à l'oral. Profil Instagram et liens de sa bio consultés le 2026-11-27 (consultation manuelle dans un navigateur). Réseaux et lien Tipeee repris de la page Linktree officielle, elle-même liée dans la bio Instagram (« actu, montages & shitpost »). Tipeee non encore contrôlé (page active, destinataire). Thématique, origine, portée et lieux à identifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "mention orale",
+  "formats": [
+    "video"
+  ],
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "createur_contenu"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

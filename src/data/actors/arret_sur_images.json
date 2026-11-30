@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "arret_sur_images",
+  "nom": "Arrêt sur images",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "information_generale",
+    "politique"
+  ],
+  "formats": [
+    "video",
+    "article"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "reseaux": {
+    "site": "https://www.arretsurimages.net",
+    "youtube": "https://www.youtube.com/arretsurimagesmedia",
+    "instagram": "https://www.instagram.com/arretsurimages_net/",
+    "facebook": "https://www.facebook.com/arretsurimages.net/",
+    "bluesky": "https://bsky.app/profile/arretsurimages.net",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/arretsurimages",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "alerte_juridique": false
+  },
+  "source_signalement": "membre de La Presse Libre",
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "participer": [],
+  "causes": [],
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://www.arretsurimages.net/qui-sommes-nous"
+}

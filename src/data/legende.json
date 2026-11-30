@@ -1,0 +1,111 @@
+{
+  "statut_verification": [
+    "a_verifier",
+    "verifiee",
+    "fermee",
+    "rejetee"
+  ],
+  "type": [
+    "journaliste_independant",
+    "media_independant",
+    "createur_contenu",
+    "association",
+    "ong",
+    "collectif_citoyen"
+  ],
+  "portee": [
+    "local",
+    "metropolitaine",
+    "regionale",
+    "nationale",
+    "internationale"
+  ],
+  "thematiques_proposees": [
+    "information_generale",
+    "enquetes",
+    "guerre_conflits",
+    "manifestations",
+    "civisme",
+    "politique",
+    "justice",
+    "droits_humains",
+    "social",
+    "economie",
+    "environnement",
+    "sciences",
+    "culture",
+    "international",
+    "a_determiner"
+  ],
+  "formats": [
+    "video",
+    "photo",
+    "infographie",
+    "podcast",
+    "article",
+    "interview",
+    "live",
+    "newsletter"
+  ],
+  "lieux": "Lieux d'action : [{ \"nom\": \"Paris\", \"pays\": \"France\", \"lat\": 48.86, \"lon\": 2.35 }]. Précision max 2 décimales (ville/région, jamais une adresse).",
+  "langues": "Codes ISO 639-1 des langues de publication, ex. [\"fr\",\"en\"]. [] = inconnu.",
+  "description": "Texte court facultatif par langue : { \"fr\": \"…\", \"en\": \"…\" }. Pas de contenu promotionnel.",
+  "statut_cagnotte": [
+    "non_renseignee",
+    "a_verifier",
+    "active",
+    "fermee"
+  ],
+  "participation": [
+    "adherer",
+    "benevolat",
+    "petition",
+    "evenement",
+    "newsletter",
+    "rejoindre_groupe"
+  ],
+  "participer": "Façons de participer : [{ \"type\": \"adherer\", \"url\": \"https://…\" }]. Types : voir \"participation\".",
+  "alerte_juridique": "verification.alerte_juridique = true : la structure fait l'objet d'une procédure (dissolution, enquête…). Aucun lien de financement n'est alors affiché ni accepté.",
+  "causes": [
+    "climat_environnement",
+    "droits_humains",
+    "antiracisme",
+    "feminisme_egalite",
+    "lgbtqi",
+    "justice_sociale",
+    "logement",
+    "migrations_exil",
+    "sante",
+    "education",
+    "handicap",
+    "animaux",
+    "paix",
+    "liberte_presse",
+    "droits_numeriques",
+    "solidarite_precarite",
+    "agriculture_alimentation",
+    "democratie_participation",
+    "travail_syndicalisme",
+    "territoires_ruralite",
+    "jeunesse",
+    "aines",
+    "culture_patrimoine",
+    "consommation",
+    "securite"
+  ],
+  "causes_note": "Causes que l'acteur affiche lui-même (bio, site, statuts). Ne jamais déduire une cause. Proposer un ajout au vocabulaire via une issue.",
+  "identifiants": "siren (9 chiffres) et rna (W + 9 chiffres) : identifiants publics officiels de la structure, à renseigner seulement s'ils sont confirmés par la source officielle. Ne jamais stocker de données sur les dirigeants.",
+  "metiers": [
+    "journaliste",
+    "reporter",
+    "photographe",
+    "videaste",
+    "createur_contenu",
+    "redaction"
+  ],
+  "metiers_note": "Profession ou rôle tel que l'acteur se présente lui-même (bio, site). 'redaction' = média collectif. Vide pour les associations, ONG et collectifs. Ne jamais déduire un statut (ex. carte de presse).",
+  "groupes_locaux": "Groupes locaux d'une organisation : [{ \"nom\": \"Lyon\", \"lat\": 45.76, \"lon\": 4.84, \"url\": \"https://…\" }]. Coordonnées au niveau d'une ville (2 décimales). Uniquement depuis la page publique de l'organisation ; jamais d'adresse précise ni de contact (e-mail, téléphone).",
+  "groupes_locaux_liens": "Un groupe local peut porter ses propres liens : reseaux {instagram, telegram, …} et participer [{type, url}], uniquement ceux que l'organisation affiche pour ce groupe (jamais un compte personnel, un e-mail ou un téléphone).",
+  "parent": "parent : id d'une autre entrée dont celle-ci est une structure rattachée (ex. une antenne avec sa propre immatriculation).",
+  "presentation": "presentation : page « Qui sommes-nous / À propos » du site officiel de l'acteur (même domaine que reseaux.site). Proposée par scripts/find-presentation.mjs, à valider."
+}

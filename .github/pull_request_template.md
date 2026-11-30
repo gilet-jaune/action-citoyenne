@@ -1,6 +1,6 @@
 ## Ajout / modification
 
-- [ ] Entrée ajoutée ou modifiée dans `src/data/annuaire.json`
+- [ ] Fiche ajoutée ou modifiée dans `src/data/actors/` (un fichier par acteur, nom = `id`)
 - [ ] `npm run validate` passe
 - [ ] Tous les liens sont **officiels** (pas de lien trouvé sur un tiers)
 - [ ] Lien de financement : source officielle qui l'annonce : <!-- URL -->

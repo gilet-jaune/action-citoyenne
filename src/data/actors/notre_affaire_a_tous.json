@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "notre_affaire_a_tous",
+  "nom": "Notre Affaire à Tous",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement",
+    "justice"
+  ],
+  "formats": [],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://notreaffaireatous.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/notreaffaireatous/",
+    "facebook": "https://www.facebook.com/NotreAffaireATous/",
+    "bluesky": "https://bsky.app/profile/notreaffaireatous.bsky.social",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/notre-affaire-a-tous/",
+    "tiktok": null,
+    "threads": "https://www.threads.com/@notreaffaireatous"
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://notreaffaireatous.org/donner/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "adherer",
+      "url": "https://notreaffaireatous.org/devenir-adherent/"
+    },
+    {
+      "type": "benevolat",
+      "url": "https://notreaffaireatous.org/groupes-de-travail-devenez-benevoles/"
+    },
+    {
+      "type": "newsletter",
+      "url": "https://notreaffaireatous.org/newsletters/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Cause affichée non relevée (description vide) : à renseigner d'après le site. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : NOTRE AFFAIRE A TOUS (NAAT)) : correspondance à confirmer par le mainteneur. Groupes locaux (3) : Lyon, Paris-Île-de-France et Méditerranée, cités sur sa page « groupes locaux » le 2026-11-27 ; position du groupe Méditerranée déduite de la mention de Marseille sur cette page, à confirmer.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": "842790735",
+  "rna": "W751230397",
+  "metiers": [],
+  "groupes_locaux": [
+    {
+      "nom": "Lyon",
+      "lat": 45.76,
+      "lon": 4.84,
+      "url": "https://notreaffaireatous.org/groupes-locaux-3/"
+    },
+    {
+      "nom": "Paris - Île-de-France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "url": "https://notreaffaireatous.org/groupes-locaux-3/"
+    },
+    {
+      "nom": "Méditerranée (zone de Marseille)",
+      "lat": 43.3,
+      "lon": 5.37,
+      "url": "https://notreaffaireatous.org/groupes-locaux-3/"
+    }
+  ],
+  "presentation": null
+}

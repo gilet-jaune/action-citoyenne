@@ -5,9 +5,9 @@
 //
 // Usage : node scripts/lookup-ids.mjs [id1 id2 …]   (sans argument : associations, ONG et collectifs)
 
-import { readFileSync } from 'node:fs';
+import { loadData } from './lib/data.mjs';
 
-const data = JSON.parse(readFileSync(new URL('../src/data/annuaire.json', import.meta.url), 'utf8'));
+const data = loadData();
 const wanted = process.argv.slice(2);
 const TYPES = new Set(['association', 'ong', 'collectif_citoyen']);
 

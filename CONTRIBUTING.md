@@ -1,12 +1,18 @@
 # Contribuer
 
-## Option 1 : ouvrir une issue
-Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajoutera l'entrée.
+## Où sont les données
+- **Un fichier par acteur** : `src/data/actors/<id>.json` (le nom du fichier est l'`id`, en minuscules, chiffres et `_`).
+- `src/data/legende.json` : les listes de valeurs permises (types, thématiques, causes, formats…).
+- `schema/actor.schema.json` : le schéma de chaque fiche. Les fichiers le déclarent en première ligne (`$schema`) : **votre éditeur** (VS Code, etc.) propose les champs, les valeurs permises et signale les erreurs pendant que vous tapez.
 
-## Option 2 : Pull Request
-1. Forkez, puis ajoutez un objet dans `entrees` de `src/data/annuaire.json` en copiant une entrée existante.
-2. `id` : minuscules, chiffres et `_` ; unique.
-3. Valeurs de `type` (journaliste, média, créateur, association, ong, collectif_citoyen), `portee`, `thematique`, `formats` : voir `legende` dans le fichier.
+## Trois façons de contribuer
+1. **Sans toucher au code** : ouvrez une issue avec le formulaire « Proposer un acteur ». Un mainteneur crée la fiche.
+2. **Depuis le navigateur** : sur GitHub, ouvrez `src/data/actors/`, bouton *Add file → Create new file*, nom `<id>.json`, copiez une fiche existante, puis *Propose changes*. GitHub crée la copie et la Pull Request à votre place.
+3. **En local** : forkez, créez `src/data/actors/<id>.json` en copiant une fiche existante, lancez `npm run validate` (la CI refait la même vérification et affiche les erreurs en ligne sur la Pull Request).
+
+## Remplir une fiche
+1. `id` : minuscules, chiffres et `_` ; doit être égal au nom du fichier.
+2. Valeurs de `type` (journaliste, média, créateur, association, ong, collectif_citoyen), `portee`, `thematique`, `formats` : voir `src/data/legende.json`. Si vous modifiez ce fichier, lancez `npm run schema` et ajoutez `schema/actor.schema.json` au commit.
    - `metiers` : profession ou rôle que la personne ou le média affiche lui-même (journaliste, reporter, photographe, vidéaste, créateur de contenu, rédaction), parmi `legende.metiers`. Vide pour une association ou un collectif. Ne jamais déduire un statut.
    - `presentation` : la page « Qui sommes-nous / À propos » du site officiel de l'acteur (même domaine que `reseaux.site`). `node scripts/find-presentation.mjs` en propose depuis la page d'accueil ; `--apply` ne retient que les cas sûrs.
    - `causes` : causes que l'acteur affiche **lui-même** (bio, site, statuts), parmi `legende.causes`. Ne jamais en déduire une. Pour ajouter une cause au vocabulaire, ouvrez une issue.
@@ -18,9 +24,9 @@ Utilisez le formulaire « Proposer un média / créateur ». Un mainteneur ajout
    - `langues` : codes ISO 639-1 des langues de publication (`["fr"]`, `["fr","en"]`).
    - `reseaux` : `site`, `youtube`, `instagram`, `facebook`, `bluesky`, `mastodon`, `x`, `linkedin`, `tiktok`, `threads`.
    - `description` (facultatif) : un court texte neutre par langue, 280 caractères max.
-4. Laissez `verification.statut` à `"a_verifier"`.
-5. Cagnotte : renseignez `plateforme` (helloasso, tipeee, utip, patreon, ulule, kisskissbankbank, liberapay, paypal, gofundme, autre) **et** `url`, `statut` à `"a_verifier"` (les mainteneurs le passent à `"active"` après contrôle).
-6. Lancez `npm run validate`. La CI refait cette vérification.
+3. Laissez `verification.statut` à `"a_verifier"`.
+4. Cagnotte : renseignez `plateforme` (helloasso, tipeee, utip, patreon, ulule, kisskissbankbank, liberapay, paypal, gofundme, autre) **et** `url`, `statut` à `"a_verifier"` (les mainteneurs le passent à `"active"` après contrôle).
+5. Lancez `npm run validate`. La CI refait cette vérification.
 
 ## Qui peut figurer
 Critères sur la structure, le financement et la licéité, jamais sur la cause défendue :

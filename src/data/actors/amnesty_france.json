@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "amnesty_france",
+  "nom": "Amnesty International France",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "droits_humains"
+  ],
+  "formats": [],
+  "causes": [
+    "droits_humains"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://www.amnesty.fr",
+    "youtube": "https://www.youtube.com/user/AmnestyFrance",
+    "instagram": "https://www.instagram.com/amnestyfrance/",
+    "facebook": "https://www.facebook.com/amnestyfr",
+    "bluesky": "https://bsky.app/profile/amnestyfrance.bsky.social",
+    "mastodon": "https://mastodon.social/@amnestyfrance",
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/amnesty-international-france",
+    "tiktok": "https://www.tiktok.com/@amnestyfrance",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.amnesty.fr/nous-soutenir/don/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "adherer",
+      "url": "https://www.amnesty.fr/nous-soutenir/devenir-membre/"
+    },
+    {
+      "type": "benevolat",
+      "url": "https://www.amnesty.fr/agir-avec-nous/devenir-benevole/"
+    },
+    {
+      "type": "petition",
+      "url": "https://www.amnesty.fr/petitions/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Section française d'Amnesty International. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-11-27 (association déclarée, active ; nom au registre : AMNESTY INTERNATIONAL FRANCE) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "liste proposée par le mainteneur",
+  "siren": "308238401",
+  "rna": "W759000092",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.amnesty.fr/nous-connaitre/"
+}
