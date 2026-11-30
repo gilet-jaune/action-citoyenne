@@ -38,9 +38,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://marsactu.fr/abonnements/",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",

@@ -26,9 +26,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://www.blast-info.fr/soutenir",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",

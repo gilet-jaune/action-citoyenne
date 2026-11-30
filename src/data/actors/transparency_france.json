@@ -39,9 +39,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://transparency-france.org/devenir-adherent/",
+    "statut": "a_verifier"
   },
   "participer": [
     {

@@ -39,9 +39,9 @@
     "threads": "https://www.threads.net/@journalfakir"
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "helloasso",
+    "url": "https://www.helloasso.com/associations/association-fakir/formulaires/5",
+    "statut": "a_verifier"
   },
   "participer": [],
   "verification": {

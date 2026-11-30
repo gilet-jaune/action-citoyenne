@@ -27,9 +27,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://abo.mediapart.fr/",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",

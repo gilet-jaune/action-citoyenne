@@ -39,9 +39,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://disclose.ngo/fr/page/support",
+    "statut": "a_verifier"
   },
   "participer": [
     {

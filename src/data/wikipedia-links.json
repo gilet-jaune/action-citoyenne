@@ -7,12 +7,27 @@
     },
     "verified": "2026-11-27"
   },
+  "amis_de_la_terre": {
+    "qid": "Q1820419",
+    "sitelinks": {
+      "en": "Friends of the Earth – France",
+      "fr": "Les Amis de la Terre - France"
+    },
+    "verified": "2026-11-30"
+  },
   "amnesty_france": {
     "qid": "Q20666304",
     "sitelinks": {
       "fr": "Amnesty International France"
     },
     "verified": "2026-11-27"
+  },
+  "anticor": {
+    "qid": "Q14435318",
+    "sitelinks": {
+      "fr": "Anticor"
+    },
+    "verified": "2026-11-30"
   },
   "arret_sur_images": {
     "qid": "Q703888",
@@ -21,6 +36,13 @@
       "fr": "Arrêt sur images"
     },
     "verified": "2026-11-27"
+  },
+  "attac_france": {
+    "qid": "Q116695183",
+    "sitelinks": {
+      "fr": "Attac France"
+    },
+    "verified": "2026-11-30"
   },
   "basta": {
     "qid": null,
@@ -45,6 +67,10 @@
     "qid": null,
     "checked": "2026-11-27"
   },
+  "desarmons_les": {
+    "qid": null,
+    "checked": "2026-11-30"
+  },
   "disclose": {
     "qid": "Q65149621",
     "sitelinks": {
@@ -62,6 +88,29 @@
       "fr": "Fakir (journal)"
     },
     "verified": "2026-11-27"
+  },
+  "gisti": {
+    "qid": "Q3117642",
+    "sitelinks": {
+      "en": "Groupe d'information et de soutien des immigrés",
+      "fr": "Groupe d'information et de soutien des immigrés"
+    },
+    "verified": "2026-11-30"
+  },
+  "greenpeace_france": {
+    "qid": "Q64853127",
+    "sitelinks": {
+      "fr": "Greenpeace France"
+    },
+    "verified": "2026-11-30"
+  },
+  "humanite": {
+    "qid": "Q1137404",
+    "sitelinks": {
+      "en": "L'Humanité",
+      "fr": "L'Humanité"
+    },
+    "verified": "2026-11-30"
   },
   "la_deferlante": {
     "qid": "Q108680087",
@@ -121,6 +170,13 @@
       "fr": "Next (site web)"
     },
     "verified": "2026-11-27"
+  },
+  "notre_affaire_a_tous": {
+    "qid": "Q64777785",
+    "sitelinks": {
+      "fr": "Notre affaire à tous (association)"
+    },
+    "verified": "2026-11-30"
   },
   "politis": {
     "qid": "Q511952",
@@ -203,5 +259,12 @@
       "fr": "Thinkerview"
     },
     "verified": "2026-11-27"
+  },
+  "transparency_france": {
+    "qid": "Q28810711",
+    "sitelinks": {
+      "fr": "Transparency International France"
+    },
+    "verified": "2026-11-30"
   }
 }

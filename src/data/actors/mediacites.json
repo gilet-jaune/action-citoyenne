@@ -56,9 +56,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://www.mediacites.fr/faire-un-don/",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",

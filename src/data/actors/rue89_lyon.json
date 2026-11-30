@@ -37,9 +37,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://www.rue89lyon.fr/don-rue89lyon/",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",

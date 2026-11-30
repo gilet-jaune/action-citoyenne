@@ -39,9 +39,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "tipeee",
+    "url": "https://www.tipeee.com/thinkerview",
+    "statut": "a_verifier"
   },
   "participer": [],
   "verification": {

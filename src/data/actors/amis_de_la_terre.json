@@ -38,9 +38,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://don.amisdelaterre.org/web2026/",
+    "statut": "a_verifier"
   },
   "participer": [
     {
