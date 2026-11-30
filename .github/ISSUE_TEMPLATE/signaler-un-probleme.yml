@@ -1,0 +1,48 @@
+name: Signaler un problème
+description: Lien mort, lien de financement suspect, problème juridique, donnée personnelle exposée
+title: "[Signalement] "
+labels: ["signalement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Les liens de financement sont sensibles : une fausse cagnotte détourne des dons. Signalez tout lien qui vous semble suspect, **sans y donner**.
+        **Ne collez ici aucune donnée personnelle** : décrivez le problème et indiquez l'adresse de la fiche ou de la page concernée.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Nature du problème
+      options:
+        - Lien de financement suspect ou frauduleux
+        - Lien mort ou qui mène ailleurs
+        - Procédure juridique visant la structure (dissolution, enquête…)
+        - Donnée personnelle exposée sur la fiche
+        - Information fausse ou trompeuse
+        - Autre
+    validations:
+      required: true
+  - type: input
+    id: actor
+    attributes:
+      label: Acteur concerné (identifiant ou nom)
+      description: Pré-rempli depuis la fiche.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Décrivez le problème
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Source ou preuve publique (adresse d'une page)
+      placeholder: https://
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: Je n'ai fourni aucune donnée personnelle et je n'ai pas donné au lien signalé.
+          required: true

@@ -4,6 +4,7 @@ import Directory from '../components/Directory.astro';
 import About from '../components/About.astro';
 import ActorPage from '../components/ActorPage.astro';
 import GroupPage from '../components/GroupPage.astro';
+import ContributePage from '../components/ContributePage.astro';
 import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { LANGS, PAGES, pathFor, type Lang, type PageKey } from '../i18n';
 
@@ -30,4 +31,4 @@ export function getStaticPaths() {
 }
 const { lang, page, id, sub } = Astro.props as { lang: Lang; page: PageKey; id: string; sub: string };
 ---
-{page === 'home' ? <Directory lang={lang} /> : page === 'about' ? <About lang={lang} /> : page === 'group' ? <GroupPage lang={lang} id={id} sub={sub} /> : <ActorPage lang={lang} id={id} />}
+{page === 'home' ? <Directory lang={lang} /> : page === 'about' ? <About lang={lang} /> : page === 'contribute' ? <ContributePage lang={lang} /> : page === 'group' ? <GroupPage lang={lang} id={id} sub={sub} /> : <ActorPage lang={lang} id={id} />}

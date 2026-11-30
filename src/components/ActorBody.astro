@@ -6,6 +6,7 @@ import wikipedia from '../data/wikipedia.json';
 import wikiLinks from '../data/wikipedia-links.json';
 import { NETWORKS, DEFAULT_LANG, pathFor, getUi, fmt, type Lang } from '../i18n';
 import { groupSlug, hasOwnContent } from '../lib/groups';
+import { editUrl, issueUrl } from '../lib/site';
 
 interface Props {
   e: any;
@@ -233,6 +234,13 @@ const items = [
       )
     }
   </section>
+
+  <p class="contribute-row">
+    {A.mistake}
+    <a href={editUrl(e.id)} rel="noopener noreferrer" target="_blank">{A.editFile}</a> ·
+    <a href={issueUrl('corriger-un-acteur.yml', { title: `[Correction] ${e.nom}`, actor: e.id })} rel="noopener noreferrer" target="_blank">{A.suggest}</a> ·
+    <a href={issueUrl('signaler-un-probleme.yml', { title: `[Signalement] ${e.nom}`, actor: e.id })} rel="noopener noreferrer" target="_blank">{A.report}</a>
+  </p>
 
   {
     embeds ? (

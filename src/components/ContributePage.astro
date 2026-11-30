@@ -1,0 +1,220 @@
+---
+// « Proposer un acteur » : le formulaire prépare la fiche (JSON conforme au schéma) dans le navigateur,
+// puis ouvre la page « nouveau fichier » de GitHub déjà remplie. Aucun serveur, rien n'est envoyé avant le clic.
+import data from '../lib/data';
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import { NETWORKS, getUi, pathFor, type Lang } from '../i18n';
+import { FUNDING } from '../../scripts/lib/rules.mjs';
+import { REPO, ACTORS_DIR, BRANCH } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = getUi(lang);
+const C = t.contribute;
+const L = (k: string) => t.labels[k] ?? k;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const lg = data.legende;
+
+const config = {
+  repo: REPO,
+  branch: BRANCH,
+  dir: ACTORS_DIR,
+  funding: FUNDING,
+  networks: NETWORKS.map(([k]) => k).filter((k) => k !== 'site'),
+  existing: Object.fromEntries(data.entrees.map((e) => [e.id, { nom: e.nom, href: `${base}${pathFor('actor', lang, e.id)}` }])),
+  text: { missing: C.missing, exists: C.exists, badUrl: C.badUrl, copied: C.copied, copy: C.copy, ready: C.ready, file: C.file },
+};
+---
+
+<Base lang={lang} page="contribute" title={`${C.title} · ${t.siteName}`} description={C.description}>
+  <Header lang={lang} page="contribute" />
+  <header>
+    <h1>{C.title}</h1>
+    <p>{C.intro}</p>
+    <ul class="rules">{C.rules.map((r) => <li>{r}</li>)}</ul>
+  </header>
+
+  <main class="contrib-page">
+    <form id="actor-form" class="contrib" novalidate autocomplete="off">
+      <label>{C.name} *
+        <input id="f-nom" type="text" required maxlength="120" />
+      </label>
+      <label>{C.type} *
+        <select id="f-type" required>
+          <option value="">—</option>
+          {lg.type.map((v: string) => <option value={v}>{L(v)}</option>)}
+        </select>
+      </label>
+      <label>{C.site} *
+        <input id="f-site" type="url" inputmode="url" placeholder="https://" />
+      </label>
+      <label>{C.funding}
+        <input id="f-funding" type="url" inputmode="url" placeholder="https://" />
+      </label>
+
+      <fieldset class="nets">
+        <legend>{C.networks}</legend>
+        {NETWORKS.filter(([k]) => k !== 'site').map(([k, label]) => (
+          <label>{label}<input id={`f-net-${k}`} type="url" inputmode="url" placeholder="https://" /></label>
+        ))}
+      </fieldset>
+
+      <label>{C.scope}
+        <select id="f-portee">
+          <option value="">—</option>
+          {lg.portee.map((v: string) => <option value={v}>{L(v)}</option>)}
+        </select>
+      </label>
+      <fieldset>
+        <legend>{C.topics}</legend>
+        {lg.thematiques_proposees.filter((v: string) => v !== 'a_determiner').map((v: string) => (
+          <label class="chip"><input type="checkbox" name="f-theme" value={v} /><span>{L(v)}</span></label>
+        ))}
+      </fieldset>
+      <fieldset>
+        <legend>{C.causes}</legend>
+        {lg.causes.map((v: string) => <label class="chip"><input type="checkbox" name="f-cause" value={v} /><span>{L(v)}</span></label>)}
+      </fieldset>
+      <label>{C.langs}
+        <input id="f-langues" type="text" value="fr" placeholder="fr, en" />
+      </label>
+    </form>
+
+    <section class="contrib-out" aria-live="polite">
+      <h2>{C.preview}</h2>
+      <p id="f-status" class="hint"></p>
+      <pre id="f-json" tabindex="0"></pre>
+      <div class="row">
+        <button type="button" id="f-copy">{C.copy}</button>
+        <a id="f-open" class="donate" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">{C.open}</a>
+      </div>
+      <p class="hint">{C.afterOpen}</p>
+    </section>
+  </main>
+
+  <script type="application/json" id="contrib-config" set:html={JSON.stringify(config)} />
+
+  <script>
+    type Cfg = {
+      repo: string; branch: string; dir: string; funding: Record<string, string[] | null>;
+      networks: string[]; existing: Record<string, { nom: string; href: string }>;
+      text: Record<string, string>;
+    };
+    const cfg = JSON.parse(document.getElementById('contrib-config')!.textContent ?? '{}') as Cfg;
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement & HTMLSelectElement;
+    const checked = (name: string) => [...document.querySelectorAll<HTMLInputElement>(`input[name=${name}]:checked`)].map((i) => i.value);
+    const slug = (s: string) =>
+      s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+    const https = (u: string) => {
+      try {
+        const x = new URL(u);
+        return x.protocol === 'https:' && !x.username && !x.password;
+      } catch {
+        return false;
+      }
+    };
+    const platformOf = (u: string) => {
+      try {
+        const h = new URL(u).hostname.replace(/^www\./, '');
+        for (const [k, hosts] of Object.entries(cfg.funding)) if (hosts?.some((x) => h === x || h.endsWith('.' + x))) return k;
+      } catch { /* ignoré */ }
+      return 'autre';
+    };
+
+    const urlFields = ['f-site', 'f-funding', ...cfg.networks.map((k) => `f-net-${k}`)];
+    const open = $('f-open') as unknown as HTMLAnchorElement;
+    let json = '';
+
+    function render() {
+      const nom = $('f-nom').value.trim();
+      const id = slug(nom);
+      const type = $('f-type').value;
+      const bad = urlFields.filter((f) => $(f).value.trim() && !https($(f).value.trim()));
+      urlFields.forEach((f) => $(f).setAttribute('aria-invalid', String(bad.includes(f))));
+
+      const reseaux: Record<string, string | null> = { site: $('f-site').value.trim() || null };
+      for (const k of cfg.networks) reseaux[k] = $(`f-net-${k}`).value.trim() || null;
+      const funding = $('f-funding').value.trim();
+      const langues = $('f-langues').value.split(/[\s,;]+/).map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}$/.test(l));
+
+      const actor = {
+        $schema: '../../../schema/actor.schema.json',
+        id,
+        nom,
+        type,
+        origine: { pays: null, region: null, metropole: null },
+        portee: $('f-portee').value || null,
+        thematique: checked('f-theme').length ? checked('f-theme') : ['a_determiner'],
+        formats: [],
+        causes: checked('f-cause'),
+        metiers: [],
+        categorisation_a_valider: true,
+        lieux: [],
+        langues: [...new Set(langues)],
+        description: { fr: null, en: null },
+        reseaux,
+        cagnotte: funding && https(funding)
+          ? { plateforme: platformOf(funding), url: funding, statut: 'a_verifier' }
+          : { plateforme: null, url: null, statut: 'non_renseignee' },
+        participer: [],
+        presentation: null,
+        siren: null,
+        rna: null,
+        groupes_locaux: [],
+        verification: {
+          statut: 'a_verifier',
+          date: null,
+          verifie_par: null,
+          notes: 'Proposé via le formulaire du site. Liens à vérifier par un mainteneur (source officielle de chaque lien).',
+          alerte_juridique: false,
+        },
+        source_signalement: 'proposé via le formulaire du site',
+      };
+      json = JSON.stringify(actor, null, 2) + '\n';
+      $('f-json').textContent = json;
+
+      const missing: string[] = [];
+      if (!nom || !id) missing.push(($('f-nom').closest('label')!.firstChild!.textContent ?? '').trim().replace(/\s*\*$/, ''));
+      if (!type) missing.push(($('f-type').closest('label')!.firstChild!.textContent ?? '').trim().replace(/\s*\*$/, ''));
+      if (!reseaux.site || !https(reseaux.site)) missing.push(($('f-site').closest('label')!.firstChild!.textContent ?? '').trim().replace(/\s*\*$/, ''));
+
+      const exists = id && cfg.existing[id];
+      let msg = '';
+      let ok = false;
+      if (exists) msg = cfg.text.exists.replace('{name}', exists.nom);
+      else if (bad.length) msg = cfg.text.badUrl;
+      else if (missing.length) msg = cfg.text.missing.replace('{fields}', missing.join(', '));
+      else { ok = true; msg = `${cfg.text.ready} ${cfg.text.file.replace('{file}', `${id}.json`)}`; }
+      $('f-status').textContent = msg;
+
+      if (ok) {
+        open.href = `${cfg.repo}/new/${cfg.branch}/${cfg.dir}?filename=${encodeURIComponent(id + '.json')}&value=${encodeURIComponent(json)}`;
+        open.removeAttribute('aria-disabled');
+      } else {
+        open.href = '#';
+        open.setAttribute('aria-disabled', 'true');
+      }
+    }
+    open.addEventListener('click', (e) => {
+      if (open.getAttribute('aria-disabled') === 'true') e.preventDefault();
+    });
+    $('f-copy').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(json);
+      } catch {
+        const r = document.createRange();
+        r.selectNodeContents($('f-json'));
+        const s = getSelection();
+        s?.removeAllRanges();
+        s?.addRange(r);
+      }
+      $('f-copy').textContent = cfg.text.copied;
+      setTimeout(() => ($('f-copy').textContent = cfg.text.copy), 1500);
+    });
+    document.getElementById('actor-form')!.addEventListener('input', render);
+    render();
+  </script>
+</Base>

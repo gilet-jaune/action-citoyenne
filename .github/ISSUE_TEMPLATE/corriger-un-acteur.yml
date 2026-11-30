@@ -1,0 +1,39 @@
+name: Proposer une correction
+description: Une information est fausse, incomplète ou périmée sur la fiche d'un acteur
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Indiquez ce qui doit changer et **où le vérifier** : seules les informations publiques et officielles sont reprises.
+        **Ne collez aucune donnée personnelle** (e-mail, téléphone, adresse) dans cette issue publique.
+  - type: input
+    id: actor
+    attributes:
+      label: Acteur concerné (identifiant ou nom)
+      description: Pré-rempli depuis la fiche. L'identifiant est le nom du fichier dans `src/data/actors/`.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Qu'est-ce qui est faux, manquant ou périmé ?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: Quelle est la bonne information ?
+  - type: input
+    id: source
+    attributes:
+      label: Où le vérifier ? (page officielle de l'acteur)
+      placeholder: https://
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: Je n'ai fourni que des informations publiques et aucune donnée personnelle.
+          required: true

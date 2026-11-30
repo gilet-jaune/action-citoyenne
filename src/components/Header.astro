@@ -16,6 +16,7 @@ const href = (p: PageKey, l: Lang, id?: string, sub?: string) => `${base}${pathF
 <nav class="top" aria-label="Navigation">
   <a href={href('home', lang)}>{t.siteName}</a>
   <a href={href('about', lang)}>{t.nav.about}</a>
+  <a href={href('contribute', lang)}>{t.contribute.nav}</a>
   {
     LANGS.filter((l) => l !== lang).map((l) => (
       <a class="langswitch" href={href(page, l, actorId, subId)} hreflang={l} lang={l} aria-label={LANG_META[l].switchLabel}>

@@ -22,8 +22,8 @@ const TRANSLATIONS: Record<keyof typeof LANG_META, DeepPartial<Translation>> = {
 
 export type Lang = keyof typeof LANG_META;
 export const LANGS = Object.keys(LANG_META) as Lang[];
-export type PageKey = 'home' | 'about' | 'actor' | 'group';
-export const PAGES: PageKey[] = ['home', 'about'];
+export type PageKey = 'home' | 'about' | 'actor' | 'group' | 'contribute';
+export const PAGES: PageKey[] = ['home', 'about', 'contribute'];
 
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 function merge<T>(base: T, over: unknown): T {
