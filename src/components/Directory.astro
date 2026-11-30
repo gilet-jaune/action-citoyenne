@@ -5,7 +5,6 @@ import data from '../lib/data';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Resources from './Resources.astro';
-import ActorBody from './ActorBody.astro';
 import Icon from './Icon.astro';
 import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
@@ -46,11 +45,6 @@ const tagsOf = (e: (typeof entries)[number]) => {
     ...e.formats.map((x): [string, string] => ['alt', x]),
   ];
   return all.filter(([, x]) => !seen.has(x) && !!seen.add(x));
-};
-const parentOf = (e: (typeof entries)[number]) => {
-  const pid = (e as { parent?: string | null }).parent;
-  const p = pid ? entries.find((x) => x.id === pid) : null;
-  return p ? { nom: p.nom, href: `${base}${pathFor('actor', lang, p.id)}` } : undefined;
 };
 const groupsFor = (e: (typeof entries)[number]) =>
   ((e.groupes_locaux ?? []) as LocalGroup[]).map((g) => ({
@@ -114,6 +108,7 @@ const clientStrings = {
   mapHintMac: t.mapHintMac,
   mapHintTouch: t.mapHintTouch,
   details: t.actor.details,
+  fragments: `${base}/fragment/${lang}/`,
   netLabels: Object.fromEntries(NETWORKS),
   partLabels: Object.fromEntries(data.legende.participation.map((k) => [k, L(k)])),
 };
@@ -291,13 +286,6 @@ const clientStrings = {
     <button type="button" class="dlg-close" aria-label={t.actor.close}>×</button>
     <div id="actor-dialog-body"></div>
   </dialog>
-  {
-    entries.map((e) => (
-      <template id={`tpl-${e.id}`}>
-        <ActorBody e={e} lang={lang} pageHref={actorHref(e.id)} parent={parentOf(e)} />
-      </template>
-    ))
-  }
 
   <Resources lang={lang} />
 
@@ -658,16 +646,30 @@ const clientStrings = {
       drawMarkers(visible);
     }
 
-    // Boîte de dialogue « aperçu » : clone la fiche pré-rendue (<template>), ouvre au clavier comme à la souris,
-    // adresse partageable (#id). Sans JavaScript, les liens mènent à la page complète de l'acteur.
+    // Boîte de dialogue « aperçu » : charge la fiche à la demande (fragment HTML statique de même origine),
+    // ouvre au clavier comme à la souris, adresse partageable (#id). Sans JavaScript, ou si le chargement échoue,
+    // les liens mènent à la page complète de l'acteur.
     const dlg = document.getElementById('actor-dialog') as HTMLDialogElement;
     const dlgBody = document.getElementById('actor-dialog-body') as HTMLElement;
     let lastFocus: HTMLElement | null = null;
-    function openActor(id: string, from?: HTMLElement) {
-      const tpl = document.getElementById(`tpl-${id}`) as HTMLTemplateElement | null;
-      if (!tpl) return;
-      dlgBody.replaceChildren(tpl.content.cloneNode(true));
+    const fragCache = new Map<string, string>();
+    async function openActor(id: string, from?: HTMLElement) {
+      if (!document.getElementById(id)) return;
       lastFocus = from ?? null;
+      try {
+        let html = fragCache.get(id);
+        if (html === undefined) {
+          const r = await fetch(`${S.fragments}${encodeURIComponent(id)}.html`);
+          if (!r.ok) throw new Error(String(r.status));
+          html = await r.text();
+          fragCache.set(id, html);
+        }
+        dlgBody.innerHTML = html;
+      } catch {
+        const href = (from ?? document.querySelector<HTMLAnchorElement>(`#${CSS.escape(id)} a.open`))?.getAttribute('href');
+        if (href) location.href = href;
+        return;
+      }
       if (!dlg.open) dlg.showModal();
       history.replaceState(null, '', `#${id}`);
       dlgBody.querySelector<HTMLElement>('.actor-name')?.focus();

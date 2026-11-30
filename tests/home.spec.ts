@@ -27,6 +27,12 @@ test('la recherche tolère accents et fautes de frappe', async ({ page }) => {
   await expect(page.locator('#count')).toHaveText(/0 résultat/);
 });
 
+test('la recherche lit aussi les descriptions', async ({ page }) => {
+  await page.goto('/');
+  await page.fill('#q', 'ecologie');
+  await expect(page.locator('.card:visible h2')).toContainText(['Reporterre']);
+});
+
 test('les filtres sont dans l’adresse, restaurés au chargement, effaçables', async ({ page }) => {
   await page.goto('/?theme=social&soutien=1&type=media_independant&q=info');
   await expect(page.locator('#q')).toHaveValue('info');
@@ -35,7 +41,7 @@ test('les filtres sont dans l’adresse, restaurés au chargement, effaçables',
   await expect(page.locator('#cagnotte')).toBeChecked();
   await expect(page.locator('#filters-panel')).toBeVisible(); // s'ouvre seul quand un filtre du panneau est actif
   await expect(page.locator('#filter-count')).toHaveText('3');
-  await expect(page.locator('#count')).toHaveText(/1 résultat/);
+  await expect(page.locator('#count')).toHaveText(/2 résultats/);
 
   await page.click('#reset');
   await expect(page.locator('#count')).toHaveText(/48 résultats/);
