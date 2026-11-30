@@ -121,6 +121,8 @@ export const fr = {
     verifiedOnly: 'Vérifiées uniquement',
     reset: 'Réinitialiser',
     remove: 'Retirer le filtre : {name}',
+    share: 'Copier le lien de cette recherche',
+    shared: 'Lien copié',
     type: 'Type',
     scope: 'Portée',
     lang: 'Langue du contenu',

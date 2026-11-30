@@ -228,7 +228,10 @@ a.net:hover { border-color: var(--accent); color: var(--accent); }
 .actor details { margin-top: 0.5rem; color: var(--muted); font-size: 0.85rem; }
 .contribute-row { margin: 1.4rem 0 0; color: var(--muted); font-size: 0.8rem; }
 .contribute-row a { color: var(--muted); }
-.actor-page { max-width: 780px; }
+.actor-page .actor:not(.with-embeds) { max-width: 760px; }
+.actor.with-embeds { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 420px); gap: 1.5rem 2.5rem; align-items: start; }
+.actor-aside { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow: auto; padding-top: 0.2rem; }
+.actor-aside .embeds h3 { margin-top: 0.4rem; }
 .actor-page .actor-name { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.1rem); }
 .fullpage { margin: 1rem 0 0; }
 .embeds .embed { margin: 0.8rem 0; padding: 0.9rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
@@ -313,6 +316,11 @@ ul.pop { margin: 0.3rem 0 0; padding-inline-start: 1.1rem; }
   #list { grid-template-columns: 1fr; }
   .embed-frame { height: 400px; }
 }
+@media (max-width: 960px) {
+  .actor.with-embeds { display: block; }
+  .actor-aside { position: static; max-height: none; overflow: visible; margin-top: 1rem; }
+}
 @media (max-width: 420px) {
   .brand span { display: none; }
 }
+.results-actions { display: inline-flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }

@@ -61,6 +61,21 @@ const groupsFor = (e: (typeof entries)[number]) =>
 const nGroups = entries.reduce((n, e) => n + ((e.groupes_locaux ?? []) as unknown[]).length, 0);
 const nFunding = entries.filter((e) => e.cagnotte.url && !e.verification.alerte_juridique).length;
 const MAX_TAGS = 4;
+const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// Texte interrogeable d'une fiche : nom, description, type, portée, étiquettes, lieux, groupes, langues.
+const searchOf = (e: (typeof entries)[number]) =>
+  norm(
+    [
+      e.nom,
+      desc(e) ?? '',
+      L(e.type),
+      e.portee ? L(e.portee) : '',
+      ...tagsOf(e).map(([, x]) => L(x)),
+      ...e.lieux.map((l) => l.nom),
+      ...((e.groupes_locaux ?? []) as { nom: string }[]).map((g) => g.nom),
+      ...e.langues.map((l) => langNames.of(l) ?? l),
+    ].join(' '),
+  );
 const actorHref = (id: string) => `${base}${pathFor('actor', lang, id)}`;
 const canonical = Astro.site ? new URL(`${base}${pathFor('home', lang)}`, Astro.site).href : undefined;
 
@@ -94,6 +109,7 @@ const clientStrings = {
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
   removeFilter: t.filters.remove,
+  shared: t.filters.shared,
   mapHintCtrl: t.mapHintCtrl,
   mapHintMac: t.mapHintMac,
   mapHintTouch: t.mapHintTouch,
@@ -198,7 +214,10 @@ const clientStrings = {
 
   <div class="results-head">
     <p id="count" aria-live="polite"></p>
-    <button type="button" id="reset" class="link-btn">{t.filters.reset}</button>
+    <span class="results-actions">
+      <button type="button" id="share" class="link-btn">{t.filters.share}</button>
+      <button type="button" id="reset" class="link-btn">{t.filters.reset}</button>
+    </span>
   </div>
 
   <main id="list">
@@ -211,7 +230,8 @@ const clientStrings = {
           <article
             class="card"
             id={e.id}
-            data-name={e.nom.toLowerCase()}
+            data-name={norm(e.nom)}
+            data-search={searchOf(e)}
             data-type={e.type}
             data-portee={e.portee ?? ''}
             data-theme={e.thematique.join(' ')}
@@ -545,8 +565,67 @@ const clientStrings = {
       badge.hidden = items.length === 0;
     }
 
+    // Recherche : sans accents ni majuscules, tous les mots doivent correspondre, une faute de frappe est tolérée.
+    const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const tokensOf = (x: string) => norm(x).split(/[^a-z0-9]+/).filter(Boolean);
+    const within1 = (a: string, b: string) => {
+      if (a === b) return true;
+      if (Math.abs(a.length - b.length) > 1) return false;
+      let i = 0;
+      while (i < a.length && i < b.length && a[i] === b[i]) i++;
+      if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1);
+      return a.length > b.length ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i);
+    };
+    const wordsOf = new WeakMap<HTMLElement, string[]>();
+    function matches(c: HTMLElement, tokens: string[]) {
+      if (!tokens.length) return true;
+      const hay = c.dataset.search ?? '';
+      let words = wordsOf.get(c);
+      if (!words) wordsOf.set(c, (words = hay.split(/[^a-z0-9]+/).filter(Boolean)));
+      return tokens.every((t) => hay.includes(t) || (t.length >= 4 && words!.some((w) => within1(w, t))));
+    }
+    const order = new Map(cards.map((c, i) => [c, i]));
+    const list = document.getElementById('list')!;
+
+    // Adresse partageable : l'état des filtres vit dans l'URL (?q=…&theme=…&soutien=1).
+    const GROUPS = ['metier', 'format', 'theme', 'cause', 'participer'];
+    const SELECTS = ['type', 'portee', 'langue'];
+    const TOGGLES: [string, string][] = [['cagnotte', 'soutien'], ['verified', 'verifiees'], ['nolieu', 'sans-lieu']];
+    function readUrl() {
+      const p = new URLSearchParams(location.search);
+      $('q').value = p.get('q') ?? '';
+      for (const id of SELECTS) {
+        const el = $(id) as unknown as HTMLSelectElement;
+        const v = p.get(id) ?? '';
+        el.value = [...el.options].some((o) => o.value === v) ? v : '';
+      }
+      for (const name of GROUPS) {
+        const vals = (p.get(name) ?? '').split(',').filter(Boolean);
+        document.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((i) => (i.checked = vals.includes(i.value)));
+      }
+      for (const [id, key] of TOGGLES) $(id).checked = p.get(key) === '1';
+      const inPanel = SELECTS.some((id) => $(id).value) || GROUPS.some((n) => document.querySelector(`input[name=${n}]:checked`));
+      if (inPanel) {
+        panel.hidden = false;
+        toggle.setAttribute('aria-expanded', 'true');
+      }
+    }
+    function writeUrl() {
+      const p = new URLSearchParams();
+      const q = $('q').value.trim();
+      if (q) p.set('q', q);
+      for (const id of SELECTS) if ($(id).value) p.set(id, $(id).value);
+      for (const name of GROUPS) {
+        const v = checked(name);
+        if (v.length) p.set(name, v.join(','));
+      }
+      for (const [id, key] of TOGGLES) if ($(id).checked) p.set(key, '1');
+      const qs = p.toString();
+      history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
+    }
+
     function apply() {
-      const q = $('q').value.trim().toLowerCase();
+      const tokens = tokensOf($('q').value);
       const type = $('type').value, portee = $('portee').value, langue = $('langue').value;
       const themes = checked('theme'), formats = checked('format'), parts = checked('participer'), causes = checked('cause'), metiers = checked('metier');
       const cag = $('cagnotte').checked, ver = $('verified').checked, noLieu = $('nolieu').checked;
@@ -555,7 +634,7 @@ const clientStrings = {
         const d = c.dataset;
         const th = (d.theme ?? '').split(' '), fo = (d.format ?? '').split(' '), la = (d.langue ?? '').split(' '), pa = (d.participer ?? '').split(' '), ca = (d.cause ?? '').split(' '), me = (d.metier ?? '').split(' ');
         const ok =
-          (!q || d.name!.includes(q)) &&
+          matches(c, tokens) &&
           (!type || d.type === type) &&
           (!portee || d.portee === portee) &&
           (!langue || la.includes(langue)) &&
@@ -570,8 +649,12 @@ const clientStrings = {
         c.hidden = !ok;
         if (ok) visible.add(c);
       }
+      // Avec une recherche : meilleurs noms d'abord ; sinon ordre alphabétique d'origine.
+      const rank = (c: HTMLElement) => (tokens.length === 0 ? 0 : tokens.every((t) => c.dataset.name!.startsWith(t) || c.dataset.name!.includes(' ' + t)) ? 0 : tokens.every((t) => c.dataset.name!.includes(t)) ? 1 : 2);
+      list.append(...[...cards].sort((x, y) => rank(x) - rank(y) || order.get(x)! - order.get(y)!));
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
       renderActive();
+      writeUrl();
       drawMarkers(visible);
     }
 
@@ -605,12 +688,49 @@ const clientStrings = {
     });
     if (location.hash.length > 1) openActor(decodeURIComponent(location.hash.slice(1)));
 
-    $('filters').addEventListener('input', apply);
+    let typing: ReturnType<typeof setTimeout>;
+    $('filters').addEventListener('input', (e) => {
+      if ((e.target as HTMLElement).id === 'q') {
+        clearTimeout(typing);
+        typing = setTimeout(apply, 120);
+      } else apply();
+    });
     $('filters').addEventListener('submit', (e) => e.preventDefault());
     $('reset').addEventListener('click', () => {
       ($('filters') as unknown as HTMLFormElement).reset();
       apply();
     });
+    $('share').addEventListener('click', async () => {
+      const url = location.origin + location.pathname + location.search;
+      const btn = $('share');
+      const label = btn.textContent;
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = S.shared;
+      } catch {
+        // Repli silencieux (pas de boîte de dialogue) : copie via un champ temporaire.
+        const tmp = document.createElement('input');
+        tmp.value = url;
+        tmp.readOnly = true;
+        document.body.append(tmp);
+        tmp.select();
+        try {
+          if (document.execCommand('copy')) btn.textContent = S.shared;
+        } catch {
+          /* ignoré */
+        }
+        tmp.remove();
+      }
+      setTimeout(() => (btn.textContent = label), 1800);
+    });
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target as HTMLElement).tagName;
+      if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !/INPUT|TEXTAREA|SELECT/.test(tag)) {
+        e.preventDefault();
+        $('q').focus();
+      }
+    });
+    readUrl();
     apply();
   </script>
 </Base>

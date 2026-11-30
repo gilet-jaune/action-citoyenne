@@ -107,6 +107,8 @@ export const en: DeepPartial<Translation> = {
     verifiedOnly: 'Verified only',
     reset: 'Reset',
     remove: 'Remove filter: {name}',
+    share: 'Copy link to this search',
+    shared: 'Link copied',
     type: 'Type',
     scope: 'Scope',
     lang: 'Content language',

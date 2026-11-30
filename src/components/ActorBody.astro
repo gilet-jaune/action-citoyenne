@@ -90,7 +90,8 @@ const items = [
 ].filter(Boolean) as { kind: string; network: string; src: string; open: string }[];
 ---
 
-<article class="actor" data-id={e.id}>
+<article class={`actor${embeds ? ' with-embeds' : ''}`} data-id={e.id}>
+  <div class="actor-main">
   <header class="actor-head">
     <H class="actor-name" tabindex="-1">{e.nom}</H>
     <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
@@ -242,29 +243,31 @@ const items = [
     <a href={issueUrl('signaler-un-probleme.yml', { title: `[Signalement] ${e.nom}`, actor: e.id })} rel="noopener noreferrer" target="_blank">{A.report}</a>
   </p>
 
+  {!embeds && <p class="fullpage"><a href={pageHref}>{A.fullPage} →</a></p>}
+  </div>
   {
-    embeds ? (
-      <section class="embeds">
-        <h3>{A.contentTitle}</h3>
-        <p class="hint">{A.embedNotice}</p>
-        {
-          items.length ? (
-            items.map((it) => (
-              <div class="embed" data-kind={it.kind} data-src={it.src} data-title={`${it.network} — ${e.nom}`} data-failed={A.loadFailed} data-open={fmt(A.openOn, { network: it.network })} data-href={it.open}>
-                <div class="embed-ph">
-                  <strong>{it.network}</strong>
-                  <button type="button" class="embed-load">{fmt(A.load, { network: it.network })}</button>
-                  <a href={it.open} rel="noopener noreferrer" target="_blank">{fmt(A.openOn, { network: it.network })}</a>
+    embeds && (
+      <aside class="actor-aside">
+        <section class="embeds">
+          <h3>{A.contentTitle}</h3>
+          <p class="hint">{A.embedNotice}</p>
+          {
+            items.length ? (
+              items.map((it) => (
+                <div class="embed" data-kind={it.kind} data-src={it.src} data-title={`${it.network} — ${e.nom}`} data-failed={A.loadFailed} data-open={fmt(A.openOn, { network: it.network })} data-href={it.open}>
+                  <div class="embed-ph">
+                    <strong>{it.network}</strong>
+                    <button type="button" class="embed-load">{fmt(A.load, { network: it.network })}</button>
+                    <a href={it.open} rel="noopener noreferrer" target="_blank">{fmt(A.openOn, { network: it.network })}</a>
+                  </div>
                 </div>
-              </div>
-            ))
-          ) : (
-            <p class="muted">{A.noEmbeds}</p>
-          )
-        }
-      </section>
-    ) : (
-      <p class="fullpage"><a href={pageHref}>{A.fullPage} →</a></p>
+              ))
+            ) : (
+              <p class="muted">{A.noEmbeds}</p>
+            )
+          }
+        </section>
+      </aside>
     )
   }
 </article>
