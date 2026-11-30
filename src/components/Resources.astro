@@ -16,6 +16,7 @@ const r = getUi(lang).resources;
       r.groups.map((g) => (
         <div>
           <h3>{g.h}</h3>
+          {(g as { note?: string }).note && <p class="hint">{(g as { note?: string }).note}</p>}
           <ul>
             {g.items.map((i) => (
               <li>

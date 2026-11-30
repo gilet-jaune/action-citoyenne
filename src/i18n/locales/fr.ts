@@ -31,6 +31,14 @@ const frAbout: Section[] = [
     ],
   },
   {
+    h: 'Manifester : où trouver les infos ?',
+    p: [
+      "Cet annuaire ne publie pas de calendrier de manifestations : les dates et lieux sont annoncés par les organisateurs (syndicats, associations, collectifs). Ouvrez la fiche d'un acteur pour suivre ses comptes et sa newsletter.",
+      "Pour connaître ses droits et se préparer (avant, pendant et après une manifestation, garde à vue, premiers secours, numéros utiles), un autre projet collaboratif et bénévole existe. Il est indépendant de ce site et ses contenus sont en partie relus par des humains seulement : vérifiez toujours auprès de sources officielles.",
+    ],
+    links: [{ label: 'On manifeste : guides et ressources pour manifester en France', href: 'https://onmanifeste.fr' }],
+  },
+  {
     h: 'Qui peut figurer',
     p: ['Une entrée est retenue lorsque, à notre connaissance :'],
     ul: [
@@ -154,6 +162,13 @@ export const fr = {
         h: 'Donner à une association',
         items: [
           { label: 'Dons-legs.com', href: 'https://www.dons-legs.com/v2/', desc: 'Guide des organismes habilités à recevoir des dons déductibles.' },
+        ],
+      },
+      {
+        h: 'Manifester : droits et sécurité',
+        note: "Pas de calendrier de manifestations ici : les dates sont annoncées par les organisateurs, voir la fiche de chaque acteur.",
+        items: [
+          { label: 'On manifeste', href: 'https://onmanifeste.fr', desc: 'Guides collaboratifs et bénévoles : droits, garde à vue, premiers secours, numéros utiles.' },
         ],
       },
       {

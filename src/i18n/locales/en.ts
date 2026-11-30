@@ -32,6 +32,14 @@ const enAbout: Section[] = [
     ],
   },
   {
+    h: 'Demonstrating: where to find information',
+    p: [
+      'This directory does not publish a calendar of demonstrations: dates and places are announced by the organisers (unions, associations, collectives). Open an actor’s page to follow its accounts and newsletter.',
+      'To know your rights and prepare (before, during and after a demonstration, police custody, first aid, useful numbers), another collaborative, volunteer-run project exists. It is independent of this site and only part of its content has been reviewed by humans: always check with official sources.',
+    ],
+    links: [{ label: 'On manifeste: guides and resources for demonstrating in France (in French)', href: 'https://onmanifeste.fr' }],
+  },
+  {
     h: 'Who can be listed',
     p: ['An entry is included when, to our knowledge:'],
     ul: [
@@ -139,6 +147,13 @@ export const en: DeepPartial<Translation> = {
         h: 'Donate to an association',
         items: [
           { label: 'Dons-legs.com', href: 'https://www.dons-legs.com/v2/', desc: 'Guide to organisations authorised to receive tax-deductible gifts (in French).' },
+        ],
+      },
+      {
+        h: 'Demonstrating: rights and safety',
+        note: 'No demonstration calendar here: dates are announced by the organisers, see each actor’s page.',
+        items: [
+          { label: 'On manifeste', href: 'https://onmanifeste.fr', desc: 'Collaborative, volunteer-run guides: rights, police custody, first aid, useful numbers (in French).' },
         ],
       },
       {
