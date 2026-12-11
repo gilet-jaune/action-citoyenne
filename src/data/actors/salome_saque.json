@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "salome_saque",
+  "nom": "Salomé Saqué",
+  "type": "journaliste_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "economie",
+    "information_generale"
+  ],
+  "formats": [],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://salomesaque.com",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/salomesaque",
+    "facebook": null,
+    "bluesky": "https://bsky.app/profile/salomesaque.bsky.social",
+    "mastodon": null,
+    "x": "https://x.com/salomesaque",
+    "linkedin": null,
+    "tiktok": "https://www.tiktok.com/@salomesaque",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Site personnel : « Journaliste et autrice ». Identifiants des réseaux repris de Wikidata (à confirmer sur les pages officielles). Thématiques déduites de sources publiques, à valider ; pas de page de financement propre repérée. Statut juridique, financement, thématiques et portée à vérifier. Compte Instagram @salomesaque confirmé par le mainteneur le 2026-12-11 ; site personnel salomesaque.com sans page de financement.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "journaliste"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

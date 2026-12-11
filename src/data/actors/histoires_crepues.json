@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "histoires_crepues",
+  "nom": "Histoires Crépues",
+  "type": "createur_contenu",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "a_determiner"
+  ],
+  "formats": [
+    "video"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://histoirescrepues.fr",
+    "youtube": "https://www.youtube.com/channel/UCVuMMUfqEI448VKbkpuNPHQ",
+    "instagram": "https://www.instagram.com/histoires_crepues",
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": "https://www.tiktok.com/@histoires_crepues",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "donorbox",
+    "url": "https://donorbox.org/histoirescrepues",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://histoirescrepues.fr/newsletters/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Site officiel et page « Nous soutenir » consultés le 2026-12-11 (don Donorbox). Identifiants des réseaux repris de Wikidata (à confirmer sur les pages officielles). Sujets et statut à documenter à partir de la présentation officielle. Statut juridique, financement, thématiques et portée à vérifier. Site officiel (histoirescrepues.fr) confirmé par le mainteneur le 2026-12-11.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "createur_contenu"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "la_releve_et_la_peste",
+  "nom": "La Relève et La Peste",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "a_determiner"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média se présentant comme « alternatif engagé ».",
+    "en": "Outlet describing itself as an “engaged alternative media”."
+  },
+  "reseaux": {
+    "site": "https://lareleveetlapeste.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/la_releve_et_la_peste",
+    "facebook": "https://www.facebook.com/lareleveetlapeste",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/LaReleveLaPeste",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://lareleveetlapeste.fr/newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Liens repris de la page d'accueil du site officiel, consultée le 2026-12-11 (extraction automatisée). Se présente comme « média alternatif engagé ». Aucune page de soutien trouvée sur le site (pages /soutenir et /a-propos absentes) : à chercher à la main. Statut juridique, financement, thématiques et portée à vérifier. Site officiel (lareleveetlapeste.fr) confirmé par le mainteneur le 2026-12-11. Le site propose une boutique et des pétitions mais pas de page de don trouvée. Recherche du 2026-12-11 : aucune information publique trouvée sur son financement ; le site vend des produits (boutique) et héberge des pétitions.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

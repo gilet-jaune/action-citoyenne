@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "paroles_d_honneur",
+  "nom": "Paroles d'honneur",
+  "type": "createur_contenu",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "politique"
+  ],
+  "formats": [
+    "video"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Émission de débat politique qui donne la parole aux quartiers et à l'immigration postcoloniale (présentation de la chaîne).",
+    "en": "Political debate show giving a voice to working-class neighbourhoods and postcolonial immigration (channel's own description)."
+  },
+  "reseaux": {
+    "site": null,
+    "youtube": "https://www.youtube.com/@ParolesDHonneur",
+    "instagram": "https://www.instagram.com/parolesdhonneur/",
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/ParolesDHonneur",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Chaîne YouTube fournie par le mainteneur le 2026-12-11 (@ParolesDHonneur, identifiant de chaîne UCTth6-5ZiCD_CUJ6xOMug_w). Description reprise de la présentation de la chaîne. Aucun autre lien (site, réseaux, financement) exposé sur la page de la chaîne : à chercher. Type, thématiques et statut à valider. Comptes Instagram @parolesdhonneur et X @ParolesDHonneur repérés par recherche web le 2026-12-11 (même identifiant que la chaîne ; à confirmer sur les pages officielles). Émission lancée en 2017 d'après la presse, aussi diffusée en podcast et sur Twitch. Aucun lien de financement actuel trouvé.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}

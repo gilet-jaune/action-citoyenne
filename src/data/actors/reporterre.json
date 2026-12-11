@@ -43,7 +43,12 @@
     "url": "https://reporterre.net/dons",
     "statut": "a_verifier"
   },
-  "participer": [],
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://reporterre.net/lettres"
+    }
+  ],
   "verification": {
     "statut": "a_verifier",
     "date": null,

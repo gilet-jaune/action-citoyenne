@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "revolution_permanente",
+  "nom": "Révolution Permanente",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "politique",
+    "social"
+  ],
+  "formats": [
+    "article",
+    "video"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média en ligne militant d'inspiration trotskiste.",
+    "en": "Militant online outlet of Trotskyist inspiration."
+  },
+  "reseaux": {
+    "site": "https://www.revolutionpermanente.fr",
+    "youtube": "https://www.youtube.com/channel/UCwLLr_Fo9dpdJ9UHq4A7PjA",
+    "instagram": "https://www.instagram.com/revolutionpermanente.fr",
+    "facebook": "https://www.facebook.com/RevolutionPermanente.fr",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/RevPermanente",
+    "linkedin": null,
+    "tiktok": "https://www.tiktok.com/@revpermanente",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.revolutionpermanente.fr/Souscription-2026-Construire-une-gauche-revolutionnaire-a-la-hauteur-de-la-periode",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Liens repris de la page d'accueil du site officiel, consultée le 2026-12-11 (extraction automatisée). Média militant d'inspiration trotskiste, lié à une organisation politique : à classer sans jugement, critère d'indépendance (financement, contrôle) à documenter. Lien de don = souscription 2026 du site. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

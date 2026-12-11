@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "clement_viktorovitch",
+  "nom": "Clément Viktorovitch",
+  "type": "createur_contenu",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "politique"
+  ],
+  "formats": [
+    "video",
+    "live"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": null,
+    "en": null
+  },
+  "reseaux": {
+    "site": "https://clemovitch.com",
+    "youtube": "https://www.youtube.com/channel/UCQcas4dulTzVUrAo0fMfWWg",
+    "instagram": "https://www.instagram.com/clemovitch",
+    "facebook": "https://www.facebook.com/clemovitch",
+    "bluesky": "https://bsky.app/profile/clemovitch.com",
+    "mastodon": null,
+    "x": "https://x.com/clemovitch",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": "https://www.threads.com/@clemovitch"
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Site personnel consulté le 2026-12-11 (liens YouTube, Twitch, Instagram, Facebook, Bluesky ; Twitch non affichable ici). Chaîne YouTube et autres identifiants confirmés par Wikidata. Statut et thématiques à valider ; pas de page de financement repérée. Statut juridique, financement, thématiques et portée à vérifier. Site officiel (clemovitch.com) confirmé par le mainteneur le 2026-12-11. Aucune page de financement : le site renvoie vers vidéos, Twitch, livres, spectacle et tournée. Recherche du 2026-12-11 : Twitch Partner ; collectes caritatives ponctuelles (ZEvent) mais aucune page de soutien personnelle trouvée, donc pas de lien de financement.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "createur_contenu"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

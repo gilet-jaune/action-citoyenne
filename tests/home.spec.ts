@@ -8,7 +8,7 @@ test('la page d’accueil charge sans erreur et sans requête externe', async ({
   const errors = trackErrors(page);
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('action citoyenne');
-  await expect(page.locator('#count')).toHaveText(/48 résultats/);
+  await expect(page.locator('#count')).toHaveText(/57 résultats/);
   await expect(page.locator('#map .cluster').first()).toBeVisible();
   await expect(page.locator('#filter-count'), 'pas de pastille « 0 » sans filtre').toBeHidden();
   await expect(page.locator('#active')).toBeHidden();
@@ -22,7 +22,7 @@ test('la recherche tolère accents et fautes de frappe', async ({ page }) => {
   await expect(page.locator('#count')).toHaveText(/1 résultat/);
   await expect(page.locator('.card:visible h2')).toHaveText('Amnesty International France');
   await page.fill('#q', 'democratie');
-  await expect(page.locator('.card:visible h2')).toHaveText(['Anticor', 'Transparency International France']);
+  await expect(page.locator('.card:visible h2')).toHaveText(['Anticor', 'Bon Pote', 'Transparency International France']);
   await page.fill('#q', 'zzzzqq');
   await expect(page.locator('#count')).toHaveText(/0 résultat/);
 });
@@ -44,7 +44,7 @@ test('les filtres sont dans l’adresse, restaurés au chargement, effaçables',
   await expect(page.locator('#count')).toHaveText(/2 résultats/);
 
   await page.click('#reset');
-  await expect(page.locator('#count')).toHaveText(/48 résultats/);
+  await expect(page.locator('#count')).toHaveText(/57 résultats/);
   expect(new URL(page.url()).search).toBe('');
 });
 
@@ -55,7 +55,7 @@ test('un filtre actif se retire d’un clic', async ({ page }) => {
   await expect(page.locator('.active-chip')).toHaveText('Climat & environnement ×');
   await page.locator('.active-chip').click();
   await expect(page.locator('.active-chip')).toHaveCount(0);
-  await expect(page.locator('#count')).toHaveText(/48 résultats/);
+  await expect(page.locator('#count')).toHaveText(/57 résultats/);
 });
 
 test('la fiche s’ouvre dans une boîte de dialogue, adresse partageable, Échap la ferme', async ({ page }) => {
