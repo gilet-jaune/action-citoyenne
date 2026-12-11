@@ -45,7 +45,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé). Réseau « Rue89 locaux » (consulté le 2026-12-12) : trois rédactions locales (Strasbourg, Lyon, Bordeaux) qui se renvoient l'une à l'autre (« Autres rédactions ») et partagent une plateforme d'alerte (alerte.rue89locaux.com), mais ont chacune un éditeur juridiquement distinct, indiqué dans le bloc propriété.",
     "alerte_juridique": false
   },
   "source_signalement": "membre de La Presse Libre",
@@ -64,5 +64,10 @@
     "redaction"
   ],
   "groupes_locaux": [],
-  "presentation": null
+  "presentation": null,
+  "transparence": {
+    "proprietaire": "Éditeur : SARL PressBox",
+    "source": "https://rue89bordeaux.com/mentions-legales/",
+    "date": "2026-12-12"
+  }
 }
