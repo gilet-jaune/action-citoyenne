@@ -3,6 +3,13 @@ export const REPO = 'https://github.com/gilet-jaune/action-citoyenne';
 export const BRANCH = 'main';
 export const ACTORS_DIR = 'src/data/actors';
 
+/**
+ * Licence des données publiées par l'API (`/api/v1/`). À renseigner par le mainteneur, par exemple :
+ *   { nom: 'Licence Ouverte 2.0', url: 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/' }
+ * Tant que c'est `null`, l'API l'indique telle quelle : aucune licence n'est inventée.
+ */
+export const DATA_LICENCE: { nom: string; url: string } | null = null;
+
 /** Éditeur GitHub sur le fichier d'un acteur : GitHub crée la copie et la Pull Request. */
 export const editUrl = (id: string) => `${REPO}/edit/${BRANCH}/${ACTORS_DIR}/${id}.json`;
 

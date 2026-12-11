@@ -61,3 +61,8 @@ Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `
 
 ## Contenus de réseaux sociaux sur les pages des acteurs
 Les pages `/acteur/<id>/` proposent YouTube (dernières vidéos), Instagram, Facebook et Bluesky **uniquement après un clic** sur un bouton explicite : rien n'est chargé depuis ces réseaux avant. Ne jamais ajouter de script ni d'iframe qui se charge automatiquement.
+
+
+## Accès aux données (API statique)
+
+Le build publie, sous `/api/v1/`, des fichiers JSON/CSV en lecture seule : `index.json` (point d'entrée), `actors.json`, `actors/<id>.json`, `groups.json`, `facets.json`, `actors.csv`. Le code est dans `src/pages/api/v1/` ; **la liste des champs publiés est dans `src/lib/api.ts`** (`publicActor`, `publicGroup`) : tout nouveau champ de fiche reste privé tant qu'on ne l'y ajoute pas. Ne jamais y exposer les notes de vérification, le vérificateur, l'origine du signalement ni les extraits Wikipédia ; `tests/unit/api.test.ts` le vérifie, ainsi que l'absence d'adresse électronique et de numéro de téléphone. La licence des données se règle dans `src/lib/site.ts` (`DATA_LICENCE`, `null` tant qu'elle n'est pas choisie). Un changement incompatible crée un nouveau dossier (`/api/v2/`) au lieu de modifier `v1`.

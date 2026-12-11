@@ -50,6 +50,13 @@ const enAbout: Section[] = [
     ],
   },
   {
+    h: 'Open data (API)',
+    p: [
+      'The entries are also published as machine-readable, read-only files, with no key or sign-up: the full list (actors.json), a single entry (actors/<id>.json, with its local groups), all local groups in one flat list (groups.json), the vocabularies (facets.json) and a spreadsheet export (actors.csv). They live under the /api/v1/ path of this site; index.json describes everything.',
+      'Not published: internal verification notes, the name of the person who verified an entry, the origin of the report, and Wikipedia extracts (which have their own licence). Funding links for organisations under legal proceedings stay hidden. Entries are declarative: always check the verification.statut field.',
+    ],
+  },
+  {
     h: 'Who can be listed',
     p: ['An entry is included when, to our knowledge:'],
     ul: [

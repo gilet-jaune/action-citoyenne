@@ -49,6 +49,13 @@ const frAbout: Section[] = [
     ],
   },
   {
+    h: 'Données ouvertes (API)',
+    p: [
+      "Les fiches sont aussi publiées sous forme de fichiers lisibles par un programme, en lecture seule, sans clé ni inscription : la liste complète (actors.json), une fiche (actors/<identifiant>.json, avec ses groupes locaux), tous les groupes locaux à plat (groups.json), les vocabulaires (facets.json) et un export tableur (actors.csv). Ils se trouvent sous le chemin /api/v1/ de ce site ; le fichier index.json décrit l'ensemble.",
+      "Ne sont pas publiés : les notes internes de vérification, le nom de la personne qui a vérifié une fiche, l'origine du signalement et les extraits Wikipédia (qui ont leur propre licence). Les liens de financement des structures faisant l'objet d'une procédure restent masqués. Les fiches sont déclaratives : vérifiez toujours le champ verification.statut.",
+    ],
+  },
+  {
     h: 'Qui peut figurer',
     p: ['Une entrée est retenue lorsque, à notre connaissance :'],
     ul: [
