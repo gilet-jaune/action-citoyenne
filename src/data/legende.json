@@ -107,5 +107,13 @@
   "groupes_locaux": "Groupes locaux d'une organisation : [{ \"nom\": \"Lyon\", \"lat\": 45.76, \"lon\": 4.84, \"url\": \"https://…\" }]. Coordonnées au niveau d'une ville (2 décimales). Uniquement depuis la page publique de l'organisation ; jamais d'adresse précise ni de contact (e-mail, téléphone).",
   "groupes_locaux_liens": "Un groupe local peut porter ses propres liens : reseaux {instagram, telegram, …} et participer [{type, url}], uniquement ceux que l'organisation affiche pour ce groupe (jamais un compte personnel, un e-mail ou un téléphone).",
   "parent": "parent : id d'une autre entrée dont celle-ci est une structure rattachée (ex. une antenne avec sa propre immatriculation).",
-  "presentation": "presentation : page « Qui sommes-nous / À propos » du site officiel de l'acteur (même domaine que reseaux.site). Proposée par scripts/find-presentation.mjs, à valider."
+  "presentation": "presentation : page « Qui sommes-nous / À propos » du site officiel de l'acteur (même domaine que reseaux.site). Proposée par scripts/find-presentation.mjs, à valider.",
+  "financement_media": [
+    "abonnements",
+    "dons",
+    "publicite",
+    "subventions",
+    "mecenat"
+  ],
+  "transparence": "Propriété et financement d'un média, tels que déclarés par une source datée : { \"proprietaire\": \"…\", \"financement\": [\"abonnements\"], \"source\": \"https://…\", \"date\": \"AAAA-MM-JJ\" }. Faits sourcés uniquement : jamais d'appréciation."
 }

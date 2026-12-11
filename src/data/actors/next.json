@@ -57,5 +57,13 @@
     "redaction"
   ],
   "groupes_locaux": [],
-  "presentation": "https://next.ink/qui-sommes-nous/"
+  "presentation": "https://next.ink/qui-sommes-nous/",
+  "transparence": {
+    "proprietaire": "Soutenu par la société moji (selon le site)",
+    "financement": [
+      "abonnements"
+    ],
+    "source": "https://next.ink/subs/",
+    "date": "2026-12-12"
+  }
 }

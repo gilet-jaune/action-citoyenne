@@ -359,3 +359,7 @@ ul.pop { margin: 0.3rem 0 0; padding-inline-start: 1.1rem; }
 .offmap-list { display: flex; flex-wrap: wrap; gap: 0.3rem 0.4rem; margin: 0; padding: 0; list-style: none; }
 .offmap-list a { display: inline-block; padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 99px; background: var(--bg, var(--surface)); color: var(--fg); font-size: 0.85rem; text-decoration: none; }
 .offmap-list a:hover { border-color: var(--accent); color: var(--accent); }
+
+.transparency { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; margin: 0 0 0.4rem; }
+.transparency dt { color: var(--muted); font-size: 0.85rem; }
+.transparency dd { margin: 0; }

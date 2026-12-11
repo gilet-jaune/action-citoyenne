@@ -28,6 +28,7 @@ const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
 const text = e.description?.[lang] ?? e.description?.fr ?? null;
 const part = (e.participer ?? []) as { type: string; url: string }[];
 const emissions = (e.emissions ?? []) as { nom: string; url: string; type: string; auteur?: string | null }[];
+const transp = (e.transparence ?? null) as { proprietaire?: string | null; financement?: string[]; source: string; date: string } | null;
 const places = (e.lieux ?? []) as { nom: string }[];
 type Group = { nom: string; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
 const gbase = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -183,6 +184,22 @@ const items = [
           {wikiRow.map((w) => <li><a class="net" href={w.href} hreflang={w.l} rel="noopener noreferrer" target="_blank"><Icon name="wikipedia" /> <span>Wikipedia · {w.name}</span></a></li>)}
         </ul>
         <p class="hint">{A.wikiExternal}</p>
+      </section>
+    )
+  }
+
+  {
+    transp && (
+      <section>
+        <h3>{A.transparency}</h3>
+        <dl class="transparency">
+          {transp.proprietaire && (<><dt>{A.owner}</dt><dd>{transp.proprietaire}</dd></>)}
+          {transp.financement?.length ? (<><dt>{A.fundedBy}</dt><dd>{transp.financement.map(L).join(', ')}</dd></>) : null}
+        </dl>
+        <p class="hint">
+          {A.transparencyHint}{' '}
+          <a href={transp.source} rel="noopener noreferrer nofollow" target="_blank">{A.transparencySource}</a> ({transp.date})
+        </p>
       </section>
     )
   }

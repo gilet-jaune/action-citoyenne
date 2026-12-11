@@ -65,5 +65,12 @@
     "redaction"
   ],
   "groupes_locaux": [],
-  "presentation": "https://vert.eco/qui-sommes-nous/"
+  "presentation": "https://vert.eco/qui-sommes-nous/",
+  "transparence": {
+    "financement": [
+      "dons"
+    ],
+    "source": "https://vert.eco/qui-sommes-nous/",
+    "date": "2026-12-12"
+  }
 }

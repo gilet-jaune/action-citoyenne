@@ -68,6 +68,7 @@ export const publicActor = (e: Entry, url: Urls, groupes = false) => {
     participer: e.participer,
     presentation: e.presentation,
     emissions: e.emissions,
+    transparence: e.transparence,
     parent: e.parent,
     siren: e.siren,
     rna: e.rna,

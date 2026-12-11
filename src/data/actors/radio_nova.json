@@ -146,5 +146,13 @@
     "redaction"
   ],
   "groupes_locaux": [],
-  "presentation": null
+  "presentation": null,
+  "transparence": {
+    "proprietaire": "Éditeur : Radio Nova (SARL) ; régie publicitaire : Combat Solutions",
+    "financement": [
+      "publicite"
+    ],
+    "source": "https://www.nova.fr/mentions-legales",
+    "date": "2026-12-12"
+  }
 }

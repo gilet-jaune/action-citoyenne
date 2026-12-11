@@ -189,7 +189,12 @@
     "loadFailed": "The content could not be loaded.",
     "noEmbeds": "No embeddable content for this actor.",
     "seoTail": "Links to follow, take part and support.",
-    "back": "← Back to the directory"
+    "back": "← Back to the directory",
+    "transparency": "Ownership and funding",
+    "owner": "Owner / publisher",
+    "fundedBy": "Funding",
+    "transparencyHint": "Information stated by the source given, to be checked:",
+    "transparencySource": "source"
   },
   "contribute": {
     "nav": "Contribute",
@@ -318,7 +323,14 @@
         "its structure is identifiable (media outlet, registered association, NGO, public collective) and its funding is publicly known;",
         "it is mainly funded by its audience, members or donations and, for a media outlet, is not controlled by a large industrial or financial group or by a billionaire;",
         "its activity is lawful and it is not the subject of proceedings that would make funding it risky.",
-        "Flagged exception: an entry requested by a reader may not meet all of these criteria (for example ownership or advertising). It is then marked as such in the notes on its page, with no funding link."
+        "Flagged exception: an entry requested by a reader may not meet all of these criteria (for example ownership or advertising). It is then marked as such in the notes on its page, with no funding link.",
+        "For media, an entry can state ownership and funding when a dated source establishes them (“Ownership and funding” block). The directory does not publish a list of media or journalists “to avoid”: that would mean passing judgement on people and companies. For the shareholders of the big groups, see the map by Le Monde diplomatique and Acrimed (in French)."
+      ],
+      "links": [
+        {
+          "label": "French media: who owns what? (Le Monde diplomatique, Acrimed; in French)",
+          "href": "https://www.monde-diplomatique.fr/cartes/PPA"
+        }
       ]
     },
     {
@@ -428,6 +440,11 @@
     "a_verifier": "To verify",
     "verifiee": "Verified",
     "fermee": "Closed",
-    "rejetee": "Rejected"
+    "rejetee": "Rejected",
+    "abonnements": "Subscriptions",
+    "dons": "Reader donations",
+    "publicite": "Advertising",
+    "subventions": "Grants",
+    "mecenat": "Patronage"
   }
 }

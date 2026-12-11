@@ -399,6 +399,44 @@
         "null"
       ]
     },
+    "transparence": {
+      "type": "object",
+      "description": "Propriété et financement d'un média, tels que déclarés par une source datée : { \"proprietaire\": \"…\", \"financement\": [\"abonnements\"], \"source\": \"https://…\", \"date\": \"AAAA-MM-JJ\" }. Faits sourcés uniquement : jamais d'appréciation.",
+      "required": [
+        "source",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "proprietaire": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "financement": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "abonnements",
+              "dons",
+              "publicite",
+              "subventions",
+              "mecenat"
+            ]
+          }
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      }
+    },
     "emissions": {
       "type": "array",
       "description": "Émissions et chroniques régulières (radio, web) : nom, lien officiel, type, auteur·rice.",

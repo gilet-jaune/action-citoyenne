@@ -31,6 +31,13 @@ describe('API : ce qui est publié', () => {
     expect((publicActor(ok, url) as { financement: { url: string } }).financement.url).toBe('https://x.org/don');
   });
 
+  it('publie le bloc propriété et financement avec sa source', () => {
+    const a = out.find((x) => x.id === 'vert') as unknown as { transparence: { financement: string[]; source: string; date: string } };
+    expect(a.transparence.financement).toEqual(['dons']);
+    expect(a.transparence.source).toMatch(/^https:\/\//);
+    expect(a.transparence.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
   it('écarte les entrées rejetées', () => {
     const list = [
       { id: 'a', verification: { statut: 'rejetee' } },

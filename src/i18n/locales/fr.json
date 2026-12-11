@@ -190,7 +190,12 @@
     "loadFailed": "Le contenu n'a pas pu être chargé.",
     "noEmbeds": "Aucun contenu intégrable pour cet acteur.",
     "seoTail": "Liens pour le suivre, participer et le soutenir.",
-    "back": "← Retour à l'annuaire"
+    "back": "← Retour à l'annuaire",
+    "transparency": "Propriété et financement",
+    "owner": "Propriétaire / éditeur",
+    "fundedBy": "Financement",
+    "transparencyHint": "Informations déclarées par la source indiquée, à vérifier :",
+    "transparencySource": "source"
   },
   "contribute": {
     "nav": "Contribuer",
@@ -319,7 +324,14 @@
         "sa structure est identifiable (média, association déclarée, ONG, collectif public) et son financement est publiquement connu ;",
         "elle est financée principalement par son public, ses adhérents ou des dons, et, pour un média, n'est pas contrôlée par un grand groupe industriel ou financier ni par un milliardaire ;",
         "son activité est licite et elle ne fait pas l'objet d'une procédure qui rendrait risqué de la financer.",
-        "Exception signalée : une entrée demandée par un lecteur peut ne pas remplir tous ces critères (par exemple propriété ou publicité). Elle est alors indiquée comme telle dans les notes de sa fiche, sans lien de financement."
+        "Exception signalée : une entrée demandée par un lecteur peut ne pas remplir tous ces critères (par exemple propriété ou publicité). Elle est alors indiquée comme telle dans les notes de sa fiche, sans lien de financement.",
+        "Pour les médias, une fiche peut indiquer la propriété et le financement quand une source datée les établit (bloc « Propriété et financement »). L'annuaire ne publie pas de liste de médias ou de journalistes « à éviter » : cela reviendrait à porter un jugement sur des personnes et des entreprises. Pour l'actionnariat des grands groupes, voir la carte du Monde diplomatique et d'Acrimed."
+      ],
+      "links": [
+        {
+          "label": "Médias français, qui possède quoi ? (Le Monde diplomatique, Acrimed)",
+          "href": "https://www.monde-diplomatique.fr/cartes/PPA"
+        }
       ]
     },
     {
@@ -429,6 +441,11 @@
     "a_verifier": "À vérifier",
     "verifiee": "Vérifiée",
     "fermee": "Fermée",
-    "rejetee": "Rejetée"
+    "rejetee": "Rejetée",
+    "abonnements": "Abonnements",
+    "dons": "Dons de lecteurs",
+    "publicite": "Publicité",
+    "subventions": "Subventions",
+    "mecenat": "Mécénat"
   }
 }

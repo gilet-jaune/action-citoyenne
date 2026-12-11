@@ -80,6 +80,18 @@ export function buildSchema(L) {
       siren: nullable({ type: 'string', pattern: '^[0-9]{9}$' }),
       rna: nullable({ type: 'string', pattern: '^W[0-9]{9}$' }),
       parent: nullable({ type: 'string' }),
+      transparence: {
+        type: 'object',
+        description: L.transparence,
+        required: ['source', 'date'],
+        additionalProperties: false,
+        properties: {
+          proprietaire: nullable({ type: 'string' }),
+          financement: { type: 'array', uniqueItems: true, items: { enum: L.financement_media } },
+          source: https,
+          date: { type: 'string', pattern: '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' },
+        },
+      },
       emissions: {
         type: 'array',
         description: 'Émissions et chroniques régulières (radio, web) : nom, lien officiel, type, auteur·rice.',

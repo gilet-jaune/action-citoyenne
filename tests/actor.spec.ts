@@ -65,3 +65,10 @@ test('les émissions et chroniques d’un média s’affichent et se retrouvent 
   await page.goto('/?q=meurice');
   await expect(page.locator('.card:visible h2')).toHaveText('Radio Nova');
 });
+
+test('la fiche d’un média affiche propriété, financement et source', async ({ page }) => {
+  await page.goto('/acteur/vert/');
+  const block = page.locator('section', { has: page.locator('h3', { hasText: 'Propriété et financement' }) });
+  await expect(block).toContainText('Dons de lecteurs');
+  await expect(block.locator('a', { hasText: 'source' })).toHaveAttribute('href', /vert\.eco/);
+});
