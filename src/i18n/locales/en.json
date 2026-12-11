@@ -130,6 +130,11 @@
             "desc": "Who owns the French media (in French)."
           },
           {
+            "label": "French media: who owns what? (in French)",
+            "href": "https://www.monde-diplomatique.fr/cartes/PPA",
+            "desc": "Map of the shareholders of the big press and broadcasting groups, by Le Monde diplomatique and Acrimed."
+          },
+          {
             "label": "Spiil: independent media list",
             "href": "https://www.spiil.org/liste-medias-independants/",
             "desc": "List kept by the union of independent online news publishers (in French)."

@@ -130,6 +130,11 @@
             "desc": "Les propriétaires des médias français."
           },
           {
+            "label": "Médias français, qui possède quoi ?",
+            "href": "https://www.monde-diplomatique.fr/cartes/PPA",
+            "desc": "Carte de l'actionnariat des grands groupes de presse et d'audiovisuel, par Le Monde diplomatique et Acrimed."
+          },
+          {
             "label": "Spiil : liste des médias indépendants",
             "href": "https://www.spiil.org/liste-medias-independants/",
             "desc": "Liste tenue par le Syndicat de la presse indépendante d'information en ligne."
