@@ -329,4 +329,6 @@ ul.pop { margin: 0.3rem 0 0; padding-inline-start: 1.1rem; }
 @media (max-width: 420px) {
   .brand span { display: none; }
 }
+.emissions { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
+.emissions .meta { margin-inline-start: 0.5rem; color: var(--muted); font-size: 0.85rem; }
 .results-actions { display: inline-flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }

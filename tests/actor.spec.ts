@@ -55,3 +55,13 @@ test('page d’un groupe local : fil d’Ariane vers l’organisation et liens p
   await expect(page.locator('.netlist a', { hasText: 'Telegram' })).toBeVisible();
   await expect(page.locator('.donate')).toContainText('Extinction Rebellion France');
 });
+
+test('les émissions et chroniques d’un média s’affichent et se retrouvent par la recherche', async ({ page }) => {
+  await page.goto('/acteur/radio_nova/');
+  const list = page.locator('.emissions li');
+  await expect(list.first()).toBeVisible();
+  expect(await list.count()).toBeGreaterThan(8);
+  await expect(page.locator('.emissions').getByRole('link', { name: 'La chronique de Guillaume Meurice' })).toHaveAttribute('href', /nova\.fr\/podcast\//);
+  await page.goto('/?q=meurice');
+  await expect(page.locator('.card:visible h2')).toHaveText('Radio Nova');
+});

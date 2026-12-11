@@ -67,6 +67,7 @@ const searchOf = (e: (typeof entries)[number]) =>
       ...tagsOf(e).map(([, x]) => L(x)),
       ...e.lieux.map((l) => l.nom),
       ...((e.groupes_locaux ?? []) as { nom: string }[]).map((g) => g.nom),
+      ...((e.emissions ?? []) as { nom: string; auteur?: string | null }[]).flatMap((m) => [m.nom, m.auteur ?? '']),
       ...e.langues.map((l) => langNames.of(l) ?? l),
     ].join(' '),
   );

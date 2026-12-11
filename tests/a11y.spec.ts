@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { blockExternal } from './helpers';
 
 // Contrôle d'accessibilité automatique (WCAG 2.1 A/AA) sur les pages types, thèmes clair et sombre.
-const PAGES = ['/', '/en/', '/acteur/amnesty_france/', '/acteur/extinction_rebellion_france/groupe/xr-lyon-rhone/', '/contribuer/', '/a-propos/'];
+const PAGES = ['/', '/en/', '/acteur/amnesty_france/', '/acteur/radio_nova/', '/acteur/extinction_rebellion_france/groupe/xr-lyon-rhone/', '/contribuer/', '/a-propos/'];
 
 for (const scheme of ['light', 'dark'] as const) {
   for (const path of PAGES) {

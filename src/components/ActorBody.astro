@@ -27,6 +27,7 @@ const legal = !!e.verification.alerte_juridique;
 const funding = e.cagnotte.url && !legal ? e.cagnotte : null;
 const text = e.description?.[lang] ?? e.description?.fr ?? null;
 const part = (e.participer ?? []) as { type: string; url: string }[];
+const emissions = (e.emissions ?? []) as { nom: string; url: string; type: string; auteur?: string | null }[];
 const places = (e.lieux ?? []) as { nom: string }[];
 type Group = { nom: string; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[] };
 const gbase = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -182,6 +183,22 @@ const items = [
           {wikiRow.map((w) => <li><a class="net" href={w.href} hreflang={w.l} rel="noopener noreferrer" target="_blank"><Icon name="wikipedia" /> <span>Wikipedia · {w.name}</span></a></li>)}
         </ul>
         <p class="hint">{A.wikiExternal}</p>
+      </section>
+    )
+  }
+
+  {
+    emissions.length > 0 && (
+      <section>
+        <h3>{A.emissions} ({emissions.length})</h3>
+        <ul class="emissions">
+          {emissions.map((m) => (
+            <li>
+              <a href={m.url} rel="noopener noreferrer nofollow" target="_blank">{m.nom}</a>
+              <span class="meta">{L(m.type)}{m.auteur ? ` · ${m.auteur}` : ''}</span>
+            </li>
+          ))}
+        </ul>
       </section>
     )
   }

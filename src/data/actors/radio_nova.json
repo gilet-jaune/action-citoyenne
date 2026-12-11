@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "radio_nova",
+  "nom": "Radio Nova",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": "Paris"
+  },
+  "portee": "nationale",
+  "thematique": [
+    "culture",
+    "information_generale"
+  ],
+  "formats": [
+    "podcast",
+    "live"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "pays": "France"
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Radio commerciale parisienne mêlant musique, humour et actualité, financée par la publicité et détenue par la holding Combat de Matthieu Pigasse.",
+    "en": "Paris commercial radio station mixing music, humour and current affairs, funded by advertising and owned by Matthieu Pigasse's holding Combat."
+  },
+  "reseaux": {
+    "site": "https://www.nova.fr",
+    "youtube": "https://www.youtube.com/radionova",
+    "instagram": "https://www.instagram.com/laradionova",
+    "facebook": "https://www.facebook.com/LeGrandMix",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/laRadioNova",
+    "linkedin": "https://www.linkedin.com/company/radionova",
+    "tiktok": "https://www.tiktok.com/@laradionova",
+    "threads": "https://www.threads.com/@laradionova"
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "emissions": [
+    {
+      "nom": "La dernière",
+      "url": "https://www.nova.fr/podcast/la-derniere",
+      "type": "emission",
+      "auteur": "Guillaume Meurice et son équipe (dimanche, en direct)"
+    },
+    {
+      "nom": "La Riposte",
+      "url": "https://www.nova.fr/podcast/la-riposte",
+      "type": "emission",
+      "auteur": "Akim Omiri"
+    },
+    {
+      "nom": "Nova le matin",
+      "url": "https://www.nova.fr/podcast/nova-le-matin",
+      "type": "emission",
+      "auteur": null
+    },
+    {
+      "nom": "2027 raisons de voter",
+      "url": "https://www.nova.fr/podcast/2027-raisons-de-voter",
+      "type": "emission",
+      "auteur": null
+    },
+    {
+      "nom": "Les grands remplaçants",
+      "url": "https://www.nova.fr/podcast/les-grands-remplacants",
+      "type": "emission",
+      "auteur": "Djamil le Shlag"
+    },
+    {
+      "nom": "La chronique de Guillaume Meurice",
+      "url": "https://www.nova.fr/podcast/la-chronique-de-guillaume-meurice",
+      "type": "chronique",
+      "auteur": "Guillaume Meurice"
+    },
+    {
+      "nom": "La chronique de Pierre-Emmanuel Barré",
+      "url": "https://www.nova.fr/podcast/la-chronique-de-pierre-emmanuel-barre",
+      "type": "chronique",
+      "auteur": "Pierre-Emmanuel Barré"
+    },
+    {
+      "nom": "La chronique de Juliette Arnaud",
+      "url": "https://www.nova.fr/podcast/la-chronique-de-juliette-arnaud",
+      "type": "chronique",
+      "auteur": "Juliette Arnaud"
+    },
+    {
+      "nom": "La chronique d'Aymeric Lompret",
+      "url": "https://www.nova.fr/podcast/la-chronique-d-aymeric-lompret",
+      "type": "chronique",
+      "auteur": "Aymeric Lompret"
+    },
+    {
+      "nom": "La Cuenta",
+      "url": "https://www.nova.fr/podcast/la-cuenta-de-thomas-porcher",
+      "type": "chronique",
+      "auteur": "Thomas Porcher"
+    },
+    {
+      "nom": "Le mot de la semaine d'Urbania",
+      "url": "https://www.nova.fr/podcast/le-mot-de-la-semaine-d-urbania",
+      "type": "chronique",
+      "auteur": "Urbania"
+    },
+    {
+      "nom": "Affaires comestibles",
+      "url": "https://www.nova.fr/podcast/affaires-comestibles-robin-panfili",
+      "type": "chronique",
+      "auteur": "Robin Panfili"
+    },
+    {
+      "nom": "La dernière chronique avant le week-end",
+      "url": "https://www.nova.fr/podcast/la-derniere-chronique-avant-le-week-end",
+      "type": "chronique",
+      "auteur": "humoristes invités"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "EXCEPTION SIGNALÉE, inscrite à la demande du mainteneur (2026-12-11). Ne répond pas au critère habituel d'indépendance : radio commerciale financée par la publicité, propriété de la holding Combat (ex-Les Nouvelles Éditions Indépendantes, fondée en 2009 par Matthieu Pigasse, rebaptisée Combat en 2021). Selon la presse, le groupe a annoncé le 2026-11-30 un mandat de gestion indépendante confiant l'exercice des droits d'actionnaire à un tiers (à vérifier). Une mise en demeure de l'Arcom sur le respect de ses engagements est également signalée par la presse (à vérifier). Aucun lien de financement : un média financé par la publicité n'a pas de cagnotte. Liste des émissions et chroniques relevée sur nova.fr le 2026-12-11 (émissions musicales volontairement omises). Statut juridique, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}

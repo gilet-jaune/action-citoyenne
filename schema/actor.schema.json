@@ -399,6 +399,41 @@
         "null"
       ]
     },
+    "emissions": {
+      "type": "array",
+      "description": "Émissions et chroniques régulières (radio, web) : nom, lien officiel, type, auteur·rice.",
+      "items": {
+        "type": "object",
+        "required": [
+          "nom",
+          "url",
+          "type"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "type": {
+            "enum": [
+              "emission",
+              "chronique"
+            ]
+          },
+          "auteur": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
     "groupes_locaux": {
       "type": "array",
       "items": {

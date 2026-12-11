@@ -110,6 +110,7 @@ for (const e of data.entrees) {
     else if (domain(e.presentation) !== domain(e.reseaux.site)) err(id, `presentation : doit rester sur le domaine du site officiel (${domain(e.reseaux.site)})`);
   }
   for (const [i, a] of (e.participer ?? []).entries()) checkUrl(id, `participer[${i}].url`, a.url);
+  for (const [i, m] of (e.emissions ?? []).entries()) checkUrl(id, `emissions[${i}].url`, m.url);
 
   const c = e.cagnotte ?? {};
   if (e.verification?.alerte_juridique && c.url) err(id, 'alerte_juridique: aucun lien de financement ne peut être renseigné');
