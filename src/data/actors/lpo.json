@@ -52,13 +52,161 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Groupes locaux (21 LPO locales) repris de l'annuaire des LPO locales du site officiel (lpo.fr/qui-sommes-nous/lpo-locales/annuaire-web, page mise à jour le 15 juin 2026, consultée le 2026-12-11). Position = ville de référence de la zone (capitale régionale ou départementale), pas l'adresse du siège.",
     "alerte_juridique": false
   },
   "source_signalement": "demande du mainteneur",
   "siren": null,
   "rna": null,
   "metiers": [],
-  "groupes_locaux": [],
+  "groupes_locaux": [
+    {
+      "nom": "LPO Aquitaine",
+      "lat": 44.84,
+      "lon": -0.58,
+      "id": "lpo-aquitaine",
+      "url": "https://www.lpo.fr/lpo-locales/la-lpo-en-nouvelle-aquitaine/lpo-aquitaine"
+    },
+    {
+      "nom": "LPO Île-de-France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "id": "lpo-ile-de-france",
+      "url": "https://www.lpo.fr/lpo-locales/lpo-ile-de-france"
+    },
+    {
+      "nom": "LPO Limousin",
+      "lat": 45.83,
+      "lon": 1.26,
+      "id": "lpo-limousin",
+      "url": "https://www.limousin-lpo.fr/"
+    },
+    {
+      "nom": "LPO Poitou-Charentes",
+      "lat": 46.58,
+      "lon": 0.34,
+      "id": "lpo-poitou-charentes",
+      "url": "https://www.lpo.fr/lpo-locales/la-lpo-en-nouvelle-aquitaine/lpo-poitou-charentes"
+    },
+    {
+      "nom": "LPO Auvergne-Rhône-Alpes",
+      "lat": 45.76,
+      "lon": 4.84,
+      "id": "lpo-auvergne-rhone-alpes",
+      "url": "https://auvergne-rhone-alpes.lpo.fr/"
+    },
+    {
+      "nom": "LPO Bourgogne-Franche-Comté",
+      "lat": 47.32,
+      "lon": 5.04,
+      "id": "lpo-bourgogne-franche-comte",
+      "url": "https://www.lpo.fr/lpo-locales/lpo-bourgogne-franche-comte"
+    },
+    {
+      "nom": "LPO Bretagne",
+      "lat": 48.11,
+      "lon": -1.68,
+      "id": "lpo-bretagne",
+      "url": "https://www.lpo.fr/lpo-locales/lpo-bretagne"
+    },
+    {
+      "nom": "LPO Centre-Val de Loire",
+      "lat": 47.9,
+      "lon": 1.9,
+      "id": "lpo-centre-val-de-loire",
+      "url": "https://www.lpo.fr/lpo-locales/lpo-centre-val-de-loire"
+    },
+    {
+      "nom": "LPO Hauts-de-France",
+      "lat": 50.63,
+      "lon": 3.06,
+      "id": "lpo-hauts-de-france",
+      "url": "https://www.lpo.fr/lpo-locales/region-hauts-de-france/lpo-hauts-de-france"
+    },
+    {
+      "nom": "LPO Normandie",
+      "lat": 49.18,
+      "lon": -0.37,
+      "id": "lpo-normandie",
+      "url": "https://normandie.lpo.fr/"
+    },
+    {
+      "nom": "LPO Occitanie",
+      "lat": 43.6,
+      "lon": 1.44,
+      "id": "lpo-occitanie",
+      "url": "https://occitanie.lpo.fr/"
+    },
+    {
+      "nom": "LPO PACA",
+      "lat": 43.3,
+      "lon": 5.37,
+      "id": "lpo-paca",
+      "url": "https://paca.lpo.fr/"
+    },
+    {
+      "nom": "LPO Pays de la Loire",
+      "lat": 47.22,
+      "lon": -1.55,
+      "id": "lpo-pays-de-la-loire",
+      "url": "https://paysdelaloire.lpo.fr/"
+    },
+    {
+      "nom": "LPO Alsace",
+      "lat": 48.58,
+      "lon": 7.75,
+      "id": "lpo-alsace",
+      "url": "https://alsace.lpo.fr/"
+    },
+    {
+      "nom": "LPO Anjou",
+      "lat": 47.47,
+      "lon": -0.55,
+      "id": "lpo-anjou",
+      "url": "https://www.lpo-anjou.org/lpo-anjou/"
+    },
+    {
+      "nom": "LPO Champagne-Ardenne",
+      "lat": 48.96,
+      "lon": 4.36,
+      "id": "lpo-champagne-ardenne",
+      "url": "https://champagne-ardenne.lpo.fr/"
+    },
+    {
+      "nom": "LPO Loire-Atlantique",
+      "lat": 47.22,
+      "lon": -1.55,
+      "id": "lpo-loire-atlantique",
+      "url": "https://www.lpo.fr/lpo-locales/coordination-lpo-pays-de-la-loire/la-lpo-dans-les-pays-de-la-loire/lpo-loire-atlantique"
+    },
+    {
+      "nom": "LPO Meurthe-et-Moselle",
+      "lat": 48.69,
+      "lon": 6.18,
+      "id": "lpo-meurthe-et-moselle",
+      "url": "https://meurthe-et-moselle.lpo.fr/"
+    },
+    {
+      "nom": "LPO Moselle",
+      "lat": 49.12,
+      "lon": 6.18,
+      "id": "lpo-moselle",
+      "url": "https://moselle-lpo.fr"
+    },
+    {
+      "nom": "LPO Sarthe",
+      "lat": 48,
+      "lon": 0.2,
+      "id": "lpo-sarthe",
+      "url": "https://sarthe.lpo.fr/"
+    },
+    {
+      "nom": "LPO Vendée",
+      "lat": 46.67,
+      "lon": -1.43,
+      "id": "lpo-vendee",
+      "url": "https://vendee.lpo.fr/"
+    }
+  ],
   "presentation": "https://www.lpo.fr/qui-sommes-nous/projet-associatif"
 }
