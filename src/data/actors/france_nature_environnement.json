@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "france_nature_environnement",
+  "nom": "France Nature Environnement",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement"
+  ],
+  "formats": [],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Fédération d’associations de protection de la nature et de l’environnement.",
+    "en": "Federation of nature and environment protection associations."
+  },
+  "reseaux": {
+    "site": "https://fne.asso.fr",
+    "youtube": "https://www.youtube.com/@FNEasso",
+    "instagram": "https://www.instagram.com/fne.asso/",
+    "facebook": "https://www.facebook.com/FranceNatureEnvironnement",
+    "bluesky": "https://bsky.app/profile/fne.asso.fr",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/france-nature-environnement",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://fne.asso.fr/la-force-de-mon-don",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://fne.asso.fr/je-deviens-benevole"
+    },
+    {
+      "type": "newsletter",
+      "url": "https://fne.asso.fr/newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : FRANCE NATURE ENVIRONNEMENT (FNE)) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "784263303",
+  "rna": "W759000082",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://fne.asso.fr/qui-sommes-nous"
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "petits_freres_des_pauvres",
+  "nom": "Petits Frères des Pauvres",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social"
+  ],
+  "formats": [],
+  "causes": [
+    "aines",
+    "solidarite_precarite"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Association qui accompagne les personnes âgées isolées ou en précarité et lutte contre leur isolement.",
+    "en": "Association supporting isolated or low-income older people and fighting their isolation."
+  },
+  "reseaux": {
+    "site": "https://www.petitsfreresdespauvres.fr",
+    "youtube": "https://www.youtube.com/channel/UCDXg9L1HtQvpZr2t7mfUxBA",
+    "instagram": "https://www.instagram.com/pfpauvres/",
+    "facebook": "https://www.facebook.com/lesPetitsFreresdesPauvres/",
+    "bluesky": "https://bsky.app/profile/pfpauvres.bsky.social",
+    "mastodon": null,
+    "x": "https://twitter.com/pfPauvres",
+    "linkedin": "https://www.linkedin.com/company/les-petits-freres-des-pauvres/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.petitsfreresdespauvres.fr/agir/faire-un-don/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.petitsfreresdespauvres.fr/agir/donner-du-temps/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : LES PETITS FRERES DES PAUVRES (PFP)) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "775680259",
+  "rna": "W751012234",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.petitsfreresdespauvres.fr/qui-sommes-nous/"
+}

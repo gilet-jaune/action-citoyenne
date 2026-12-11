@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "medecins_du_monde",
+  "nom": "Médecins du Monde",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social",
+    "droits_humains"
+  ],
+  "formats": [],
+  "causes": [
+    "sante",
+    "droits_humains",
+    "solidarite_precarite"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Association de soins et de plaidoyer pour l'accès à la santé, en France et à l'international.",
+    "en": "Care and advocacy association for access to health, in France and internationally."
+  },
+  "reseaux": {
+    "site": "https://www.medecinsdumonde.org",
+    "youtube": "https://www.youtube.com/@medecinsdumondefrance",
+    "instagram": "https://www.instagram.com/medecinsdumonde/",
+    "facebook": "https://fr-fr.facebook.com/fr.mdm",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/MdM_France",
+    "linkedin": "https://fr.linkedin.com/company/medecins-du-monde",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.medecinsdumonde.org/nous-soutenir/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.medecinsdumonde.org/nous-soutenir/sengager-a-nos-cotes/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : MEDECINS DU MONDE ASSOCIATION) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "321018749",
+  "rna": "W751063470",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}

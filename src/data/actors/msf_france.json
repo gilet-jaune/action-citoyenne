@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "msf_france",
+  "nom": "Médecins Sans Frontières France",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "international",
+    "droits_humains"
+  ],
+  "formats": [],
+  "causes": [
+    "sante",
+    "droits_humains"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Section française de Médecins Sans Frontières : aide médicale humanitaire dans les conflits, épidémies et catastrophes.",
+    "en": "French section of Médecins Sans Frontières: humanitarian medical aid in conflicts, epidemics and disasters."
+  },
+  "reseaux": {
+    "site": "https://www.msf.fr",
+    "youtube": "https://www.youtube.com/@msffrontlines",
+    "instagram": "https://www.instagram.com/msf_fr",
+    "facebook": "https://www.facebook.com/medecinssansfrontieres",
+    "bluesky": "https://bsky.app/profile/msf.fr",
+    "mastodon": null,
+    "x": "https://twitter.com/msf_france",
+    "linkedin": "https://www.linkedin.com/company/m%C3%A9decins-sans-fronti%C3%A8res-france",
+    "tiktok": "https://www.tiktok.com/@medecinssansfrontieres",
+    "threads": "https://www.threads.net/@msf_fr"
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.msf.fr/agir/soutenir-nos-actions/donner-msf",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.msf.fr/agir/agir-autrement/agir-pres-de-chez-vous"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.msf.fr/decouvrir-msf/qui-sommes-nous"
+}

@@ -1,0 +1,2887 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "emmaus_france",
+  "nom": "Emmaüs France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social"
+  ],
+  "formats": [],
+  "causes": [
+    "solidarite_precarite",
+    "logement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Mouvement de lutte contre l'exclusion né en 1949, organisé en groupes locaux (communautés, comités d'amis, structures d'insertion) autour du réemploi et de l'accueil.",
+    "en": "Movement against exclusion founded in 1949, organised in local groups (communities, friends’ committees, work-integration structures) around reuse and welcome."
+  },
+  "reseaux": {
+    "site": "https://emmaus-france.org",
+    "youtube": "https://www.youtube.com/user/emmausfrance",
+    "instagram": "https://www.instagram.com/emmausfrance/",
+    "facebook": "https://www.facebook.com/emmausfrance",
+    "bluesky": "https://bsky.app/profile/emmaus-france.org",
+    "mastodon": "https://piaille.fr/@emmausfrance",
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/emma%C3%BCs-france/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://soutenir.emmaus-france.org/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://emmaus-france.org/agir-avec-nous/devenir-benevole"
+    },
+    {
+      "type": "newsletter",
+      "url": "https://emmaus-france.org/newsletter/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Groupes locaux (293) repris de la liste publique des groupes du site officiel (emmaus-france.org/groupes), consultée le 2026-12-11 : nom, page officielle, site et Facebook du groupe, position arrondie à la ville. Adresses, téléphones et courriels volontairement omis. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : EMMAUS FRANCE) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "350999660",
+  "rna": "W751077238",
+  "metiers": [],
+  "groupes_locaux": [
+    {
+      "nom": "Comité d'amis Emmaüs Mornant",
+      "lat": 45.62,
+      "lon": 4.68,
+      "id": "comite-damis-emmaus-mornant",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-mornant/",
+      "reseaux": {
+        "site": "https://emmausmornant.fr",
+        "facebook": "https://www.facebook.com/Emmausmornant/"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs 53 Laval",
+      "lat": 48.08,
+      "lon": -0.75,
+      "id": "sos-familles-emmaus-53-laval",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-53-laval/"
+    },
+    {
+      "nom": "Les ateliers de l'audace",
+      "lat": 45.76,
+      "lon": 4.85,
+      "id": "les-ateliers-de-laudace",
+      "url": "https://emmaus-france.org/groupe/les-ateliers-de-laudace/",
+      "reseaux": {
+        "site": "https://www.ateliersdelaudace.fr",
+        "facebook": "https://www.facebook.com/lesateliersdelaudace"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Millau",
+      "lat": 44.09,
+      "lon": 3.06,
+      "id": "comite-damis-emmaus-millau",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-millau/",
+      "reseaux": {
+        "site": "https://www.label-emmaus.co/fr/nos-boutiques/comite-damis-emmaus-millau",
+        "facebook": "https://www.facebook.com/millauemmaus/?locale=fr_FR"
+      }
+    },
+    {
+      "nom": "Terre de Milpa",
+      "lat": 45.81,
+      "lon": 4.79,
+      "id": "terre-de-milpa",
+      "url": "https://emmaus-france.org/groupe/terre-de-milpa/",
+      "reseaux": {
+        "site": "https://www.terredemilpa.fr",
+        "facebook": "https://www.facebook.com/terredemilpa/"
+      }
+    },
+    {
+      "nom": "Le Maquis",
+      "lat": 44.05,
+      "lon": 0.37,
+      "id": "le-maquis",
+      "url": "https://emmaus-france.org/groupe/le-maquis/",
+      "reseaux": {
+        "site": "https://emmauslemaquis.org",
+        "facebook": "https://www.facebook.com/Emmauslemaquis/"
+      }
+    },
+    {
+      "nom": "Emmaüs TERRE",
+      "lat": 48.23,
+      "lon": -1.65,
+      "id": "emmaus-terre",
+      "url": "https://emmaus-france.org/groupe/emmaus-terre/",
+      "reseaux": {
+        "site": "https://www.emmausterre.com",
+        "facebook": "https://www.facebook.com/BriqueterieSolidaire"
+      }
+    },
+    {
+      "nom": "Ferme Emmaüs Maisoncelle",
+      "lat": 46.45,
+      "lon": 0.09,
+      "id": "ferme-emmaus-maisoncelle",
+      "url": "https://emmaus-france.org/groupe/ferme-emmaus-maisoncelle/",
+      "reseaux": {
+        "site": "https://www.emmaus-maisoncelle.fr",
+        "facebook": "https://www.facebook.com/ferme.airlibre/"
+      }
+    },
+    {
+      "nom": "Emmaüs Nord du Lot",
+      "lat": 44.93,
+      "lon": 1.49,
+      "id": "emmaus-nord-du-lot",
+      "url": "https://emmaus-france.org/groupe/emmaus-nord-du-lot/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.nord.lot/"
+      }
+    },
+    {
+      "nom": "Atelier R-ARE",
+      "lat": 48.9,
+      "lon": 2.44,
+      "id": "atelier-r-are",
+      "url": "https://emmaus-france.org/groupe/atelier-r-are/",
+      "reseaux": {
+        "site": "https://www.construire-solidaire.fr/portfolio-item/atelier-r-are/"
+      }
+    },
+    {
+      "nom": "AGAME",
+      "lat": -20.93,
+      "lon": 55.34,
+      "id": "agame",
+      "url": "https://emmaus-france.org/groupe/agame/",
+      "reseaux": {
+        "site": "https://agame.re",
+        "facebook": "https://www.facebook.com/AGAME.recyclons.solidaire"
+      }
+    },
+    {
+      "nom": "Refuges solidaires",
+      "lat": 44.9,
+      "lon": 6.63,
+      "id": "refuges-solidaires",
+      "url": "https://emmaus-france.org/groupe/refuges-solidaires/",
+      "reseaux": {
+        "site": "https://refugessolidaires.com",
+        "facebook": "https://www.facebook.com/RefugeSolidaire"
+      }
+    },
+    {
+      "nom": "Vivre au Peux",
+      "lat": 46.89,
+      "lon": -0.65,
+      "id": "vivre-au-peux",
+      "url": "https://emmaus-france.org/groupe/vivre-au-peux/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/VAP79140/"
+      }
+    },
+    {
+      "nom": "Source d'envol",
+      "lat": 47.2,
+      "lon": -1.57,
+      "id": "source-denvol",
+      "url": "https://emmaus-france.org/groupe/source-denvol/",
+      "reseaux": {
+        "site": "https://fermedekermadeleine.com",
+        "facebook": "https://www.facebook.com/profile.php?id=61559726759492"
+      }
+    },
+    {
+      "nom": "Pages solidaires",
+      "lat": 48.86,
+      "lon": 2.44,
+      "id": "pages-solidaires",
+      "url": "https://emmaus-france.org/groupe/pages-solidaires/",
+      "reseaux": {
+        "site": "https://www.pages-solidaires.org"
+      }
+    },
+    {
+      "nom": "Le Village",
+      "lat": 43.87,
+      "lon": 4.99,
+      "id": "levillage",
+      "url": "https://emmaus-france.org/groupe/levillage/",
+      "reseaux": {
+        "site": "https://www.associationlevillage.fr",
+        "facebook": "https://www.facebook.com/associationlevillage"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Aube",
+      "lat": 48.27,
+      "lon": 4.09,
+      "id": "communaute-emmaus-aube",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-aube/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaustroyes/"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Moutiers Tarentaise",
+      "lat": 45.76,
+      "lon": 6.51,
+      "id": "comite-damis-emmaus-moutiers-tarentaise",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-moutiers-tarentaise/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Montauban - Grisolles",
+      "lat": 44.05,
+      "lon": 1.24,
+      "id": "communaute-emmaus-de-montauban-grisolles",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-montauban-grisolles/",
+      "reseaux": {
+        "site": "https://www.emmaus82.org",
+        "facebook": "https://www.facebook.com/emmaustarngaronne"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Valence (Etoile sur Rhône)",
+      "lat": 44.83,
+      "lon": 4.91,
+      "id": "communaute-emmaus-valence-etoile-sur-rhone",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-valence-etoile-sur-rhone/",
+      "reseaux": {
+        "site": "https://www.emmaus-association-drome.fr",
+        "facebook": "https://www.facebook.com/people/Emmaus-Etoile/100071137325579/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Tarare",
+      "lat": 45.89,
+      "lon": 4.44,
+      "id": "communaute-emmaus-tarare",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-tarare/",
+      "reseaux": {
+        "site": "https://www.emmaus-tarare.fr",
+        "facebook": "https://www.facebook.com/emmaus.tarare"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Niort",
+      "lat": 46.27,
+      "lon": -0.38,
+      "id": "communaute-emmaus-niort",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-niort/",
+      "reseaux": {
+        "site": "https://www.emmaus-niort.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100064888922346"
+      }
+    },
+    {
+      "nom": "Union des amis et des compagnons d'Emmaüs (UACE)",
+      "lat": 48.86,
+      "lon": 2.44,
+      "id": "union-des-amis-et-des-compagnons-demmaus-uace",
+      "url": "https://emmaus-france.org/groupe/union-des-amis-et-des-compagnons-demmaus-uace/"
+    },
+    {
+      "nom": "Association de communautés Emmaüs (ACE)",
+      "lat": 48.86,
+      "lon": 2.44,
+      "id": "association-de-communautes-emmaus-ace",
+      "url": "https://emmaus-france.org/groupe/association-de-communautes-emmaus-ace/"
+    },
+    {
+      "nom": "Communauté Emmaüs Nièvre",
+      "lat": 46.88,
+      "lon": 3.18,
+      "id": "communaute-emmaus-nievre",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-nievre/",
+      "reseaux": {
+        "site": "https://www.emmaus-nievre.net",
+        "facebook": "https://www.facebook.com/emmausnievre58/?locale=fr_FR"
+      }
+    },
+    {
+      "nom": "Val de Brie Emmaüs",
+      "lat": 48.83,
+      "lon": 2.54,
+      "id": "val-de-brie-emmaus",
+      "url": "https://emmaus-france.org/groupe/val-de-brie-emmaus/",
+      "reseaux": {
+        "site": "https://www.valdebrie-emmaus.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100075681377595"
+      }
+    },
+    {
+      "nom": "TRIRA (Tri Rhône-Alpes)",
+      "lat": 45.52,
+      "lon": 4.92,
+      "id": "trira-tri-rhone-alpes",
+      "url": "https://emmaus-france.org/groupe/trira-tri-rhone-alpes/",
+      "reseaux": {
+        "site": "https://trira.com",
+        "facebook": "https://www.facebook.com/scictrira"
+      }
+    },
+    {
+      "nom": "Emmaüs Action Est",
+      "lat": 49.16,
+      "lon": 6.94,
+      "id": "tri-dunion",
+      "url": "https://emmaus-france.org/groupe/tri-dunion/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/tridunion57"
+      }
+    },
+    {
+      "nom": "Tero Loko",
+      "lat": 45.24,
+      "lon": 5.4,
+      "id": "tero-loko",
+      "url": "https://emmaus-france.org/groupe/tero-loko/",
+      "reseaux": {
+        "site": "https://www.teroloko.com",
+        "facebook": "https://www.facebook.com/teroloko"
+      }
+    },
+    {
+      "nom": "Terra Alter Est",
+      "lat": 47.82,
+      "lon": 7.31,
+      "id": "terra-alter-est",
+      "url": "https://emmaus-france.org/groupe/terra-alter-est/",
+      "reseaux": {
+        "site": "https://est.terraalter.org",
+        "facebook": "https://www.facebook.com/TerraAlterEST"
+      }
+    },
+    {
+      "nom": "Le Tri d'Emma",
+      "lat": 46,
+      "lon": 4.05,
+      "id": "le-tri-demma",
+      "url": "https://emmaus-france.org/groupe/le-tri-demma/",
+      "reseaux": {
+        "site": "https://letridemma.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100010066458915"
+      }
+    },
+    {
+      "nom": "Le Relais Val-de-Seine",
+      "lat": 48.97,
+      "lon": 2.03,
+      "id": "le-relais-val-de-seine",
+      "url": "https://emmaus-france.org/groupe/le-relais-val-de-seine/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Nord Est Île-de-France",
+      "lat": 49.33,
+      "lon": 3.27,
+      "id": "le-relais-nord-est-ile-de-france",
+      "url": "https://emmaus-france.org/groupe/le-relais-nord-est-ile-de-france/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Nord Pas-de-Calais",
+      "lat": 50.5,
+      "lon": 2.57,
+      "id": "le-relais-nord-pas-de-calais",
+      "url": "https://emmaus-france.org/groupe/le-relais-nord-pas-de-calais/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Gironde",
+      "lat": 44.88,
+      "lon": -0.55,
+      "id": "le-relais-gironde",
+      "url": "https://emmaus-france.org/groupe/le-relais-gironde/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Eure-et-Loir",
+      "lat": 48.53,
+      "lon": 1.23,
+      "id": "le-relais-eure-et-loir",
+      "url": "https://emmaus-france.org/groupe/le-relais-eure-et-loir/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Est",
+      "lat": 47.82,
+      "lon": 7.31,
+      "id": "le-relais-est",
+      "url": "https://emmaus-france.org/groupe/le-relais-est/",
+      "reseaux": {
+        "site": "https://www.relaisest.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Cambresis",
+      "lat": 50.19,
+      "lon": 3.42,
+      "id": "le-relais-cambresis",
+      "url": "https://emmaus-france.org/groupe/le-relais-cambresis/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Bretagne",
+      "lat": 48.14,
+      "lon": -1.52,
+      "id": "le-relais-bretagne",
+      "url": "https://emmaus-france.org/groupe/le-relais-bretagne/",
+      "reseaux": {
+        "site": "https://le-relais-bretagne.business.site",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Bourgogne",
+      "lat": 46.76,
+      "lon": 4.87,
+      "id": "le-relais-bourgogne",
+      "url": "https://emmaus-france.org/groupe/le-relais-bourgogne/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Relais Atlantique",
+      "lat": 47.24,
+      "lon": -1.67,
+      "id": "le-relais-atlantique",
+      "url": "https://emmaus-france.org/groupe/le-relais-atlantique/",
+      "reseaux": {
+        "site": "https://www.lerelais.org",
+        "facebook": "https://www.facebook.com/lerelais.org"
+      }
+    },
+    {
+      "nom": "Le Lien",
+      "lat": 46.82,
+      "lon": 3.12,
+      "id": "le-lien",
+      "url": "https://emmaus-france.org/groupe/le-lien/",
+      "reseaux": {
+        "site": "https://www.label-emmaus.co/fr/nos-boutiques/le-lien/"
+      }
+    },
+    {
+      "nom": "Label Emmaüs",
+      "lat": 48.89,
+      "lon": 2.45,
+      "id": "label-emmaus",
+      "url": "https://emmaus-france.org/groupe/label-emmaus/",
+      "reseaux": {
+        "site": "https://www.label-emmaus.co/fr/",
+        "facebook": "https://www.facebook.com/labelemmaus"
+      }
+    },
+    {
+      "nom": "La Friperie Solidaire",
+      "lat": 48.76,
+      "lon": 2.41,
+      "id": "la-friperie-solidaire",
+      "url": "https://emmaus-france.org/groupe/la-friperie-solidaire/",
+      "reseaux": {
+        "site": "https://www.lafriperiesolidaire.com",
+        "facebook": "https://www.facebook.com/emmauslafriperiesolidaire/"
+      }
+    },
+    {
+      "nom": "La Ferme de Moyembrie",
+      "lat": 49.52,
+      "lon": 3.34,
+      "id": "la-ferme-de-moyembrie",
+      "url": "https://emmaus-france.org/groupe/la-ferme-de-moyembrie/",
+      "reseaux": {
+        "site": "https://fermedemoyembrie.fr"
+      }
+    },
+    {
+      "nom": "Frip’Insertion Marseille",
+      "lat": 43.29,
+      "lon": 5.41,
+      "id": "fripinsertion-marseille",
+      "url": "https://emmaus-france.org/groupe/fripinsertion-marseille/",
+      "reseaux": {
+        "site": "https://fripinsertion.wordpress.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100083561781516"
+      }
+    },
+    {
+      "nom": "F.R.I.P.E Emmaüs",
+      "lat": 49.28,
+      "lon": 4,
+      "id": "f-r-i-p-e-emmaus",
+      "url": "https://emmaus-france.org/groupe/f-r-i-p-e-emmaus/",
+      "reseaux": {
+        "site": "https://www.fripe-reims-emmaus.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100083561781516"
+      }
+    },
+    {
+      "nom": "EVIRA",
+      "lat": 45.55,
+      "lon": 5.52,
+      "id": "evira",
+      "url": "https://emmaus-france.org/groupe/evira/"
+    },
+    {
+      "nom": "Espaces",
+      "lat": 48.81,
+      "lon": 2.19,
+      "id": "espaces",
+      "url": "https://emmaus-france.org/groupe/espaces/",
+      "reseaux": {
+        "site": "https://www.association-espaces.org/",
+        "facebook": "https://www.facebook.com/EspacesAssociation"
+      }
+    },
+    {
+      "nom": "Emmaüs Vêtements Chambéry",
+      "lat": 45.6,
+      "lon": 5.88,
+      "id": "emmaus-vetements-chambery",
+      "url": "https://emmaus-france.org/groupe/emmaus-vetements-chambery/",
+      "reseaux": {
+        "site": "https://www.label-emmaus.co/fr/nos-boutiques/emmaus-vetements-chambery-la-motte-servolex",
+        "facebook": "https://www.facebook.com/EmmausVetementsChambery"
+      }
+    },
+    {
+      "nom": "Emmaüs Vêtements Bourgoin-Jallieu",
+      "lat": 45.6,
+      "lon": 5.26,
+      "id": "emmaus-vetements-bourgoin-jallieu",
+      "url": "https://emmaus-france.org/groupe/emmaus-vetements-bourgoin-jallieu/"
+    },
+    {
+      "nom": "Emmaüs Mundo",
+      "lat": 48.63,
+      "lon": 7.77,
+      "id": "emmaus-mundo",
+      "url": "https://emmaus-france.org/groupe/emmaus-mundo/",
+      "reseaux": {
+        "site": "https://emmausmundo.com",
+        "facebook": "https://www.facebook.com/emmaus.mundo/"
+      }
+    },
+    {
+      "nom": "Emmaüs Lespinassière",
+      "lat": 43.4,
+      "lon": 2.54,
+      "id": "emmaus-lespinassiere",
+      "url": "https://emmaus-france.org/groupe/emmaus-lespinassiere/",
+      "reseaux": {
+        "site": "https://emmaus-lespinassiere.org"
+      }
+    },
+    {
+      "nom": "Emmaüs Insert",
+      "lat": 43.93,
+      "lon": 2.13,
+      "id": "emmaus-insert-albi",
+      "url": "https://emmaus-france.org/groupe/emmaus-insert-albi/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/pages/Emmaüs-Insert/1054897287976315"
+      }
+    },
+    {
+      "nom": "Emmaüs Environnement 43",
+      "lat": 45.01,
+      "lon": 3.9,
+      "id": "emmaus-environnement-43",
+      "url": "https://emmaus-france.org/groupe/emmaus-environnement-43/",
+      "reseaux": {
+        "site": "https://www.emmaus43.fr/e-environnement.php"
+      }
+    },
+    {
+      "nom": "Emmaüs Défi",
+      "lat": 48.89,
+      "lon": 2.37,
+      "id": "emmaus-defi",
+      "url": "https://emmaus-france.org/groupe/emmaus-defi/",
+      "reseaux": {
+        "site": "https://emmaus-defi.org/",
+        "facebook": "https://www.facebook.com/profile.php?id=100087975017686"
+      }
+    },
+    {
+      "nom": "Emmaüs Collecte",
+      "lat": 48.9,
+      "lon": 2.45,
+      "id": "emmaus-collecte",
+      "url": "https://emmaus-france.org/groupe/emmaus-collecte/"
+    },
+    {
+      "nom": "Ferme Emmaüs Baudonne",
+      "lat": 43.52,
+      "lon": -1.42,
+      "id": "ferme-emmaus-baudonne",
+      "url": "https://emmaus-france.org/groupe/ferme-emmaus-baudonne/",
+      "reseaux": {
+        "site": "https://www.fermeemmausbaudonne.fr",
+        "facebook": "https://www.facebook.com/FermeEmmausBaudonne"
+      }
+    },
+    {
+      "nom": "Emmaüs A.G.I.R",
+      "lat": 43.58,
+      "lon": 1.45,
+      "id": "emmaus-a-g-i-r",
+      "url": "https://emmaus-france.org/groupe/emmaus-a-g-i-r/",
+      "reseaux": {
+        "site": "https://emmaus-agir-31.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100012615529203"
+      }
+    },
+    {
+      "nom": "Emmaüs Action Ouest",
+      "lat": 48.04,
+      "lon": -2.96,
+      "id": "emmaus-action-ouest",
+      "url": "https://emmaus-france.org/groupe/emmaus-action-ouest/",
+      "reseaux": {
+        "site": "https://emmaus-action-ouest.fr",
+        "facebook": "https://www.facebook.com/emmaussacredressing/"
+      }
+    },
+    {
+      "nom": "EBS Esperance",
+      "lat": 48.97,
+      "lon": 2.03,
+      "id": "ebs-esperance",
+      "url": "https://emmaus-france.org/groupe/ebs-esperance/",
+      "reseaux": {
+        "site": "https://www.ebsesperance.fr"
+      }
+    },
+    {
+      "nom": "Coup de main",
+      "lat": 48.9,
+      "lon": 2.4,
+      "id": "coup-de-main",
+      "url": "https://emmaus-france.org/groupe/coup-de-main/",
+      "reseaux": {
+        "site": "https://www.emmaus-coupdemain.org",
+        "facebook": "https://www.facebook.com/Emmauscoupdemain"
+      }
+    },
+    {
+      "nom": "Chantiers Peupins",
+      "lat": 46.87,
+      "lon": -0.61,
+      "id": "chantiers-peupins",
+      "url": "https://emmaus-france.org/groupe/chantiers-peupins/",
+      "reseaux": {
+        "site": "https://www.chantierspeupins.com"
+      }
+    },
+    {
+      "nom": "Audotri",
+      "lat": 50.76,
+      "lon": 2.23,
+      "id": "audotri",
+      "url": "https://emmaus-france.org/groupe/audotri/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/audotri/"
+      }
+    },
+    {
+      "nom": "Ateliers du bocage",
+      "lat": 46.9,
+      "lon": -0.66,
+      "id": "ateliers-du-bocage",
+      "url": "https://emmaus-france.org/groupe/ateliers-du-bocage/",
+      "reseaux": {
+        "site": "https://ateliers-du-bocage.fr",
+        "facebook": "https://www.facebook.com/les.ateliers.du.bocage"
+      }
+    },
+    {
+      "nom": "Atelier Emmaüs",
+      "lat": 45.76,
+      "lon": 4.92,
+      "id": "atelier-emmaus",
+      "url": "https://emmaus-france.org/groupe/atelier-emmaus/",
+      "reseaux": {
+        "site": "https://www.atelier-emmaus.org",
+        "facebook": "https://www.facebook.com/latelieremmaus/"
+      }
+    },
+    {
+      "nom": "Assajuco - Emmaüs",
+      "lat": 48.81,
+      "lon": 6.71,
+      "id": "assajuco",
+      "url": "https://emmaus-france.org/groupe/assajuco/",
+      "reseaux": {
+        "site": "https://www.assajuco.fr",
+        "facebook": "https://www.facebook.com/AssajucoEmmausDieuze"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Thonon Chablais",
+      "lat": 46.37,
+      "lon": 6.5,
+      "id": "comite-damis-emmaus-thonon-chablais",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-thonon-chablais/",
+      "reseaux": {
+        "site": "https://www.emmaus-thonon-chablais.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100072001001746"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Saumur",
+      "lat": 47.27,
+      "lon": -0.06,
+      "id": "comite-damis-emmaus-saumur",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-saumur/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100083141988227"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Salbris",
+      "lat": 47.42,
+      "lon": 2.05,
+      "id": "comite-damis-emmaus-salbris",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-salbris/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Saint-Pierre-sur-Dives",
+      "lat": 49.02,
+      "lon": -0.04,
+      "id": "comite-damis-emmaus-saint-pierre-sur-dives",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-saint-pierre-sur-dives/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Saint-Claude",
+      "lat": 46.39,
+      "lon": 5.87,
+      "id": "comite-damis-emmaus-saint-claude",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-saint-claude/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaussaintclaude"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Ruffec",
+      "lat": 46.03,
+      "lon": 0.21,
+      "id": "comite-damis-emmaus-ruffec",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-ruffec/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmausruffec"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Romorantin",
+      "lat": 47.41,
+      "lon": 1.44,
+      "id": "comite-damis-emmaus-romorantin",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-romorantin/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausRomorantin"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Roanne",
+      "lat": 46.09,
+      "lon": 4.07,
+      "id": "comite-damis-emmaus-roanne",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-roanne/",
+      "reseaux": {
+        "site": "https://www.emmausroannemably.org"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Réunion",
+      "lat": -20.9,
+      "lon": 55.5,
+      "id": "comite-damis-emmaus-reunion",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-reunion/",
+      "reseaux": {
+        "site": "https://www.emmaus-reunion.org",
+        "facebook": "https://www.facebook.com/Emmaus.Reunion.Association"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Pontarlier",
+      "lat": 46.91,
+      "lon": 6.34,
+      "id": "comite-damis-emmaus-pontarlier",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-pontarlier/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Pont-Audemer",
+      "lat": 49.35,
+      "lon": 0.51,
+      "id": "comite-damis-emmaus-pont-audemer",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-pont-audemer/",
+      "reseaux": {
+        "site": "https://emmaus-pont-audemer.e-monsite.com"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Paray-le-Monial",
+      "lat": 46.45,
+      "lon": 4.1,
+      "id": "comite-damis-emmaus-paray-le-monial",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-paray-le-monial/",
+      "reseaux": {
+        "site": "https://www.emmaus-paray.fr/",
+        "facebook": "https://www.facebook.com/profile.php?id=100069260491971"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Moutiers Notre-Dame-de-Gravenchon",
+      "lat": 49.49,
+      "lon": 0.58,
+      "id": "comite-damis-emmaus-moutiers-notre-dame-de-gravenchon",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-moutiers-notre-dame-de-gravenchon/",
+      "reseaux": {
+        "site": "https://emmausgravenchon.wordpress.com/",
+        "facebook": "https://www.facebook.com/emmauspj2s"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Marvejols",
+      "lat": 44.55,
+      "lon": 3.29,
+      "id": "comite-damis-emmaus-marvejols",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-marvejols/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Lisle-sur-Tarn",
+      "lat": 43.85,
+      "lon": 1.79,
+      "id": "comite-damis-emmaus-lisle-sur-tarn",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-lisle-sur-tarn/",
+      "reseaux": {
+        "site": "https://www.emmauslisle.fr",
+        "facebook": "https://www.facebook.com/EmmausLisleSurTarn"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Lillebonne",
+      "lat": 49.51,
+      "lon": 0.53,
+      "id": "comite-damis-emmaus-lillebonne",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-lillebonne/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmauslillebonne"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs les Ulis",
+      "lat": 48.69,
+      "lon": 2.18,
+      "id": "comite-damis-emmaus-les-ulis",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-les-ulis/",
+      "reseaux": {
+        "site": "https://www.emmaus-les-ulis.org",
+        "facebook": "https://www.facebook.com/lesamisemmauslesulis/"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Les Fins",
+      "lat": 47.09,
+      "lon": 6.63,
+      "id": "comite-damis-emmaus-les-fins",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-les-fins/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Le Russey",
+      "lat": 47.16,
+      "lon": 6.74,
+      "id": "comite-damis-emmaus-le-russey",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-le-russey/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100066650255132"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs 43 - Haute-Loire - Le Puy-en-Velay",
+      "lat": 45.01,
+      "lon": 3.9,
+      "id": "comite-damis-emmaus-le-puy-en-velay-emmaus-43",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-le-puy-en-velay-emmaus-43/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Grand Sud (La Réunion)",
+      "lat": -21.38,
+      "lon": 55.63,
+      "id": "comite-damis-emmaus-grand-sud-la-reunion",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-grand-sud-la-reunion/",
+      "reseaux": {
+        "site": "https://mi-emmaus.re/fiche-boutique/1-emmaus-grand-sud",
+        "facebook": "https://www.facebook.com/emmausgrandsud"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Figeac",
+      "lat": 44.6,
+      "lon": 2.04,
+      "id": "comite-damis-emmaus-figeac",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-figeac/",
+      "reseaux": {
+        "site": "https://www.emmausfigeac.com",
+        "facebook": "https://www.facebook.com/emmaus.figeac"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Eu",
+      "lat": 50.05,
+      "lon": 1.42,
+      "id": "comite-damis-emmaus-eu",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-eu/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Egletons",
+      "lat": 45.4,
+      "lon": 2.04,
+      "id": "comite-damis-emmaus-egletons",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-egletons/",
+      "reseaux": {
+        "site": "https://www.emmaus-egletons.com",
+        "facebook": "https://www.facebook.com/egletons.emmaus.5"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs de Decazeville",
+      "lat": 44.56,
+      "lon": 2.25,
+      "id": "comite-damis-emmaus-de-decazeville",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-de-decazeville/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Chalon",
+      "lat": 46.81,
+      "lon": 4.86,
+      "id": "comite-damis-emmaus-chalon",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-chalon/",
+      "reseaux": {
+        "site": "https://www.emmauschalon.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100064599135551"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Castelnaudary",
+      "lat": 43.32,
+      "lon": 1.95,
+      "id": "comite-damis-emmaus-castelnaudary",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-castelnaudary/",
+      "reseaux": {
+        "site": "https://www.emmaus-castelnaudary.fr",
+        "facebook": "https://www.facebook.com/EmmausCastelnaudary"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Carmaux",
+      "lat": 44.05,
+      "lon": 2.16,
+      "id": "comite-damis-emmaus-carmaux",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-carmaux/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Carcassonne",
+      "lat": 43.21,
+      "lon": 2.31,
+      "id": "comite-damis-emmaus-carcassonne",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-carcassonne/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Emmaus.Carcassonne"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Carbonne",
+      "lat": 43.29,
+      "lon": 1.2,
+      "id": "comite-damis-emmaus-carbonne",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-carbonne/",
+      "reseaux": {
+        "site": "https://www.emmaus-carbonne.fr"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Cahors",
+      "lat": 44.48,
+      "lon": 1.41,
+      "id": "comite-damis-emmaus-cahors",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-cahors/",
+      "reseaux": {
+        "site": "https://www.emmaus-cahors.fr",
+        "facebook": "https://www.facebook.com/emmauscahors"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs de Brive",
+      "lat": 45.15,
+      "lon": 1.5,
+      "id": "comite-damis-emmaus-de-brive",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-de-brive/",
+      "reseaux": {
+        "site": "https://www.emmaus-brive.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100083037473875"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs de Brienne",
+      "lat": 48.39,
+      "lon": 4.53,
+      "id": "comite-damis-emmaus-de-brienne",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-de-brienne/"
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Blois",
+      "lat": 47.63,
+      "lon": 1.38,
+      "id": "comite-damis-emmaus-blois",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-blois/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.blois.3"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Beauvais",
+      "lat": 49.42,
+      "lon": 2.1,
+      "id": "comite-damis-emmaus-beauvais",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-beauvais/",
+      "reseaux": {
+        "site": "https://emmausbeauvais.fr/",
+        "facebook": "https://www.facebook.com/profile.php?id=100064540760136"
+      }
+    },
+    {
+      "nom": "Comités d'amis Emmaüs Armentières",
+      "lat": 50.69,
+      "lon": 2.89,
+      "id": "comites-damis-emmaus-armentieres",
+      "url": "https://emmaus-france.org/groupe/comites-damis-emmaus-armentieres/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausArmentieres59280"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs d'Apt",
+      "lat": 43.88,
+      "lon": 5.39,
+      "id": "comite-damis-emmaus-dapt",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-dapt/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmausapt/"
+      }
+    },
+    {
+      "nom": "Comité d'amis Emmaüs Vosges",
+      "lat": 48.34,
+      "lon": 6.66,
+      "id": "comite-damis-emmaus-vosges",
+      "url": "https://emmaus-france.org/groupe/comite-damis-emmaus-vosges/",
+      "reseaux": {
+        "site": "https://emmaus-vosges.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100009326203860"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Yvelines Sud",
+      "lat": 48.79,
+      "lon": 2.12,
+      "id": "sos-familles-emmaus-yvelines-sud",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-yvelines-sud/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Vendée (La Roche-sur-Yon)",
+      "lat": 46.67,
+      "lon": -1.43,
+      "id": "sos-familles-emmaus-vendee-la-roche-sur-yon",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-vendee-la-roche-sur-yon/",
+      "reseaux": {
+        "site": "https://sfe85.fr"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Val-de-Marne",
+      "lat": 48.82,
+      "lon": 2.41,
+      "id": "sos-familles-emmaus-val-de-marne",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-val-de-marne/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Touraine",
+      "lat": 47.39,
+      "lon": 0.71,
+      "id": "sos-familles-emmaus-touraine",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-touraine/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Toulouse",
+      "lat": 43.6,
+      "lon": 1.49,
+      "id": "sos-familles-emmaus-toulouse",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-toulouse/",
+      "reseaux": {
+        "site": "https://sosemmauscresus31.fr"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Tonon-les-Bains",
+      "lat": 46.37,
+      "lon": 6.5,
+      "id": "sos-familles-emmaus-tonon-les-bains",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-tonon-les-bains/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Tarn-Nord",
+      "lat": 44.05,
+      "lon": 2.16,
+      "id": "sos-familles-emmaus-tarn-nord",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-tarn-nord/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Tarare",
+      "lat": 45.89,
+      "lon": 4.44,
+      "id": "sos-familles-emmaus-tarare",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-tarare/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Sud Morvan (Autun)",
+      "lat": 46.95,
+      "lon": 4.29,
+      "id": "sos-familles-emmaus-sud-morvan",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-sud-morvan/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Strasbourg",
+      "lat": 48.57,
+      "lon": 7.72,
+      "id": "sos-familles-emmaus-strasbourg",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-strasbourg/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Saumur",
+      "lat": 47.28,
+      "lon": -0.06,
+      "id": "sos-familles-emmaus-saumur",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-saumur/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Sartrouville",
+      "lat": 48.93,
+      "lon": 2.17,
+      "id": "sos-familles-emmaus-sartrouville",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-sartrouville/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Saint-Nazaire",
+      "lat": 47.3,
+      "lon": -2.29,
+      "id": "sos-familles-emmaus-saint-nazaire",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-saint-nazaire/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Saint-Etienne",
+      "lat": 45.42,
+      "lon": 4.4,
+      "id": "sos-familles-emmaus-saint-etienne",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-saint-etienne/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Saint-Claude",
+      "lat": 46.39,
+      "lon": 5.87,
+      "id": "sos-familles-emmaus-saint-claude",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-saint-claude/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Roumois",
+      "lat": 49.38,
+      "lon": 0.85,
+      "id": "sos-familles-emmaus-roumois",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-roumois/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Rouen",
+      "lat": 49.43,
+      "lon": 1.09,
+      "id": "sos-familles-emmaus-rouen",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-rouen/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Romans",
+      "lat": 45.05,
+      "lon": 5.05,
+      "id": "sos-familles-emmaus-romans",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-romans/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Roanne",
+      "lat": 46.09,
+      "lon": 4.08,
+      "id": "sos-familles-emmaus-roanne",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-roanne/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Rennes",
+      "lat": 48.11,
+      "lon": -1.67,
+      "id": "sos-familles-emmaus-rennes",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-rennes/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Quimper",
+      "lat": 48,
+      "lon": -4.08,
+      "id": "sos-familles-emmaus-quimper",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-quimper/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Pontarlier",
+      "lat": 46.91,
+      "lon": 6.33,
+      "id": "sos-familles-emmaus-pontarlier",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-pontarlier/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Pays de Vannes",
+      "lat": 47.65,
+      "lon": -2.71,
+      "id": "sos-familles-emmaus-pays-de-vannes",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-pays-de-vannes/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Paris",
+      "lat": 48.84,
+      "lon": 2.32,
+      "id": "sos-familles-emmaus-paris",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-paris/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Orléans",
+      "lat": 47.68,
+      "lon": 1.78,
+      "id": "sos-familles-emmaus-orleans",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-orleans/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Oise (Beauvais)",
+      "lat": 49.43,
+      "lon": 2.1,
+      "id": "sos-familles-emmaus-oise-beauvais",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-oise-beauvais/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Nice",
+      "lat": 43.7,
+      "lon": 7.28,
+      "id": "sos-familles-emmaus-nice",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-nice/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs 44 (Nantes)",
+      "lat": 47.2,
+      "lon": -1.54,
+      "id": "sos-familles-emmaus-nantes",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-nantes/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Nanterre",
+      "lat": 48.89,
+      "lon": 2.2,
+      "id": "sos-familles-emmaus-nanterre",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-nanterre/",
+      "reseaux": {
+        "site": "https://www.sosfamillesemmausnanterre.fr"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Pays Mornantais et Rhône Sud",
+      "lat": 45.62,
+      "lon": 4.67,
+      "id": "sos-familles-emmaus-mornantais",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-mornantais/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Montbéliard",
+      "lat": 47.51,
+      "lon": 6.8,
+      "id": "sos-familles-emmaus-montbeliard",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-montbeliard/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Montauban",
+      "lat": 44,
+      "lon": 1.34,
+      "id": "sos-familles-emmaus-montauban",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-montauban/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Millau",
+      "lat": 44.1,
+      "lon": 3.08,
+      "id": "sos-familles-emmaus-millau",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-millau/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Metz",
+      "lat": 49.11,
+      "lon": 6.17,
+      "id": "sos-familles-emmaus-metz",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-metz/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Marseille",
+      "lat": 43.3,
+      "lon": 5.38,
+      "id": "sos-familles-emmaus-marseille",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-marseille/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Lyon",
+      "lat": 45.72,
+      "lon": 4.89,
+      "id": "sos-familles-emmaus-lyon",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-lyon/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Le Havre",
+      "lat": 49.49,
+      "lon": 0.11,
+      "id": "sos-familles-emmaus-le-havre",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-le-havre/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Haguenau",
+      "lat": 48.82,
+      "lon": 7.79,
+      "id": "sos-familles-emmaus-haguenau",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-haguenau/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Granville",
+      "lat": 48.84,
+      "lon": -1.59,
+      "id": "sos-familles-emmaus-granville-fougeres",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-granville-fougeres/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Forbach",
+      "lat": 49.19,
+      "lon": 6.9,
+      "id": "sos-familles-emmaus-forbach",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-forbach/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Eu",
+      "lat": 50.05,
+      "lon": 1.42,
+      "id": "sos-familles-emmaus-eu",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-eu/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Etoile-sur-Rhône",
+      "lat": 44.84,
+      "lon": 4.89,
+      "id": "sos-familles-emmaus-etoile-sur-rhone",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-etoile-sur-rhone/",
+      "reseaux": {
+        "site": "https://www.sosfamillesemmausetoile.fr/"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Essonne",
+      "lat": 48.69,
+      "lon": 2.3,
+      "id": "sos-familles-emmaus-essonne",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-essonne/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Égletons",
+      "lat": 45.4,
+      "lon": 2.04,
+      "id": "sos-familles-emmaus-egletons",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-egletons/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Dijon",
+      "lat": 47.32,
+      "lon": 5.03,
+      "id": "sos-familles-emmaus-dijon",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-dijon/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Cosne-sur-loire",
+      "lat": 47.41,
+      "lon": 2.92,
+      "id": "sos-familles-emmaus-cosne-sur-loire",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-cosne-sur-loire/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Chambéry",
+      "lat": 45.6,
+      "lon": 5.88,
+      "id": "sos-familles-emmaus-chambery",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-chambery/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Cernay",
+      "lat": 47.79,
+      "lon": 7.17,
+      "id": "sos-familles-emmaus-cernay",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-cernay/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Cahors",
+      "lat": 44.48,
+      "lon": 1.41,
+      "id": "sos-familles-emmaus-cahors",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-cahors/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Brest",
+      "lat": 48.42,
+      "lon": -4.47,
+      "id": "sos-familles-emmaus-brest",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-brest/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Bourgoin-Jallieu",
+      "lat": 45.59,
+      "lon": 5.28,
+      "id": "sos-familles-emmaus-bourgoin-jallieu",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-bourgoin-jallieu/",
+      "reseaux": {
+        "site": "https://sos-familles-emmausbj.org"
+      }
+    },
+    {
+      "nom": "SOS Familles Emmaüs Bourges",
+      "lat": 47.1,
+      "lon": 2.41,
+      "id": "sos-familles-emmaus-bourges",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-bourges/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Bourg-en-Bresse",
+      "lat": 46.21,
+      "lon": 5.23,
+      "id": "sos-familles-emmaus-bourg-en-bresse",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-bourg-en-bresse/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Boulogne-sur-Mer",
+      "lat": 50.73,
+      "lon": 1.61,
+      "id": "sos-familles-emmaus-boulogne-sur-mer",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-boulogne-sur-mer/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Bayonne",
+      "lat": 43.49,
+      "lon": -1.47,
+      "id": "sos-familles-emmaus-bayonne",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-bayonne/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Avignon",
+      "lat": 43.93,
+      "lon": 4.82,
+      "id": "sos-familles-emmaus-avignon",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-avignon/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Arles",
+      "lat": 43.67,
+      "lon": 4.64,
+      "id": "sos-familles-emmaus-arles",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-arles/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Ariège",
+      "lat": 42.96,
+      "lon": 1.61,
+      "id": "sos-familles-emmaus-ariege",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-ariege/"
+    },
+    {
+      "nom": "SOS Familles Emmaüs Alençon",
+      "lat": 48.43,
+      "lon": 0.1,
+      "id": "sos-familles-emmaus-alencon",
+      "url": "https://emmaus-france.org/groupe/sos-familles-emmaus-alencon/"
+    },
+    {
+      "nom": "SOS Boites de lait",
+      "lat": 48.86,
+      "lon": 2.44,
+      "id": "sos-boites-de-lait",
+      "url": "https://emmaus-france.org/groupe/sos-boites-de-lait/",
+      "reseaux": {
+        "site": "https://www.emmaus-boites-de-lait.org"
+      }
+    },
+    {
+      "nom": "Les Eaux Vives Emmaüs",
+      "lat": 47.37,
+      "lon": -1.95,
+      "id": "les-eaux-vives-emmaus",
+      "url": "https://emmaus-france.org/groupe/les-eaux-vives-emmaus/",
+      "reseaux": {
+        "site": "https://leseauxvives.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100064366672534"
+      }
+    },
+    {
+      "nom": "Emmaüs Habitat Solidarité Saumur",
+      "lat": 47.25,
+      "lon": -0.08,
+      "id": "emmaus-habitat-solidarite-saumur",
+      "url": "https://emmaus-france.org/groupe/emmaus-habitat-solidarite-saumur/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100067968652359"
+      }
+    },
+    {
+      "nom": "FREHA",
+      "lat": 48.9,
+      "lon": 2.32,
+      "id": "freha",
+      "url": "https://emmaus-france.org/groupe/freha/",
+      "reseaux": {
+        "site": "https://www.freha.fr",
+        "facebook": "https://www.facebook.com/association.freha/"
+      }
+    },
+    {
+      "nom": "Fondation pour le logement",
+      "lat": 48.88,
+      "lon": 2.4,
+      "id": "fondation-pour-le-logement",
+      "url": "https://emmaus-france.org/groupe/fondation-pour-le-logement/",
+      "reseaux": {
+        "site": "https://www.fondation-abbe-pierre.fr",
+        "facebook": "https://www.facebook.com/Fondation.Abbe.Pierre"
+      }
+    },
+    {
+      "nom": "Emmaüs Synergie",
+      "lat": 48.83,
+      "lon": 2.55,
+      "id": "emmaus-synergie",
+      "url": "https://emmaus-france.org/groupe/emmaus-synergie/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.synergie/"
+      }
+    },
+    {
+      "nom": "Emmaüs Solidarité",
+      "lat": 48.86,
+      "lon": 2.35,
+      "id": "emmaus-solidarite",
+      "url": "https://emmaus-france.org/groupe/emmaus-solidarite/",
+      "reseaux": {
+        "site": "https://www.emmaus-solidarite.org",
+        "facebook": "https://www.facebook.com/emmaus.solidarite.org?fref=ts"
+      }
+    },
+    {
+      "nom": "Emmaüs Habitat",
+      "lat": 48.9,
+      "lon": 2.32,
+      "id": "emmaus-habitat",
+      "url": "https://emmaus-france.org/groupe/emmaus-habitat/",
+      "reseaux": {
+        "site": "https://www.emmaus-habitat.fr"
+      }
+    },
+    {
+      "nom": "Emmaüs Gironde",
+      "lat": 44.82,
+      "lon": -0.57,
+      "id": "emmaus-gironde",
+      "url": "https://emmaus-france.org/groupe/emmaus-gironde/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.gironde/"
+      }
+    },
+    {
+      "nom": "Emmaüs Connect",
+      "lat": 48.89,
+      "lon": 2.38,
+      "id": "emmaus-connect",
+      "url": "https://emmaus-france.org/groupe/emmaus-connect/",
+      "reseaux": {
+        "site": "https://emmaus-connect.org",
+        "facebook": "https://www.facebook.com/connectemmaus"
+      }
+    },
+    {
+      "nom": "Emmaüs Bussière-et-Pruns",
+      "lat": 46.01,
+      "lon": 3.23,
+      "id": "emmaus-bussiere-et-pruns",
+      "url": "https://emmaus-france.org/groupe/emmaus-bussiere-et-pruns/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100013606447074"
+      }
+    },
+    {
+      "nom": "Emmaüs Alternatives",
+      "lat": 48.87,
+      "lon": 2.47,
+      "id": "emmaus-alternatives",
+      "url": "https://emmaus-france.org/groupe/emmaus-alternatives/",
+      "reseaux": {
+        "site": "https://www.emmaus-alternatives.org",
+        "facebook": "https://www.facebook.com/emmausalternatives"
+      }
+    },
+    {
+      "nom": "Cent pour un Vendée Ouest",
+      "lat": 46.53,
+      "lon": -1.76,
+      "id": "cent-pour-un-vendee-ouest",
+      "url": "https://emmaus-france.org/groupe/cent-pour-un-vendee-ouest/"
+    },
+    {
+      "nom": "Cent pour un Pays rochefortais",
+      "lat": 45.94,
+      "lon": -0.97,
+      "id": "cent-pour-un-pays-rochefortais",
+      "url": "https://emmaus-france.org/groupe/cent-pour-un-pays-rochefortais/"
+    },
+    {
+      "nom": "Cent pour un Tours",
+      "lat": 47.38,
+      "lon": 0.71,
+      "id": "cent-pour-un-tours",
+      "url": "https://emmaus-france.org/groupe/cent-pour-un-tours/",
+      "reseaux": {
+        "site": "https://www.emmauscentpourun.org"
+      }
+    },
+    {
+      "nom": "Cent pour un Charente",
+      "lat": 45.61,
+      "lon": 0.07,
+      "id": "cent-pour-un-charente",
+      "url": "https://emmaus-france.org/groupe/cent-pour-un-charente/"
+    },
+    {
+      "nom": "A.I.D.A.",
+      "lat": 50.59,
+      "lon": 3.26,
+      "id": "a-i-d-a",
+      "url": "https://emmaus-france.org/groupe/a-i-d-a/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Vienne",
+      "lat": 45.54,
+      "lon": 4.87,
+      "id": "communaute-emmaus-de-vienne",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-vienne/",
+      "reseaux": {
+        "site": "https://emmausvienne.fr",
+        "facebook": "https://www.facebook.com/emmausviennelyonsud"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Vesoul",
+      "lat": 47.64,
+      "lon": 6.17,
+      "id": "communaute-emmaus-de-vesoul",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-vesoul/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Vervins",
+      "lat": 49.8,
+      "lon": 3.84,
+      "id": "communaute-emmaus-de-vervins",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-vervins/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Vannes",
+      "lat": 47.68,
+      "lon": -2.7,
+      "id": "communaute-emmaus-de-vannes",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-vannes/",
+      "reseaux": {
+        "site": "https://emmausvannes.org",
+        "facebook": "https://www.facebook.com/emmausvannes56/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Trappes",
+      "lat": 48.77,
+      "lon": 2.01,
+      "id": "communaute-emmaus-de-trappes",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-trappes/",
+      "reseaux": {
+        "site": "https://emmaustrappes.fr",
+        "facebook": "https://www.facebook.com/CommunauteEmmausTrappes"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Tours",
+      "lat": 47.3,
+      "lon": 0.79,
+      "id": "communaute-emmaus-de-tours",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-tours/",
+      "reseaux": {
+        "site": "https://emmaus-touraine.org"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Tourcoing",
+      "lat": 50.72,
+      "lon": 3.17,
+      "id": "communaute-emmaus-de-tourcoing",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-tourcoing/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.tourcoing"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Toulouse",
+      "lat": 43.46,
+      "lon": 1.4,
+      "id": "communaute-emmaus-de-toulouse",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-toulouse/",
+      "reseaux": {
+        "site": "https://www.emmaus31.org",
+        "facebook": "https://www.facebook.com/Emmaus31"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Toulon La Seyne",
+      "lat": 43.12,
+      "lon": 5.87,
+      "id": "communaute-emmaus-de-toulon-la-seyne",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-toulon-la-seyne/",
+      "reseaux": {
+        "site": "https://www.emmaus-var.com",
+        "facebook": "https://www.facebook.com/EmmausVar83"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Thouars",
+      "lat": 46.99,
+      "lon": -0.2,
+      "id": "communaute-emmaus-de-thouars",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-thouars/",
+      "reseaux": {
+        "site": "https://emmaus-thouars79.fr",
+        "facebook": "https://www.facebook.com/EmmausThouars"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Strasbourg",
+      "lat": 48.57,
+      "lon": 7.71,
+      "id": "communaute-emmaus-de-strasbourg",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-strasbourg/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100068050081540"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Soissons",
+      "lat": 49.33,
+      "lon": 3.35,
+      "id": "communaute-emmaus-de-soissons",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-soissons/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/people/Communauté-Emmaüs-Soissons/100064087027676/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Scherwiller",
+      "lat": 48.29,
+      "lon": 7.43,
+      "id": "communaute-emmaus-de-scherwiller",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-scherwiller/",
+      "reseaux": {
+        "site": "https://www.emmaus-scherwiller.fr",
+        "facebook": "https://www.facebook.com/EmmausAlsace"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saintes",
+      "lat": 45.75,
+      "lon": -0.61,
+      "id": "communaute-emmaus-de-saintes",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saintes/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausSaintes/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Quentin",
+      "lat": 49.86,
+      "lon": 3.29,
+      "id": "communaute-emmaus-de-saint-quentin",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-quentin/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausSaintQuentin"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Paul-lès-Romans",
+      "lat": 45.06,
+      "lon": 5.1,
+      "id": "communaute-emmaus-de-saint-paul-les-romans",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-paul-les-romans/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.stpaullesromans/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Omer",
+      "lat": 50.76,
+      "lon": 2.23,
+      "id": "communaute-emmaus-de-saint-omer",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-omer/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Emmaus.StOmer"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Nazaire",
+      "lat": 47.3,
+      "lon": -2.29,
+      "id": "communaute-emmaus-de-saint-nazaire",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-nazaire/",
+      "reseaux": {
+        "site": "https://emmaus44stnazaire.org/",
+        "facebook": "https://www.facebook.com/EmmausStNazaire/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Gaudens",
+      "lat": 43.11,
+      "lon": 0.72,
+      "id": "communaute-emmaus-de-saint-gaudens",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-gaudens/",
+      "reseaux": {
+        "site": "https://www.emmaus-saintgaudens.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100079213009989"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Etienne et sa région",
+      "lat": 45.4,
+      "lon": 4.3,
+      "id": "communaute-emmaus-de-saint-etienne-et-sa-region",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-etienne-et-sa-region/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus42/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Saint-Brieuc",
+      "lat": 48.52,
+      "lon": -2.77,
+      "id": "communaute-emmaus-de-saint-brieuc",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-saint-brieuc/",
+      "reseaux": {
+        "site": "https://www.emmaus22.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100083340457097"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Rouen",
+      "lat": 49.48,
+      "lon": 1.06,
+      "id": "communaute-emmaus-de-rouen",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-rouen/",
+      "reseaux": {
+        "site": "https://www.emmaus-rouen.com"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Rochefort",
+      "lat": 45.89,
+      "lon": -0.97,
+      "id": "communaute-emmaus-de-rochefort",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-rochefort/",
+      "reseaux": {
+        "site": "https://www.emmaus-rochefort-saint-agnant.fr",
+        "facebook": "https://www.facebook.com/EmmausRochefort"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Rennes Hédé Saint-Malo",
+      "lat": 48.3,
+      "lon": -1.8,
+      "id": "communaute-emmaus-de-rennes-hede-saint-malo",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-rennes-hede-saint-malo/",
+      "reseaux": {
+        "site": "https://emmaus-rennes.fr",
+        "facebook": "https://www.facebook.com/emmaus.rennes.hede.saintmalo"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Rédéné-Quimperlé",
+      "lat": 47.83,
+      "lon": -3.49,
+      "id": "communaute-emmaus-de-redene-quimperle",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-redene-quimperle/",
+      "reseaux": {
+        "site": "https://www.emmaus-redene.com",
+        "facebook": "https://www.facebook.com/communauteemmausredene"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Puy-Guillaume",
+      "lat": 45.95,
+      "lon": 3.48,
+      "id": "communaute-emmaus-de-puy-guillaume",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-puy-guillaume/",
+      "reseaux": {
+        "site": "https://www.emmaus-puyguillaume-aubiere.com/#xl_xr_page_index"
+      }
+    },
+    {
+      "nom": "La Pointe Emmaüs",
+      "lat": 48.03,
+      "lon": -4.58,
+      "id": "la-pointe-emmaus",
+      "url": "https://emmaus-france.org/groupe/la-pointe-emmaus/",
+      "reseaux": {
+        "site": "https://www.lapointe-emmaus.bzh",
+        "facebook": "https://www.facebook.com/lapointe.emmaus"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Pontivy",
+      "lat": 48.06,
+      "lon": -2.97,
+      "id": "communaute-emmaus-de-pontivy",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-pontivy/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausMeublesPontivy"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Pontigny (Auxerre)",
+      "lat": 47.91,
+      "lon": 3.72,
+      "id": "communaute-emmaus-de-pontigny-auxerre",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-pontigny-auxerre/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Poitiers",
+      "lat": 46.54,
+      "lon": 0.31,
+      "id": "communaute-emmaus-de-poitiers",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-poitiers/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Planay",
+      "lat": 47.74,
+      "lon": 4.38,
+      "id": "communaute-emmaus-de-planay",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-planay/",
+      "reseaux": {
+        "site": "https://www.emmaus-planay.com",
+        "facebook": "https://www.facebook.com/Communauté-Emmaüs-de-Planay-Châtillon-sur-Seine-1873795459573899"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Peupins Mauléon",
+      "lat": 46.93,
+      "lon": -0.76,
+      "id": "communaute-emmaus-de-peupins-mauleon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-peupins-mauleon/",
+      "reseaux": {
+        "site": "https://www.emmaus-mauleon79.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100070145080665"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Perpignan",
+      "lat": 42.62,
+      "lon": 2.87,
+      "id": "communaute-emmaus-de-perpignan",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-perpignan/",
+      "reseaux": {
+        "site": "https://emmaus-catalogne.com",
+        "facebook": "https://www.facebook.com/emmauscatalogne"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Peltre",
+      "lat": 49.08,
+      "lon": 6.23,
+      "id": "communaute-emmaus-de-peltre",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-peltre/",
+      "reseaux": {
+        "site": "https://emmaus-peltre.com",
+        "facebook": "https://www.facebook.com/emmaus57.peltre/"
+      }
+    },
+    {
+      "nom": "Village Emmaüs de Pau",
+      "lat": 43.34,
+      "lon": -0.43,
+      "id": "communaute-emmaus-de-pau",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-pau/",
+      "reseaux": {
+        "site": "https://www.emmaus-lescar-pau.net/",
+        "facebook": "https://www.facebook.com/EmmausLescarPau"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Paris",
+      "lat": 48.82,
+      "lon": 2.39,
+      "id": "communaute-emmaus-de-paris",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-paris/",
+      "reseaux": {
+        "site": "https://www.emmaus-paris.fr",
+        "facebook": "https://www.facebook.com/EmmausParis"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Pamiers",
+      "lat": 43.12,
+      "lon": 1.62,
+      "id": "communaute-emmaus-de-pamiers",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-pamiers/",
+      "reseaux": {
+        "site": "https://www.emmaus-ariege.fr",
+        "facebook": "https://www.facebook.com/Emmauspamiersariege"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs d'Orléans-Loiret",
+      "lat": 47.96,
+      "lon": 1.84,
+      "id": "communaute-emmaus-dorleans-loiret",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-dorleans-loiret/",
+      "reseaux": {
+        "site": "https://www.emmaus-loiret.fr",
+        "facebook": "https://www.facebook.com/EmmausLoiret45"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Norges",
+      "lat": 47.39,
+      "lon": 5.07,
+      "id": "communaute-emmaus-de-norges",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-norges/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.norges"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Nieppe",
+      "lat": 50.69,
+      "lon": 2.82,
+      "id": "communaute-emmaus-de-nieppe",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-nieppe/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/communauteeemmaus.nieppe.7"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Nice Côte d'Azur",
+      "lat": 43.75,
+      "lon": 7.29,
+      "id": "communaute-emmaus-de-nice-cote-dazur",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-nice-cote-dazur/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100067378403922"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Neuilly",
+      "lat": 48.86,
+      "lon": 2.51,
+      "id": "communaute-emmaus-de-neuilly",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-neuilly/",
+      "reseaux": {
+        "site": "https://www.neuillyemmausavenir.fr",
+        "facebook": "https://www.facebook.com/EmmausNEA"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Nantes",
+      "lat": 47.16,
+      "lon": -1.56,
+      "id": "communaute-emmaus-de-nantes",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-nantes/",
+      "reseaux": {
+        "site": "https://www.emmaus44.fr/nantes/",
+        "facebook": "https://www.facebook.com/profile.php?id=100064481815287"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Montbéliard",
+      "lat": 47.54,
+      "lon": 6.76,
+      "id": "communaute-emmaus-de-montbeliard",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-montbeliard/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausMontbeliard"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Montauban",
+      "lat": 44.05,
+      "lon": 1.24,
+      "id": "communaute-emmaus-de-montauban",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-montauban/",
+      "reseaux": {
+        "site": "https://www.emmaus82.org",
+        "facebook": "https://www.facebook.com/emmaustarngaronne"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Marseille Saint-Marcel",
+      "lat": 43.29,
+      "lon": 5.46,
+      "id": "communaute-emmaus-de-marseille-saint-marcel",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-marseille-saint-marcel/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Emmaüs-Saint-Marcel-583295691747022/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Marseille Pointe-Rouge",
+      "lat": 43.24,
+      "lon": 5.38,
+      "id": "communaute-emmaus-de-marseille-pointe-rouge",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-marseille-pointe-rouge/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausMarseillePointeRouge"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Lyon",
+      "lat": 45.71,
+      "lon": 4.89,
+      "id": "communaute-emmaus-de-lyon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-lyon/",
+      "reseaux": {
+        "site": "https://emmaus-lyon.org",
+        "facebook": "https://www.facebook.com/emmauslyon"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Longjumeau",
+      "lat": 48.7,
+      "lon": 2.3,
+      "id": "communaute-emmaus-de-longjumeau",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-longjumeau/",
+      "reseaux": {
+        "site": "https://prod.emmaus-91.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100011657165389"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Limoges",
+      "lat": 45.87,
+      "lon": 1.37,
+      "id": "communaute-emmaus-de-limoges",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-limoges/",
+      "reseaux": {
+        "site": "https://emmaus87.fr",
+        "facebook": "https://www.facebook.com/profile.php?id=100015083642806"
+      }
+    },
+    {
+      "nom": "Emmaüs Les Essarts (Communauté Emmaüs Essarts-en-Bocage – Pays des Olonnes)",
+      "lat": 46.75,
+      "lon": -1.24,
+      "id": "communaute-emmaus-des-essarts",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-des-essarts/",
+      "reseaux": {
+        "site": "https://www.emmaus-essarts.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100067340112237"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs du Plessis-Trévise",
+      "lat": 48.81,
+      "lon": 2.58,
+      "id": "communaute-emmaus-du-plessis-trevise",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-du-plessis-trevise/",
+      "reseaux": {
+        "site": "https://www.emmaus94.fr",
+        "facebook": "https://www.facebook.com/emmaus.communaute.9"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs du Mans",
+      "lat": 48.09,
+      "lon": 0.11,
+      "id": "communaute-emmaus-du-mans",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-du-mans/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmauslemans/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs du Havre",
+      "lat": 49.59,
+      "lon": 0.13,
+      "id": "communaute-emmaus-du-havre",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-du-havre/",
+      "reseaux": {
+        "site": "https://www.emmaus-lehavre.fr",
+        "facebook": "https://www.facebook.com/EmmausLHCauville"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Laval",
+      "lat": 47.93,
+      "lon": -0.7,
+      "id": "communaute-emmaus-de-laval",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-laval/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.mayenne.castelbriantais"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de La Roya",
+      "lat": 43.96,
+      "lon": 7.53,
+      "id": "communaute-emmaus-de-la-roya",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-la-roya/",
+      "reseaux": {
+        "site": "https://emmausroya.sitew.fr",
+        "facebook": "https://www.facebook.com/EmmausRoya/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Indre-Déols",
+      "lat": 46.81,
+      "lon": 1.75,
+      "id": "communaute-emmaus-indre-deols",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-indre-deols/",
+      "reseaux": {
+        "site": "https://emmaus36.fr",
+        "facebook": "https://www.facebook.com/emmaus36"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs d'Haguenau",
+      "lat": 48.8,
+      "lon": 7.82,
+      "id": "communaute-emmaus-de-haguenau",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-haguenau/",
+      "reseaux": {
+        "site": "https://www.emmaus-nordalsace.fr/",
+        "facebook": "https://www.facebook.com/pages/Emmaüs-Haguenau-Saverne/269093380687671"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Grenoble",
+      "lat": 45.23,
+      "lon": 5.65,
+      "id": "communaute-emmaus-de-grenoble",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-grenoble/",
+      "reseaux": {
+        "site": "https://emmaus-grenoble.org",
+        "facebook": "https://www.facebook.com/emmausgrenoble"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Glageon",
+      "lat": 50.06,
+      "lon": 4.08,
+      "id": "communaute-emmaus-de-glageon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-glageon/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Emmaus59132/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Frontignan",
+      "lat": 43.43,
+      "lon": 3.75,
+      "id": "communaute-emmaus-de-frontignan",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-frontignan/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/people/Emmaüs-Sète-Frontignan/100064542558977"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Foulain",
+      "lat": 48.04,
+      "lon": 5.21,
+      "id": "communaute-emmaus-de-foulain",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-foulain/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=61591457842363"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Fougères",
+      "lat": 48.36,
+      "lon": -1.18,
+      "id": "communaute-emmaus-de-fougeres",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-fougeres/",
+      "reseaux": {
+        "site": "https://emmausfougeres.jimdofree.com",
+        "facebook": "https://www.facebook.com/emmaus.fougeres"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Forbach",
+      "lat": 49.19,
+      "lon": 6.9,
+      "id": "communaute-emmaus-de-forbach",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-forbach/",
+      "reseaux": {
+        "site": "https://wp.emmaus-forbach.fr",
+        "facebook": "https://www.facebook.com/EmmausForbach"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Fontenay-le-Comte",
+      "lat": 46.48,
+      "lon": -0.75,
+      "id": "communaute-emmaus-de-fontenay-le-comte",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-fontenay-le-comte/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.fontenay.le.comte"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Fontaine-notre-Dame",
+      "lat": 50.17,
+      "lon": 3.17,
+      "id": "communaute-emmaus-de-fontaine-notre-dame",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-fontaine-notre-dame/",
+      "reseaux": {
+        "site": "https://www.emmaus-fontainenotredame.fr",
+        "facebook": "https://www.facebook.com/emmausfontainenotredame/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs d'Epernay",
+      "lat": 49.05,
+      "lon": 4.12,
+      "id": "communaute-emmaus-depernay",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-depernay/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100063702217326"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Mutualisation Rhône-Alpes",
+      "lat": 45.55,
+      "lon": 5.52,
+      "id": "communaute-emmaus-mutualisation-rhone-alpes",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-mutualisation-rhone-alpes/",
+      "reseaux": {
+        "site": "https://emmaus-emra.org",
+        "facebook": "https://www.facebook.com/emmausrhonealpes/?fref=ts"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Val de Cher (Montluçon)",
+      "lat": 46.34,
+      "lon": 2.6,
+      "id": "communaute-emmaus-val-de-cher-montlucon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-val-de-cher-montlucon/",
+      "reseaux": {
+        "site": "https://www.emmaus-montlucon.fr",
+        "facebook": "https://www.facebook.com/emmausmontlucon"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Liberté",
+      "lat": 48.81,
+      "lon": 2.37,
+      "id": "communaute-emmaus-liberte",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-liberte/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausLiberte"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs du Cher (Bourges, Vierzon, Saint-Amand)",
+      "lat": 47.05,
+      "lon": 2.32,
+      "id": "communaute-emmaus-du-cher-bourges-vierzon-saint-amand",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-du-cher-bourges-vierzon-saint-amand/",
+      "reseaux": {
+        "site": "https://www.emmaus-du-cher.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100064627580708"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Allier (Moulins)",
+      "lat": 46.56,
+      "lon": 3.33,
+      "id": "communaute-emmaus-allier-moulins",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-allier-moulins/",
+      "reseaux": {
+        "site": "https://www.emmaus-allier.com",
+        "facebook": "https://www.facebook.com/emmausallier/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs 54",
+      "lat": 48.67,
+      "lon": 6.19,
+      "id": "communaute-emmaus-54",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-54/",
+      "reseaux": {
+        "site": "https://www.emmaus54.fr",
+        "facebook": "https://www.facebook.com/54emmaus"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs 24 (Périgueux)",
+      "lat": 45.2,
+      "lon": 0.69,
+      "id": "communaute-emmaus-24-perigueux",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-24-perigueux/",
+      "reseaux": {
+        "site": "https://www.emmaus24.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100067321692546"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Vallée de l’Oison (Elbeuf / Evreux)",
+      "lat": 49.26,
+      "lon": 1.05,
+      "id": "communaute-emmaus-delbeuf",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-delbeuf/",
+      "reseaux": {
+        "site": "https://emmaus-elbeuf.com",
+        "facebook": "https://www.facebook.com/emmaus.elbeuf/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Dennemont",
+      "lat": 49.02,
+      "lon": 1.68,
+      "id": "communaute-emmaus-de-dennemont",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-dennemont/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100079202780942"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Courthezon",
+      "lat": 44.11,
+      "lon": 4.89,
+      "id": "communaute-emmaus-de-courthezon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-courthezon/",
+      "reseaux": {
+        "site": "https://www.emmaus84.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100068138315560"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs du Clermontois",
+      "lat": 49.4,
+      "lon": 2.46,
+      "id": "communaute-emmaus-du-clermontois",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-du-clermontois/",
+      "reseaux": {
+        "site": "https://emmausduclermontois.fr",
+        "facebook": "https://www.facebook.com/emmausduclermontois"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Cholet",
+      "lat": 47.03,
+      "lon": -0.89,
+      "id": "communaute-emmaus-cholet",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-cholet/",
+      "reseaux": {
+        "site": "https://www.emmaus-cholet.org/",
+        "facebook": "https://www.facebook.com/emmaus.cholet/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Cherbourg",
+      "lat": 49.66,
+      "lon": -1.69,
+      "id": "communaute-emmaus-cherbourg",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-cherbourg/",
+      "reseaux": {
+        "site": "https://www.emmaus-cherbourg.org",
+        "facebook": "https://www.facebook.com/emmausducotentin"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Châtellerault",
+      "lat": 46.77,
+      "lon": 0.47,
+      "id": "communaute-emmaus-chatellerault",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-chatellerault/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus.chatelleraudais/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Charleville",
+      "lat": 49.73,
+      "lon": 4.88,
+      "id": "communaute-emmaus-de-charleville",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-charleville/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Chambéry",
+      "lat": 45.6,
+      "lon": 5.88,
+      "id": "communaute-emmaus-de-chambery",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-chambery/",
+      "reseaux": {
+        "site": "https://www.emmaus73.fr",
+        "facebook": "https://www.facebook.com/emmaus73.fr/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Châlons-en-Champagne",
+      "lat": 48.99,
+      "lon": 4.56,
+      "id": "communaute-emmaus-de-chalons-en-champagne",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-chalons-en-champagne/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/people/Emmaus-Châlons-Courtisols/100064625984543/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Cernay",
+      "lat": 47.8,
+      "lon": 7.16,
+      "id": "communaute-emmaus-de-cernay",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-cernay/",
+      "reseaux": {
+        "site": "https://www.emmaus-cernay68.org",
+        "facebook": "https://www.facebook.com/emmauscernay"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Caen",
+      "lat": 49.31,
+      "lon": -0.41,
+      "id": "communaute-emmaus-de-caen",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-caen/",
+      "reseaux": {
+        "site": "https://emmaus14.com",
+        "facebook": "https://www.facebook.com/profile.php?id=100067151815836"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Cabriès",
+      "lat": 43.43,
+      "lon": 5.38,
+      "id": "communaute-emmaus-de-cabries",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-cabries/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmausaixcabries/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Brie",
+      "lat": 48.39,
+      "lon": 2.91,
+      "id": "communaute-emmaus-de-brie",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-brie/",
+      "reseaux": {
+        "site": "https://www.emmausbrie.org"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Brest",
+      "lat": 48.4,
+      "lon": -4.41,
+      "id": "communaute-emmaus-de-brest",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-brest/"
+    },
+    {
+      "nom": "Communauté Emmaüs de Bourgoin-Jallieu",
+      "lat": 45.6,
+      "lon": 5.26,
+      "id": "communaute-emmaus-de-bourgoin-jallieu",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bourgoin-jallieu/",
+      "reseaux": {
+        "site": "https://emmaus-bourgoin.org",
+        "facebook": "https://www.facebook.com/EmmausBourgoinJallieu"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Bourg-en-Bresse / Servas",
+      "lat": 46.13,
+      "lon": 5.16,
+      "id": "communaute-emmaus-de-bourg-en-bresse-servas",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bourg-en-bresse-servas/",
+      "reseaux": {
+        "site": "https://emmausbourgservas.org",
+        "facebook": "https://www.facebook.com/emmaus.servas.bourg"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Boulogne-sur-Mer / Côte d'Opale",
+      "lat": 50.7,
+      "lon": 1.64,
+      "id": "communaute-emmaus-de-boulogne-sur-mer-cote-dopale",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-boulogne-sur-mer-cote-dopale/",
+      "reseaux": {
+        "site": "https://www.emmaus-boulogne.com",
+        "facebook": "https://www.facebook.com/Emmauscotedopale"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Bougival",
+      "lat": 48.88,
+      "lon": 2.12,
+      "id": "communaute-emmaus-de-bougival",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bougival/",
+      "reseaux": {
+        "site": "https://emmaus-bougival.fr",
+        "facebook": "https://www.facebook.com/emmaus.bougival"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Aquitaine",
+      "lat": 44.95,
+      "lon": -0.62,
+      "id": "communaute-emmaus-aquitaine",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-aquitaine/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/people/Communaute-Emmaüs-Parempuyre/100068772863251/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Bogy",
+      "lat": 45.28,
+      "lon": 4.78,
+      "id": "communaute-emmaus-de-bogy",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bogy/",
+      "reseaux": {
+        "site": "https://emmausbogy.org",
+        "facebook": "https://www.facebook.com/profile.php?id=100063221410819"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Béziers",
+      "lat": 43.4,
+      "lon": 3.33,
+      "id": "communaute-emmaus-de-beziers",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-beziers/",
+      "reseaux": {
+        "site": "https://www.emmausbeziers.fr",
+        "facebook": "https://www.facebook.com/emmausbeziers"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Besançon",
+      "lat": 47.21,
+      "lon": 6,
+      "id": "communaute-emmaus-de-besancon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-besancon/",
+      "reseaux": {
+        "site": "https://www.emmaus-besancon.fr",
+        "facebook": "https://www.facebook.com/emmausbesancon25/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Berry-au-Bac",
+      "lat": 49.4,
+      "lon": 3.9,
+      "id": "communaute-emmaus-de-berry-au-bac",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-berry-au-bac/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmausReims.Berryofficiel/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Bernes-sur-Oise",
+      "lat": 49.15,
+      "lon": 2.29,
+      "id": "communaute-emmaus-de-bernes-sur-oise",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bernes-sur-oise/",
+      "reseaux": {
+        "site": "https://www.emmaus95.fr/",
+        "facebook": "https://www.facebook.com/emmaus.bernessuroise"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs de Bayonne",
+      "lat": 43.52,
+      "lon": -1.42,
+      "id": "communaute-emmaus-de-bayonne",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-de-bayonne/",
+      "reseaux": {
+        "site": "https://emmaus-bayonne-tarnos.fr",
+        "facebook": "https://www.facebook.com/emmaustarnos40"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Autun",
+      "lat": 46.86,
+      "lon": 4.17,
+      "id": "communaute-emmaus-autun",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-autun/",
+      "reseaux": {
+        "site": "https://www.emmaus-autunois.com"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Aurillac",
+      "lat": 44.91,
+      "lon": 2.44,
+      "id": "communaute-emmaus-aurillac",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-aurillac/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/EmmausCantal/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Auch",
+      "lat": 43.69,
+      "lon": 0.61,
+      "id": "communaute-emmaus-auch",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-auch/"
+    },
+    {
+      "nom": "Communauté Emmaüs Arles",
+      "lat": 43.67,
+      "lon": 4.59,
+      "id": "communaute-emmaus-arles",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-arles/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100067188146234&ref=tn_tnmn"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Annemasse",
+      "lat": 46.18,
+      "lon": 6.28,
+      "id": "communaute-emmaus-annemasse",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-annemasse/",
+      "reseaux": {
+        "site": "https://www.emmaus74.net",
+        "facebook": "https://www.facebook.com/emmaus.annemasse"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Angoulême",
+      "lat": 45.61,
+      "lon": 0.07,
+      "id": "communaute-emmaus-angouleme",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-angouleme/",
+      "reseaux": {
+        "site": "https://www.emmaus-charente.org",
+        "facebook": "https://www.facebook.com/emmaus.angouleme.cognac/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Angers",
+      "lat": 47.46,
+      "lon": -0.68,
+      "id": "communaute-emmaus-angers",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-angers/",
+      "reseaux": {
+        "site": "https://emmaus-angers.fr",
+        "facebook": "https://www.facebook.com/emmaus49/"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Alençon",
+      "lat": 48.44,
+      "lon": 0.06,
+      "id": "communaute-emmaus-alencon",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-alencon/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/profile.php?id=100067672855728"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Albi",
+      "lat": 43.89,
+      "lon": 2.33,
+      "id": "communaute-emmaus-albi",
+      "url": "https://emmaus-france.org/groupe/communaute-emmaus-albi/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/Emmaus.albi"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Amiens",
+      "lat": 49.9,
+      "lon": 2.35,
+      "id": "11495",
+      "url": "https://emmaus-france.org/groupe/11495/",
+      "reseaux": {
+        "facebook": "https://www.facebook.com/emmaus80"
+      }
+    },
+    {
+      "nom": "Communauté Emmaüs Agen",
+      "lat": 44.2,
+      "lon": 0.64,
+      "id": "structure-d4insertion-d4agen",
+      "url": "https://emmaus-france.org/groupe/structure-d4insertion-d4agen/",
+      "reseaux": {
+        "site": "https://www.emmaus47.fr/",
+        "facebook": "https://www.facebook.com/emmausagen"
+      }
+    },
+    {
+      "nom": "Comité d'amis de Chalon-sur-Saône",
+      "lat": 46.81,
+      "lon": 4.86,
+      "id": "comite-damis-de-chalon-sur-saone",
+      "url": "https://emmaus-france.org/groupe/comite-damis-de-chalon-sur-saone/",
+      "reseaux": {
+        "site": "https://emmauschalon.wixsite.com",
+        "facebook": "https://www.facebook.com/Emmaüs-Chalon-Sur-Saône-1585549808400411"
+      }
+    }
+  ],
+  "presentation": "https://emmaus-france.org/qui-sommes-nous/"
+}

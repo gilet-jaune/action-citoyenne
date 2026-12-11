@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "oxfam_france",
+  "nom": "Oxfam France",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "economie",
+    "international"
+  ],
+  "formats": [],
+  "causes": [
+    "justice_sociale",
+    "solidarite_precarite",
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Section française du mouvement Oxfam : lutte contre les inégalités et la pauvreté, plaidoyer et actions de terrain.",
+    "en": "French branch of the Oxfam movement: fighting inequality and poverty through advocacy and field action."
+  },
+  "reseaux": {
+    "site": "https://www.oxfamfrance.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/oxfamfrance/",
+    "facebook": "https://www.facebook.com/OxfamFrance",
+    "bluesky": "https://bsky.app/profile/oxfamfrance.bsky.social",
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": "https://www.tiktok.com/@oxfam.france",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.oxfamfrance.org/soutenir-nos-actions/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.oxfamfrance.org/devenir-benevole/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.oxfamfrance.org/qui-sommes-nous/"
+}

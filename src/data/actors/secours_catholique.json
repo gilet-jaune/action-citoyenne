@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "secours_catholique",
+  "nom": "Secours Catholique – Caritas France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social"
+  ],
+  "formats": [],
+  "causes": [
+    "solidarite_precarite",
+    "migrations_exil",
+    "logement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Association caritative d'origine catholique, présente dans tous les départements, qui lutte contre la pauvreté et l'exclusion.",
+    "en": "Charitable association of Catholic origin, present in every département, working against poverty and exclusion."
+  },
+  "reseaux": {
+    "site": "https://www.secours-catholique.org",
+    "youtube": "https://www.youtube.com/user/SecoursCathTV",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Secours.Catholique.Caritas.france",
+    "bluesky": "https://bsky.app/profile/caritasfrance.bsky.social",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://fr.linkedin.com/company/secours-catholique-france",
+    "tiktok": "https://www.tiktok.com/@caritasfrance",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.secours-catholique.org/soutenir/faire-un-don",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.secours-catholique.org/agir/devenir-benevole"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.secours-catholique.org/qui-sommes-nous"
+}

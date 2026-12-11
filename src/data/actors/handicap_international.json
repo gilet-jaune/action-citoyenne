@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "handicap_international",
+  "nom": "Handicap International – Humanité & Inclusion",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "international",
+    "droits_humains"
+  ],
+  "formats": [],
+  "causes": [
+    "handicap",
+    "droits_humains"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "ONG d’aide aux personnes handicapées et vulnérables dans les situations de pauvreté, de conflit et de catastrophe.",
+    "en": "NGO assisting people with disabilities and vulnerable groups in situations of poverty, conflict and disaster."
+  },
+  "reseaux": {
+    "site": "https://www.hi.org/fr",
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.hi.org/fr/faire-un-don",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}

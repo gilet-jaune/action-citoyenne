@@ -614,7 +614,16 @@ const clientStrings = {
       }
       if (!fitted && pts.length) {
         fitted = true;
-        map.fitBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 6 });
+        // Cadrage initial sur l'endroit où se trouve l'essentiel des points : quelques pins isolés
+        // (outre-mer, étranger) ne doivent pas dézoomer toute la carte. Ils restent accessibles en dézoomant.
+        const core = (vals: number[]) => {
+          const s = [...vals].sort((a, b) => a - b);
+          const cut = s.length >= 20 ? Math.floor(s.length * 0.04) : 0;
+          return [s[cut], s[s.length - 1 - cut]];
+        };
+        const [la0, la1] = core(pts.map((p) => p[0]));
+        const [lo0, lo1] = core(pts.map((p) => p[1]));
+        map.fitBounds(L.latLngBounds([la0, lo0], [la1, lo1]), { padding: [40, 40], maxZoom: 6 });
       }
       const noPoint = [...visible].filter((c) => !hasPoint(c));
       const located = visible.size - noPoint.length;

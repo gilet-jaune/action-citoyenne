@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "wwf_france",
+  "nom": "WWF France",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement"
+  ],
+  "formats": [],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Section française du WWF, organisation de protection de la nature et de l’environnement.",
+    "en": "French branch of WWF, a nature and environment conservation organisation."
+  },
+  "reseaux": {
+    "site": "https://www.wwf.fr",
+    "youtube": "https://www.youtube.com/user/WWFFrance",
+    "instagram": "https://www.instagram.com/wwffrance/",
+    "facebook": "https://www.facebook.com/WWFFrance/",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://x.com/WWFFRANCE",
+    "linkedin": "https://www.linkedin.com/company/wwf-france/",
+    "tiktok": "https://www.tiktok.com/@wwf_france",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.wwf.fr/s-engager/en-donnant",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : FONDS MONDIAL POUR LA NATURE FRANCE (WWF FRANCE)) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "302518667",
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.wwf.fr/a-propos/qui-sommes-nous/adn-du-wwf"
+}

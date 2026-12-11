@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "atd_quart_monde",
+  "nom": "ATD Quart Monde France",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social",
+    "droits_humains"
+  ],
+  "formats": [],
+  "causes": [
+    "solidarite_precarite",
+    "droits_humains"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Mouvement de lutte contre la grande pauvreté fondé en 1957, qui agit avec les personnes en situation de pauvreté, notamment par ses groupes locaux.",
+    "en": "Movement against extreme poverty founded in 1957, working with people living in poverty, notably through local groups."
+  },
+  "reseaux": {
+    "site": "https://www.atd-quartmonde.fr",
+    "youtube": "https://www.youtube.com/channel/UCIGpedPUvBjyLJ4rba2QvzA",
+    "instagram": "https://www.instagram.com/atdqm/",
+    "facebook": "https://www.facebook.com/ATDQM",
+    "bluesky": "https://bsky.app/profile/atdqm.bsky.social",
+    "mastodon": null,
+    "x": "https://x.com/ATDQM",
+    "linkedin": "https://www.linkedin.com/company/mouvement-international-atd-quart-monde/",
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.atd-quartmonde.fr/nous-soutenir/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "adherer",
+      "url": "https://www.atd-quartmonde.fr/nous-soutenir/adherer/"
+    },
+    {
+      "type": "benevolat",
+      "url": "https://www.atd-quartmonde.fr/se-mobiliser/agir-sur-le-terrain/"
+    },
+    {
+      "type": "rejoindre_groupe",
+      "url": "https://www.atd-quartmonde.fr/qui-sommes-nous/agir-pres-de-chez-moi/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier. Identifiants proposés par l'API ouverte Recherche d'entreprises le 2026-12-11 (nom au registre : MOUVEMENT ATD QUART MONDE) : correspondance à confirmer par le mainteneur.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": "775663149",
+  "rna": "W751003066",
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.atd-quartmonde.fr/qui-sommes-nous/"
+}

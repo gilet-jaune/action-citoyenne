@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "secours_populaire",
+  "nom": "Secours populaire français",
+  "type": "association",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social"
+  ],
+  "formats": [],
+  "causes": [
+    "solidarite_precarite"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Association de solidarité fondée en 1945, qui agit contre la pauvreté et l’exclusion en France et dans le monde.",
+    "en": "Solidarity association founded in 1945, working against poverty and exclusion in France and worldwide."
+  },
+  "reseaux": {
+    "site": "https://www.secourspopulaire.fr",
+    "youtube": "https://www.youtube.com/secourspopulaire",
+    "instagram": "https://www.instagram.com/secourspop",
+    "facebook": "https://www.facebook.com/secourspopulaire",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/secourspop",
+    "linkedin": "https://www.linkedin.com/company/secours-populaire-fran%C3%A7ais",
+    "tiktok": "https://www.tiktok.com/@secourspop",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://www.secourspopulaire.fr/agir-avec-nous/faire-un-don/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "benevolat",
+      "url": "https://www.secourspopulaire.fr/agir-avec-nous/etre-benevole/devenir-benevole/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par le mainteneur (2026-12-11) comme grande organisation connue. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Le lien de don est celui de la page de soutien du site officiel. Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "demande du mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.secourspopulaire.fr/qui-sommes-nous/"
+}
