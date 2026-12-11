@@ -110,3 +110,34 @@ export function parseState(search: string): FilterState {
   for (const [k, param] of TOGGLES) s.toggles[k] = p.get(param) === '1';
   return s;
 }
+
+export interface Counts {
+  selects: Record<SelectKey, Record<string, number>>;
+  groups: Record<GroupKey, Record<string, number>>;
+  /** Nombre de résultats si on activait ce bouton (ou nombre actuel s'il l'est déjà). */
+  toggles: Record<ToggleKey, number>;
+}
+
+/**
+ * Compteurs de facettes « disjonctifs » : pour chaque liste de choix, nombre de résultats obtenus avec tous les AUTRES
+ * filtres actifs, mais sans les choix de cette liste elle-même (sinon cocher une case ferait tomber toutes les autres à zéro).
+ */
+export function facetCounts(items: { card: CardData; words?: string[] }[], s: FilterState): Counts {
+  const tokens = tokensOf(s.q);
+  const run = (st: FilterState) => items.filter((i) => cardMatches(i.card, st, tokens, i.words)).map((i) => i.card);
+  const tally = (cards: CardData[], pick: (c: CardData) => string[]) => {
+    const out: Record<string, number> = {};
+    for (const c of cards) for (const v of pick(c)) out[v] = (out[v] ?? 0) + 1;
+    return out;
+  };
+  const counts: Counts = {
+    selects: { type: {}, portee: {}, langue: {} },
+    groups: { metier: {}, format: {}, theme: {}, cause: {}, participer: {} },
+    toggles: { cagnotte: 0, verified: 0, nolieu: 0 },
+  };
+  const selectValue: Record<SelectKey, (c: CardData) => string[]> = { type: (c) => [c.type], portee: (c) => [c.portee], langue: (c) => c.langue };
+  for (const k of SELECTS) counts.selects[k] = tally(run({ ...s, selects: { ...s.selects, [k]: '' } }), selectValue[k]);
+  for (const k of GROUPS) counts.groups[k] = tally(run({ ...s, groups: { ...s.groups, [k]: [] } }), (c) => c[k]);
+  for (const [k] of TOGGLES) counts.toggles[k] = run({ ...s, toggles: { ...s.toggles, [k]: true } }).length;
+  return counts;
+}

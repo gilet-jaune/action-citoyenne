@@ -104,6 +104,11 @@ const clientStrings = {
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
   removeFilter: t.filters.remove,
+  clearAll: t.filters.clearAll,
+  clearGroupOf: t.filters.clearGroupOf,
+  resultsWord: t.filters.resultsWord,
+  query: t.filters.query,
+  offmap: t.offmap,
   shared: t.filters.shared,
   mapHintCtrl: t.mapHintCtrl,
   mapHintMac: t.mapHintMac,
@@ -136,6 +141,11 @@ const clientStrings = {
   <section aria-label={t.mapLabel}>
     <div id="map" role="region" aria-label={t.mapLabel}></div>
     <p class="hint" id="mapinfo"></p>
+    <details id="offmap" class="offmap" hidden>
+      <summary id="offmap-title"></summary>
+      <p class="hint" id="offmap-hint"></p>
+      <div id="offmap-body"></div>
+    </details>
     <p class="hint legend">{t.mapLegend}</p>
   </section>
 
@@ -152,9 +162,9 @@ const clientStrings = {
       </button>
     </div>
     <div class="quick">
-      <label class="chip"><input type="checkbox" id="cagnotte" /><span>{t.filters.withFunding}</span></label>
-      <label class="chip"><input type="checkbox" id="verified" /><span>{t.filters.verifiedOnly}</span></label>
-      <label class="chip"><input type="checkbox" id="nolieu" /><span>{t.filters.noPlace}</span></label>
+      <label class="chip"><input type="checkbox" id="cagnotte" /><span><span class="lbl">{t.filters.withFunding}</span> <span class="n"></span></span></label>
+      <label class="chip"><input type="checkbox" id="verified" /><span><span class="lbl">{t.filters.verifiedOnly}</span> <span class="n"></span></span></label>
+      <label class="chip"><input type="checkbox" id="nolieu" /><span><span class="lbl">{t.filters.noPlace}</span> <span class="n"></span></span></label>
     </div>
     <div id="filters-panel" class="panel-grid" hidden>
       <div class="selects wide">
@@ -179,27 +189,32 @@ const clientStrings = {
       </div>
       <fieldset>
         <legend>{t.filters.metier}</legend>
-        {data.legende.metiers.map((v) => <label class="chip"><input type="checkbox" name="metier" value={v} /><span>{L(v)}</span></label>)}
+        <button type="button" class="link-btn clear-group" data-group="metier" hidden>{t.filters.clearGroup}</button>
+        {data.legende.metiers.map((v) => <label class="chip"><input type="checkbox" name="metier" value={v} /><span><span class="lbl">{L(v)}</span> <span class="n"></span></span></label>)}
       </fieldset>
       <fieldset>
         <legend>{t.filters.format}</legend>
-        {data.legende.formats.map((v) => <label class="chip"><input type="checkbox" name="format" value={v} /><span>{L(v)}</span></label>)}
+        <button type="button" class="link-btn clear-group" data-group="format" hidden>{t.filters.clearGroup}</button>
+        {data.legende.formats.map((v) => <label class="chip"><input type="checkbox" name="format" value={v} /><span><span class="lbl">{L(v)}</span> <span class="n"></span></span></label>)}
       </fieldset>
       <fieldset class="wide">
         <legend>{t.filters.theme}</legend>
+        <button type="button" class="link-btn clear-group" data-group="theme" hidden>{t.filters.clearGroup}</button>
         {
           data.legende.thematiques_proposees
             .filter((x) => x !== 'a_determiner')
-            .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span>{L(v)}</span></label>)
+            .map((v) => <label class="chip"><input type="checkbox" name="theme" value={v} /><span><span class="lbl">{L(v)}</span> <span class="n"></span></span></label>)
         }
       </fieldset>
       <fieldset class="wide">
         <legend>{t.filters.cause}</legend>
-        {data.legende.causes.map((v) => <label class="chip"><input type="checkbox" name="cause" value={v} /><span>{L(v)}</span></label>)}
+        <button type="button" class="link-btn clear-group" data-group="cause" hidden>{t.filters.clearGroup}</button>
+        {data.legende.causes.map((v) => <label class="chip"><input type="checkbox" name="cause" value={v} /><span><span class="lbl">{L(v)}</span> <span class="n"></span></span></label>)}
       </fieldset>
       <fieldset class="wide">
         <legend>{t.filters.participate}</legend>
-        {data.legende.participation.map((v) => <label class="chip"><input type="checkbox" name="participer" value={v} /><span>{L(v)}</span></label>)}
+        <button type="button" class="link-btn clear-group" data-group="participer" hidden>{t.filters.clearGroup}</button>
+        {data.legende.participation.map((v) => <label class="chip"><input type="checkbox" name="participer" value={v} /><span><span class="lbl">{L(v)}</span> <span class="n"></span></span></label>)}
         <p class="hint">
           {t.filters.volunteerHint}
           <a href="https://www.jeveuxaider.gouv.fr/organisations" rel="noopener noreferrer" target="_blank">JeVeuxAider.gouv.fr</a>
@@ -215,6 +230,11 @@ const clientStrings = {
       <button type="button" id="share" class="link-btn">{t.filters.share}</button>
       <button type="button" id="reset" class="link-btn">{t.filters.reset}</button>
     </span>
+  </div>
+
+  <div id="empty" class="empty" hidden>
+    <p>{t.filters.noResults}</p>
+    <button type="button" class="btn" id="empty-reset">{t.filters.clearAll}</button>
   </div>
 
   <main id="list">
@@ -297,7 +317,7 @@ const clientStrings = {
   <script>
     import L from '../lib/leaflet-global';
     import 'leaflet.markercluster';
-    import { GROUPS, SELECTS, TOGGLES, cardMatches, parseState, rank, serializeState, tokensOf, type CardData, type FilterState } from '../lib/filters';
+    import { GROUPS, SELECTS, TOGGLES, cardMatches, facetCounts, parseState, rank, serializeState, tokensOf, type CardData, type FilterState } from '../lib/filters';
 
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -629,6 +649,42 @@ const clientStrings = {
       const located = visible.size - noPoint.length;
       const national = noPoint.filter((c) => ['nationale', 'internationale'].includes(c.dataset.portee ?? '')).length;
       $('mapinfo').textContent = f(S.mapInfo, { located, national, unknown: noPoint.length - national });
+      renderOffMap(noPoint);
+    }
+
+    // Acteurs sans repère sur la carte (portée nationale, internationale ou lieu non renseigné) : liste cliquable sous la carte,
+    // qui suit les filtres. Les liens ouvrent la fiche comme ceux des cartes.
+    function renderOffMap(noPoint: HTMLElement[]) {
+      const box = $('offmap') as unknown as HTMLDetailsElement;
+      const body = $('offmap-body');
+      body.replaceChildren();
+      box.hidden = noPoint.length === 0;
+      $('offmap-title').textContent = f(S.offmap.title, { n: noPoint.length });
+      $('offmap-hint').textContent = S.offmap.hint;
+      const sorted = [...noPoint].sort((x, y) => order.get(x)! - order.get(y)!);
+      const wide = (c: HTMLElement) => ['nationale', 'internationale'].includes(c.dataset.portee ?? '');
+      for (const [title, group] of [
+        [S.offmap.national, sorted.filter(wide)],
+        [S.offmap.unknown, sorted.filter((c) => !wide(c))],
+      ] as [string, HTMLElement[]][]) {
+        if (!group.length) continue;
+        const h = document.createElement('h3');
+        h.textContent = `${title} (${group.length})`;
+        const ul = document.createElement('ul');
+        ul.className = 'offmap-list';
+        for (const c of group) {
+          const src = c.querySelector('a.open') as HTMLAnchorElement;
+          const a = document.createElement('a');
+          a.className = 'open';
+          a.dataset.id = c.id;
+          a.href = src.getAttribute('href')!;
+          a.textContent = c.querySelector('h2')!.textContent;
+          const li = document.createElement('li');
+          li.append(a);
+          ul.append(li);
+        }
+        body.append(h, ul);
+      }
     }
 
     // Panneau de filtres (replié par défaut), filtres actifs retirables, pastille du nombre de filtres.
@@ -639,18 +695,21 @@ const clientStrings = {
       panel.hidden = !open;
       toggle.setAttribute('aria-expanded', String(open));
     });
+    const labelOf = (i: HTMLInputElement) => (i.closest('label')?.querySelector('.lbl')?.textContent ?? i.value).trim();
     function renderActive() {
       const box = $('active');
       box.replaceChildren();
       const items: { label: string; undo: () => void }[] = [];
+      const q = $('q').value.trim();
       for (const id of ['type', 'portee', 'langue']) {
         const el = $(id) as unknown as HTMLSelectElement;
-        if (el.value) items.push({ label: el.selectedOptions[0].textContent!.trim(), undo: () => (el.value = '') });
+        if (el.value) items.push({ label: el.selectedOptions[0].dataset.label ?? el.selectedOptions[0].textContent!.trim(), undo: () => (el.value = '') });
       }
       for (const i of document.querySelectorAll<HTMLInputElement>('#filters input[type=checkbox]:checked')) {
-        items.push({ label: (i.closest('label')?.textContent ?? i.value).trim(), undo: () => (i.checked = false) });
+        items.push({ label: labelOf(i), undo: () => (i.checked = false) });
       }
-      for (const it of items) {
+      const chips = q ? [{ label: f(S.query, { q }), undo: () => ($('q').value = '') }, ...items] : items;
+      for (const it of chips) {
         const b = document.createElement('button');
         b.type = 'button';
         b.className = 'active-chip';
@@ -659,13 +718,59 @@ const clientStrings = {
         b.addEventListener('click', () => {
           it.undo();
           apply();
+          $('q').focus();
         });
         box.append(b);
       }
-      box.hidden = items.length === 0;
+      if (chips.length > 1) {
+        const all = document.createElement('button');
+        all.type = 'button';
+        all.className = 'link-btn clear-all';
+        all.textContent = S.clearAll;
+        all.addEventListener('click', clearAll);
+        box.append(all);
+      }
+      box.hidden = chips.length === 0;
+      $('reset').hidden = chips.length === 0;
       const badge = $('filter-count');
       badge.textContent = String(items.length);
       badge.hidden = items.length === 0;
+      // « Effacer » par liste de choix, visible seulement quand elle a des choix.
+      document.querySelectorAll<HTMLButtonElement>('.clear-group').forEach((b) => {
+        b.hidden = !document.querySelector(`input[name=${b.dataset.group}]:checked`);
+        b.setAttribute('aria-label', f(S.clearGroupOf, { name: b.closest('fieldset')!.querySelector('legend')!.textContent!.trim() }));
+      });
+    }
+    function clearAll() {
+      ($('filters') as unknown as HTMLFormElement).reset();
+      apply();
+      $('q').focus();
+    }
+    // Compteurs : nombre de résultats que donnerait chaque choix ; un choix sans résultat est grisé (sauf s'il est déjà coché).
+    function renderCounts(st: FilterState) {
+      const c = facetCounts([...cards].map((el) => dataOf.get(el)!), st);
+      const setChip = (i: HTMLInputElement, n: number) => {
+        const slot = i.closest('label')!.querySelector('.n')!;
+        slot.replaceChildren(String(n));
+        const sr = document.createElement('span');
+        sr.className = 'sr-only';
+        sr.textContent = ` ${S.resultsWord}`;
+        slot.append(sr);
+        i.closest('label')!.classList.toggle('is-empty', n === 0);
+        i.disabled = n === 0 && !i.checked;
+      };
+      for (const name of GROUPS) document.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((i) => setChip(i, c.groups[name][i.value] ?? 0));
+      for (const [id] of TOGGLES) setChip($(id), c.toggles[id]);
+      for (const id of SELECTS) {
+        const el = $(id) as unknown as HTMLSelectElement;
+        for (const o of el.options) {
+          o.dataset.label ??= o.textContent!.trim();
+          if (!o.value) continue;
+          const n = c.selects[id][o.value] ?? 0;
+          o.textContent = `${o.dataset.label} (${n})`;
+          o.disabled = n === 0 && o.value !== el.value;
+        }
+      }
     }
 
     // Données de chaque carte, lues une fois pour toutes ; la logique de recherche est dans src/lib/filters.ts.
@@ -740,7 +845,9 @@ const clientStrings = {
       const rk = (c: HTMLElement) => rank(dataOf.get(c)!.card.name, tokens);
       list.append(...[...cards].sort((x, y) => rk(x) - rk(y) || order.get(x)! - order.get(y)!));
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
+      $('empty').hidden = visible.size > 0;
       renderActive();
+      renderCounts(st);
       writeUrl(st);
       drawMarkers(visible);
     }
@@ -797,10 +904,15 @@ const clientStrings = {
       } else apply();
     });
     $('filters').addEventListener('submit', (e) => e.preventDefault());
-    $('reset').addEventListener('click', () => {
-      ($('filters') as unknown as HTMLFormElement).reset();
-      apply();
-    });
+    $('reset').addEventListener('click', clearAll);
+    $('empty-reset').addEventListener('click', clearAll);
+    document.querySelectorAll<HTMLButtonElement>('.clear-group').forEach((b) =>
+      b.addEventListener('click', () => {
+        document.querySelectorAll<HTMLInputElement>(`input[name=${b.dataset.group}]:checked`).forEach((i) => (i.checked = false));
+        apply();
+        b.closest('fieldset')!.querySelector<HTMLInputElement>('input:not(:disabled)')?.focus();
+      }),
+    );
     $('share').addEventListener('click', async () => {
       const url = location.origin + location.pathname + location.search;
       const btn = $('share');

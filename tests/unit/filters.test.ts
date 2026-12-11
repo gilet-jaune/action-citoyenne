@@ -143,3 +143,34 @@ describe('adresse partageable', () => {
     expect(parseState('q=anticor').q).toBe('anticor');
   });
 });
+
+import { facetCounts, type CardData as Card } from '../../src/lib/filters';
+
+describe('compteurs de facettes', () => {
+  const mk = (over: Partial<Card>): { card: Card } => ({
+    card: { name: 'x', search: 'x', type: 'ong', portee: 'nationale', langue: ['fr'], theme: [], format: [], metier: [], cause: [], participer: [], cagnotte: false, verified: false, hasPoint: true, ...over },
+  });
+  const items = [mk({ cause: ['climat'], theme: ['environnement'] }), mk({ cause: ['climat', 'logement'] }), mk({ cause: ['logement'], type: 'association' }), mk({ cagnotte: true })];
+
+  it('compte chaque valeur sans filtre', () => {
+    const c = facetCounts(items, emptyState());
+    expect(c.groups.cause).toEqual({ climat: 2, logement: 2 });
+    expect(c.selects.type).toEqual({ ong: 3, association: 1 });
+    expect(c.toggles.cagnotte).toBe(1);
+  });
+
+  it('ne compte pas la liste elle-même : cocher « climat » laisse « logement » disponible', () => {
+    const s = emptyState();
+    s.groups.cause = ['climat'];
+    const c = facetCounts(items, s);
+    expect(c.groups.cause).toEqual({ climat: 2, logement: 2 });
+  });
+
+  it('tient compte des autres filtres', () => {
+    const s = emptyState();
+    s.selects.type = 'association';
+    const c = facetCounts(items, s);
+    expect(c.groups.cause).toEqual({ logement: 1 });
+    expect(c.selects.type).toEqual({ ong: 3, association: 1 });
+  });
+});
