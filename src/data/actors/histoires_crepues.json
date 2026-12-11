@@ -15,15 +15,17 @@
   "formats": [
     "video"
   ],
-  "causes": [],
+  "causes": [
+    "antiracisme"
+  ],
   "categorisation_a_valider": true,
   "lieux": [],
   "langues": [
     "fr"
   ],
   "description": {
-    "fr": null,
-    "en": null
+    "fr": "Média indépendant d'histoires coloniales et d'antiracisme, qui propose des outils pour comprendre l'histoire coloniale, le racisme et leurs effets dans le présent.",
+    "en": "Independent media on colonial history and anti-racism, offering tools to understand colonial history, racism and their effects today."
   },
   "reseaux": {
     "site": "https://histoirescrepues.fr",
@@ -52,7 +54,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Site officiel et page « Nous soutenir » consultés le 2026-12-11 (don Donorbox). Identifiants des réseaux repris de Wikidata (à confirmer sur les pages officielles). Sujets et statut à documenter à partir de la présentation officielle. Statut juridique, financement, thématiques et portée à vérifier. Site officiel (histoirescrepues.fr) confirmé par le mainteneur le 2026-12-11.",
+    "notes": "Signalé par le mainteneur dans une liste de médias (2026-12-11). Site officiel et page « Nous soutenir » consultés le 2026-12-11 (don Donorbox). Identifiants des réseaux repris de Wikidata (à confirmer sur les pages officielles). Sujets et statut à documenter à partir de la présentation officielle. Statut juridique, financement, thématiques et portée à vérifier. Site officiel (histoirescrepues.fr) confirmé par le mainteneur le 2026-12-11. Description reprise de la présentation du site officiel (consulté le 2026-12-11). Cause « antiracisme » : le site se présente comme média « d'antiracisme ».",
     "alerte_juridique": false
   },
   "source_signalement": "fourni par l'utilisateur",
