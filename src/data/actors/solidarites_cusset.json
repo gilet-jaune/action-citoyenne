@@ -42,9 +42,9 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://www.solidarites-cusset.org/soutenir-lile-egalite/",
+    "statut": "a_verifier"
   },
   "participer": [
     {
@@ -60,7 +60,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Site fourni par l'utilisateur, consulté le 2026-11-27. Se présente comme un collectif d'habitant·es de Cusset et alentours, né au premier confinement (2020), activités auto-gérées et ouvertes à toutes et tous autour du lieu « l'Île Égalité » ; assemblée hebdomadaire le jeudi à 18h ; agenda public. Facebook et Instagram liés depuis la page d'accueil. Aucun lien de don repéré sur la page d'accueil. Adresse e-mail de contact du collectif non reprise. Statut juridique (association déclarée ou non) et financement à vérifier. Description reprise de la présentation du site officiel (consulté le 2026-12-11).",
+    "notes": "Site fourni par l'utilisateur, consulté le 2026-11-27. Se présente comme un collectif d'habitant·es de Cusset et alentours, né au premier confinement (2020), activités auto-gérées et ouvertes à toutes et tous autour du lieu « l'Île Égalité » ; assemblée hebdomadaire le jeudi à 18h ; agenda public. Facebook et Instagram liés depuis la page d'accueil. Aucun lien de don repéré sur la page d'accueil. Adresse e-mail de contact du collectif non reprise. Statut juridique (association déclarée ou non) et financement à vérifier. Description reprise de la présentation du site officiel (consulté le 2026-12-11). Lien de financement : page « Nous soutenir » du site du collectif (appel à dons pour l'Île Égalité), consultée le 2026-12-11. Cette page renvoie vers un formulaire HelloAsso de l'association « Cusset en commun » : lien non repris ici, structure destinataire à confirmer par le mainteneur.",
     "alerte_juridique": false
   },
   "source_signalement": "fourni par l'utilisateur",

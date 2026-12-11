@@ -30,15 +30,15 @@
     "threads": null
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "autre",
+    "url": "https://next.ink/subs/",
+    "statut": "a_verifier"
   },
   "verification": {
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé). Lien de financement : page d'abonnement du site officiel (lien « Premium » de la page d'accueil), consultée le 2026-12-11.",
     "alerte_juridique": false
   },
   "source_signalement": "membre de La Presse Libre",
