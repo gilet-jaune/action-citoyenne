@@ -13,11 +13,11 @@ Une cagnotte n'est affichée que si `cagnotte.url` est renseigné ; passer `veri
 ## Ajouter une langue
 Le site est multilingue (français par défaut à la racine, autres langues sous `/<code>/`).
 
-1. Copier `src/i18n/locales/en.ts` en `src/i18n/locales/<code>.ts` et traduire. **Une traduction partielle suffit** : toute clé absente retombe sur le français.
+1. Copier `src/i18n/locales/en.json` en `src/i18n/locales/<code>.json` et traduire (ne pas toucher aux clés ni aux `{variables}`). **Une traduction partielle suffit** : toute clé absente retombe sur le français. Le français (`fr.json`) est la référence.
    `slugs` définit les URL localisées (ex. `/de/uber-uns/`).
 2. Dans `src/i18n/index.ts` : importer le fichier, l'ajouter à `TRANSLATIONS` et à `LANG_META`
    (`locale`, `nativeName`, `dir: 'ltr' | 'rtl'`, `switchLabel`).
-3. `npm run build`.
+3. `npm run validate` : signale les clés inconnues, les `{variables}` modifiées ou manquantes (erreurs) et le pourcentage traduit ; puis `npm run build`.
 
 Routes, balises `hreflang`, sitemap, sélecteur de langue et sens d'écriture (RTL) sont dérivés de cette configuration.
 

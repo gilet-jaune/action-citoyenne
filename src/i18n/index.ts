@@ -1,13 +1,20 @@
 /**
  * Configuration i18n. Pour ajouter une langue :
- *   1. créer src/i18n/locales/<code>.ts (traduction partielle acceptée : le français sert de repli)
+ *   1. copier src/i18n/locales/en.json en src/i18n/locales/<code>.json et traduire (traduction partielle acceptée : le français sert de repli ;
+ *      `npm run validate` vérifie les clés et les {variables})
  *   2. l'enregistrer dans TRANSLATIONS et LANG_META ci-dessous
  * Routes, hreflang, sitemap, sélecteur de langue et sens d'écriture en découlent automatiquement.
  */
-import { fr } from './locales/fr';
-import { en } from './locales/en';
+import frJson from './locales/fr.json';
+import enJson from './locales/en.json';
 
-export type Translation = typeof fr;
+/** Section de la page À propos. */
+export type Section = { h: string; p?: string[]; ul?: string[]; links?: { label: string; href: string }[] };
+
+/** Forme de tous les textes : celle du fichier français (langue de référence), avec deux précisions que JSON ne peut pas exprimer. */
+export type Translation = Omit<typeof frJson, 'about' | 'labels'> & { about: Section[]; labels: Record<string, string> };
+const fr = frJson as unknown as Translation;
+const en = enJson as unknown as DeepPartial<Translation>;
 export type DeepPartial<T> = { [K in keyof T]?: T[K] extends object ? (T[K] extends unknown[] ? T[K] : DeepPartial<T[K]>) : T[K] };
 
 export const DEFAULT_LANG = 'fr';
