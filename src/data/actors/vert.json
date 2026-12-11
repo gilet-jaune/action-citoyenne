@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "vert",
+  "nom": "Vert",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": "nationale",
+  "thematique": [
+    "environnement"
+  ],
+  "formats": [
+    "article",
+    "video"
+  ],
+  "causes": [
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média indépendant sur l’écologie, en accès libre et sans publicité, financé principalement par les dons de ses lecteurs.",
+    "en": "Independent media on ecology, free to read and ad-free, funded mainly by reader donations."
+  },
+  "reseaux": {
+    "site": "https://vert.eco",
+    "youtube": "https://www.youtube.com/channel/UCQvVZr4LCFW94hLuzLkiNfQ",
+    "instagram": "https://www.instagram.com/vert_le_media/",
+    "facebook": "https://www.facebook.com/vertlemedia/",
+    "bluesky": "https://bsky.app/profile/did:plc:ittis6mfcchi54qe7m7d5mun",
+    "mastodon": null,
+    "x": null,
+    "linkedin": "https://www.linkedin.com/company/vertlemedia/",
+    "tiktok": "https://www.tiktok.com/@vert_le_media",
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "autre",
+    "url": "https://vert.eco/soutenir/",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://vert.eco/les-newsletters/"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte cité dans une publication Instagram du compte @onsemobilise (liste de 10 médias présentée comme non exhaustive, sur 4 images dont 2 de texte seulement), partagée par le mainteneur le 2026-12-11. Site officiel consulté le 2026-12-11 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée). Se présente comme financé majoritairement par les dons de ses lecteurs, sans publicité, avec le statut d'entreprise solidaire de presse d'information (à vérifier sur les pages officielles). La publication le classe dans « Écologie ». Statut juridique, financement, thématiques et portée à vérifier.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "publication Instagram partagée par le mainteneur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://vert.eco/qui-sommes-nous/"
+}
