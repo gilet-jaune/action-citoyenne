@@ -109,6 +109,7 @@ const clientStrings = {
   mapHintMac: t.mapHintMac,
   mapHintTouch: t.mapHintTouch,
   details: t.actor.details,
+  lang,
   fragments: `${base}/fragment/${lang}/`,
   netLabels: Object.fromEntries(NETWORKS),
   partLabels: Object.fromEntries(data.legende.participation.map((k) => [k, L(k)])),
@@ -414,6 +415,109 @@ const clientStrings = {
         paintTheme();
       })
       .catch(() => ($('mapinfo').textContent = S.mapUnavailable));
+
+    // Étiquettes de la carte : régions et départements (contours + noms) et villes, tirées de fichiers statiques du site
+    // (voir scripts/build-map-data.mjs). Aucune requête externe. Les villes les plus importantes passent
+    // en premier ; une étiquette qui en chevaucherait une déjà placée est omise. Décoratif : masqué aux lecteurs d'écran.
+    type Place = { n: string; f?: string; lat: number; lon: number; z: number; c?: 1 };
+    const labelPane = map.createPane('labels');
+    labelPane.style.zIndex = '450';
+    labelPane.style.pointerEvents = 'none';
+    labelPane.setAttribute('aria-hidden', 'true');
+    const labels = L.layerGroup().addTo(map);
+    let places: Place[] = [];
+    let regions: { nom: string; lat: number; lon: number }[] = [];
+    let depts: { nom: string; code: string; lat: number; lon: number }[] = [];
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let regionLayer: any = null;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let deptLayer: any = null;
+    let deptRequested = false;
+    // Échelle d'affichage selon le niveau de zoom : régions d'abord, départements en s'approchant.
+    const SCALE = {
+      regionOutline: 4, // contours des régions (conservés ensuite)
+      regionNames: [4.5, 7], // noms des régions, remplacés par les départements en zoomant
+      deptOutline: 6.5, // contours des départements (fichier chargé à ce moment-là)
+      deptNames: 7, // noms des départements
+    };
+    const outlineColor = () => css('--line-strong') || css('--line');
+    const paintOutlines = () => {
+      regionLayer?.setStyle({ color: outlineColor() });
+      deptLayer?.setStyle({ color: outlineColor() });
+    };
+    function loadDepartments() {
+      if (deptRequested) return;
+      deptRequested = true;
+      fetch(`${base}/map-departments.json`)
+        .then((r) => r.json())
+        .then((g) => {
+          depts = g.features.map((f: { properties: { nom: string; code: string; lat: number; lon: number } }) => f.properties);
+          deptLayer = L.geoJSON(g, { style: { weight: 0.9, fill: false, dashArray: '1 4', lineCap: 'round', opacity: 0.8 }, interactive: false });
+          paintOutlines();
+          drawLabels();
+        })
+        .catch(() => {
+          /* facultatif */
+        });
+    }
+    const labelIcon = (cls: string, text: string) =>
+      L.divIcon({ className: `maplabel ${cls}`, html: cls.startsWith('city') ? `<i></i><span>${text}</span>` : `<span>${text}</span>`, iconSize: [0, 0] });
+    function drawLabels() {
+      labels.clearLayers();
+      const zoom = map.getZoom();
+      const bounds = map.getBounds().pad(0.1);
+      const taken: [number, number, number, number][] = [];
+      const free = (x: number, y: number, w: number, h: number) =>
+        !taken.some(([a, b, c, d]) => x < c && x + w > a && y < d && y + h > b) && !!taken.push([x, y, x + w, y + h]);
+      const addCity = (c: Place) => {
+        const name = S.lang === 'fr' ? (c.f ?? c.n) : c.n;
+        const p = map.latLngToContainerPoint([c.lat, c.lon]);
+        const w = name.length * 6.6 + 14;
+        if (free(p.x - 4, p.y - 8, w, 16)) L.marker([c.lat, c.lon], { pane: 'labels', interactive: false, keyboard: false, icon: labelIcon(c.c ? 'city capital' : 'city', name) }).addTo(labels);
+      };
+      const shown = places.filter((c) => (c.z <= zoom - 0.8 || (c.c && zoom >= 2.5)) && bounds.contains([c.lat, c.lon]));
+      // Priorité : capitales, noms de régions, autres villes (déjà triées par importance), puis noms de départements.
+      shown.filter((c) => c.c).forEach(addCity);
+      const addArea = (cls: string, nom: string, lat: number, lon: number, charW: number) => {
+        const p = map.latLngToContainerPoint([lat, lon]);
+        const w = nom.length * charW;
+        if (free(p.x - w / 2, p.y - 8, w, 16)) L.marker([lat, lon], { pane: 'labels', interactive: false, keyboard: false, icon: labelIcon(cls, nom) }).addTo(labels);
+      };
+      if (zoom >= SCALE.regionNames[0] && zoom < SCALE.regionNames[1]) {
+        for (const r of regions) if (bounds.contains([r.lat, r.lon])) addArea('region', r.nom, r.lat, r.lon, 7.4);
+      }
+      shown.filter((c) => !c.c).forEach(addCity);
+      if (zoom >= SCALE.deptNames) {
+        for (const x of depts) if (bounds.contains([x.lat, x.lon])) addArea('dept', x.nom, x.lat, x.lon, 6.2);
+      }
+      // Contours : régions dès SCALE.regionOutline, départements dès SCALE.deptOutline (chargés à la demande).
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const toggle = (layer: any, on: boolean) => {
+        if (!layer) return;
+        if (on && !map.hasLayer(layer)) layer.addTo(map);
+        if (!on && map.hasLayer(layer)) map.removeLayer(layer);
+      };
+      if (zoom >= SCALE.deptOutline) loadDepartments();
+      toggle(deptLayer, zoom >= SCALE.deptOutline);
+      toggle(regionLayer, zoom >= SCALE.regionOutline);
+      regionLayer?.bringToFront();
+    }
+    map.on('zoomend moveend', drawLabels);
+    Promise.all([
+      fetch(`${base}/map-places.json`).then((r) => r.json()),
+      fetch(`${base}/map-regions.json`).then((r) => r.json()),
+    ])
+      .then(([p, g]) => {
+        places = p;
+        regions = g.features.map((f: { properties: { nom: string; lat: number; lon: number } }) => f.properties);
+        regionLayer = L.geoJSON(g, { style: { weight: 1.1, fill: false, dashArray: '5 4' }, interactive: false });
+        paintOutlines();
+        new MutationObserver(paintOutlines).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+        drawLabels();
+      })
+      .catch(() => {
+        /* étiquettes facultatives : la carte reste utilisable sans elles */
+      });
 
     function drawMarkers(visible: Set<HTMLElement>) {
       markers.clearLayers();

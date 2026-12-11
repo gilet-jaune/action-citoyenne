@@ -48,6 +48,7 @@ Si une structure fait l'objet d'une procédure (dissolution, enquête), mettre `
 - Les mainteneurs vérifient chaque lien de financement avant de passer l'entrée en `verifiee`.
 
 ## Maintenance
+- `node scripts/build-map-data.mjs` : régénère les étiquettes de la carte (`public/map-places.json`, `public/map-regions.json`, `public/map-departments.json`) depuis Natural Earth et france-geojson. À lancer à la main, rarement ; le site publié ne contacte jamais ces sources.
 - `npm run test:unit` : tests unitaires (Vitest) de la logique de recherche et des filtres (`src/lib/filters.ts` : accents, fautes de frappe, combinaison des critères, adresse partageable). `npm test` lance les unitaires puis les tests navigateur.
 - `npm run test:full` : construit le site puis lance les tests dans un vrai navigateur (`tests/`) : recherche, filtres et adresse partageable, carte, fiches, formulaire de contribution, téléphone (Pixel 7 émulé) et accessibilité (WCAG 2.1 A/AA, thèmes clair et sombre, via axe). En local ils utilisent votre Chrome ; la CI (`test.yml`) installe Chromium. Aucun test n'accède à Internet : les requêtes externes sont bloquées, et un test vérifie qu'aucun hôte externe n'est contacté avant un clic.
 - `npm run health` : vérifie les liens (site, YouTube, financement, participation) et, pour les entrées avec `siren`, le statut au registre officiel. Écrit `health-report.md` ; ne modifie aucune donnée.

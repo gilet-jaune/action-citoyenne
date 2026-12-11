@@ -40,6 +40,16 @@ const enAbout: Section[] = [
     links: [{ label: 'On manifeste: guides and resources for demonstrating in France (in French)', href: 'https://onmanifeste.fr' }],
   },
   {
+    h: 'Map data',
+    p: [
+      'The map works without any external service: country outlines and cities come from Natural Earth (public domain), and French regions and departments, overseas included, from IGN (Admin Express) via the gregoiredavid/france-geojson repository, under the Licence Ouverte 2.0. These files are copied onto this site; no visitor is tracked by a map provider.',
+    ],
+    links: [
+      { label: 'Natural Earth', href: 'https://www.naturalearthdata.com/' },
+      { label: 'france-geojson (regions, IGN data, Licence Ouverte 2.0)', href: 'https://github.com/gregoiredavid/france-geojson' },
+    ],
+  },
+  {
     h: 'Who can be listed',
     p: ['An entry is included when, to our knowledge:'],
     ul: [

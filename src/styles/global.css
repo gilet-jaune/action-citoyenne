@@ -291,6 +291,14 @@ ul.pop { margin: 0.3rem 0 0; padding-inline-start: 1.1rem; }
 .pop-p { margin: 0.3rem 0 0; font-size: 0.85rem; }
 .pop-crumb { margin: 0 0 0.25rem; }
 .pin, .gpin, .cluster { border: 0; background: none; }
+.maplabel { border: 0; background: none; pointer-events: none; white-space: nowrap; font-family: var(--font); color: var(--muted); }
+.maplabel span { position: absolute; transform: translateY(-50%); text-shadow: 0 0 3px var(--land), 0 0 3px var(--land), 0 0 2px var(--land), 0 0 2px var(--land); }
+.maplabel.city span { left: 7px; font-size: 11.5px; font-weight: 500; }
+.maplabel.city i { position: absolute; left: -2.5px; top: -2.5px; width: 5px; height: 5px; border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 1.5px var(--land); }
+.maplabel.capital span { font-weight: 700; color: var(--fg); }
+.maplabel.capital i { width: 7px; height: 7px; left: -3.5px; top: -3.5px; border-radius: 1px; transform: rotate(45deg); background: var(--fg); }
+.maplabel.dept span { left: 0; transform: translate(-50%, -50%); font-size: 10.5px; font-style: italic; opacity: 0.85; }
+.maplabel.region span { left: 0; transform: translate(-50%, -50%); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; opacity: 0.75; }
 .pin { position: relative; color: var(--accent); }
 .pin svg { display: block; fill: currentColor; stroke: var(--surface); stroke-width: 1.5; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.4)); }
 .pin svg circle { fill: var(--surface); stroke: none; }

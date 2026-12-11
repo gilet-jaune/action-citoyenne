@@ -118,7 +118,45 @@ test('les pins se regroupent en grappes qui se séparent au zoom', async ({ page
     await page.keyboard.down('Control');
     await page.mouse.wheel(0, -120);
     await page.keyboard.up('Control');
-    await page.waitForTimeout(120);
+    await page.waitForTimeout(400);
   }
   await expect.poll(() => page.locator('#map .pin, #map .gpin').count()).toBeGreaterThan(3);
+});
+
+test('la carte nomme villes et régions sans service externe, et en affiche plus en zoomant', async ({ page }) => {
+  const external = trackExternal(page);
+  await page.goto('/');
+  await expect(page.locator('#map .maplabel.capital', { hasText: 'Paris' })).toBeAttached();
+  await expect(page.locator('#map .maplabel.region span').first()).toBeVisible();
+  const before = await page.locator('#map .maplabel.city').count();
+  const box = (await page.locator('#map').boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  for (let i = 0; i < 4; i++) {
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -120);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(150);
+  }
+  await expect.poll(() => page.locator('#map .maplabel.city').count()).toBeGreaterThan(before);
+  expect([...external], 'aucun hôte externe').toEqual([]);
+});
+
+test('régions puis départements selon le zoom ; fichier des départements chargé seulement en s’approchant', async ({ page }) => {
+  const requested: string[] = [];
+  page.on('request', (r) => /map-/.test(r.url()) && requested.push(r.url().split('/').pop()!));
+  await page.goto('/');
+  await expect(page.locator('#map .maplabel.region span').first()).toBeVisible();
+  expect(requested).not.toContain('map-departments.json');
+  await expect(page.locator('#map .maplabel.dept')).toHaveCount(0);
+  const box = (await page.locator('#map').boundingBox())!;
+  await page.mouse.move(box.x + box.width * 0.55, box.y + box.height * 0.45);
+  for (let i = 0; i < 5; i++) {
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -120);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(500);
+  }
+  await expect.poll(() => page.locator('#map .maplabel.dept').count()).toBeGreaterThan(5);
+  await expect(page.locator('#map .maplabel.region')).toHaveCount(0); // remplacés par les départements
+  expect(requested).toContain('map-departments.json');
 });

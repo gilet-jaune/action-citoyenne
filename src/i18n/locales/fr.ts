@@ -39,6 +39,16 @@ const frAbout: Section[] = [
     links: [{ label: 'On manifeste : guides et ressources pour manifester en France', href: 'https://onmanifeste.fr' }],
   },
   {
+    h: 'Données de la carte',
+    p: [
+      "La carte fonctionne sans service externe : les contours des pays viennent de Natural Earth (domaine public), les villes de Natural Earth (« Populated places », domaine public) et les régions et départements français, y compris d'outre-mer, de l'IGN (Admin Express), via le dépôt gregoiredavid/france-geojson, sous Licence Ouverte 2.0. Ces fichiers sont copiés sur ce site ; aucun visiteur n'est tracé par un fournisseur de cartes.",
+    ],
+    links: [
+      { label: 'Natural Earth', href: 'https://www.naturalearthdata.com/' },
+      { label: 'france-geojson (régions, données IGN, Licence Ouverte 2.0)', href: 'https://github.com/gregoiredavid/france-geojson' },
+    ],
+  },
+  {
     h: 'Qui peut figurer',
     p: ['Une entrée est retenue lorsque, à notre connaissance :'],
     ul: [
