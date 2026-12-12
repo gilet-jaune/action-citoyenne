@@ -146,6 +146,12 @@ fieldset { position: relative; margin: 0; padding: 0; border: 0; display: flex; 
 legend { width: 100%; padding: 0; margin-bottom: 0.35rem; color: var(--muted); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
 .badge { flex: none; padding: 2px 9px; border: 1px solid var(--line-strong); border-radius: 99px; font-size: 0.7rem; font-weight: 600; white-space: nowrap; }
 .badge.verifiee { border-color: var(--ok); color: var(--ok); }
+.status-legend { margin: 0 0 1rem; font-size: 0.88rem; color: var(--muted); }
+.status-legend summary { cursor: pointer; width: fit-content; }
+.status-legend dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 0.9rem; align-items: start; margin: 0.6rem 0; }
+.status-legend dt, .status-legend dd { margin: 0; }
+.status-legend .badge { display: inline-block; }
+@media (max-width: 560px) { .status-legend dl { grid-template-columns: 1fr; } }
 .badge.a_verifier { border-color: var(--warn); color: var(--warn); }
 .hint { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.8rem; }
 .muted { color: var(--muted); font-size: 0.9rem; }

@@ -107,3 +107,13 @@ test('les groupes locaux viennent de l’API, pas de la page', async ({ page }) 
   await page.locator('#map').scrollIntoViewIfNeeded();
   await expect.poll(() => page.locator('#map .cluster').count()).toBeGreaterThan(3);
 });
+
+test('une légende explique les statuts, en français et en anglais', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.card .badge').first()).toHaveAttribute('title', /.{20,}/);
+  await page.click('.status-legend summary');
+  await expect(page.locator('.status-legend dd').first()).toContainText('pas encore contrôlée');
+  await expect(page.locator('.status-legend .badge')).toHaveCount(3);
+  await page.goto('/en/');
+  await expect(page.locator('.status-legend summary')).toContainText('To verify');
+});

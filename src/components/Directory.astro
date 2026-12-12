@@ -250,6 +250,20 @@ const clientStrings = {
     </span>
   </div>
 
+  <details class="status-legend">
+    <summary>{t.statusLegend.summary}</summary>
+    <p>{t.statusLegend.intro}</p>
+    <dl>
+      {(['a_verifier', 'verifiee', 'fermee'] as const).map((k) => (
+        <>
+          <dt><span class={`badge ${k}`}>{L(k)}</span></dt>
+          <dd>{t.statusLegend[k]}</dd>
+        </>
+      ))}
+    </dl>
+    <p><a href={`${base}${pathFor('about', lang)}`}>{t.statusLegend.more}</a></p>
+  </details>
+
   <div id="empty" class="empty" hidden>
     <p>{t.filters.noResults}</p>
     <button type="button" class="btn" id="empty-reset">{t.filters.clearAll}</button>
@@ -283,7 +297,7 @@ const clientStrings = {
           >
             <header class="card-head">
               <h2><a class="open" data-id={e.id} href={actorHref(e.id)}>{e.nom}</a></h2>
-              <span class={`badge ${e.verification.statut}`}>{L(e.verification.statut)}</span>
+              <span class={`badge ${e.verification.statut}`} title={(t.statusLegend as Record<string, string>)[e.verification.statut]}>{L(e.verification.statut)}</span>
             </header>
             <p class="kind">
               {L(e.type)}
