@@ -67,7 +67,9 @@ Les pages `/acteur/<id>/` proposent YouTube (dernières vidéos), Instagram, Fac
 
 Le build publie, sous `/api/v1/`, des fichiers JSON/CSV en lecture seule : `index.json` (point d'entrée), `actors.json`, `actors/<id>.json`, `groups.json`, `facets.json`, `actors.csv`. Le code est dans `src/pages/api/v1/` ; **la liste des champs publiés est dans `src/lib/api.ts`** (`publicActor`, `publicGroup`) : tout nouveau champ de fiche reste privé tant qu'on ne l'y ajoute pas. Ne jamais y exposer les notes de vérification, le vérificateur, l'origine du signalement ni les extraits Wikipédia ; `tests/unit/api.test.ts` le vérifie, ainsi que l'absence d'adresse électronique et de numéro de téléphone. La licence des données (**Licence Ouverte 2.0**) et son périmètre se règlent dans `src/lib/site.ts` (`DATA_LICENCE`, `DATA_SCOPE`). Un changement incompatible crée un nouveau dossier (`/api/v2/`) au lieu de modifier `v1`.
 
-## Licence des données et contributions
+## Licence du code, licence des données, contributions
+
+Le **code** est sous **GNU AGPL v3 ou ultérieure** (fichier `LICENSE`) : en proposant une modification du code, vous acceptez qu'elle soit publiée sous cette licence.
 
 Les données publiées (fiches, API) sont sous **Licence Ouverte 2.0**, avec attribution. Le mainteneur n'est pas propriétaire des contenus décrits : la licence ne couvre que la sélection, la structure et les textes rédigés pour l'annuaire. Les noms, logos, liens et contenus des acteurs, et les listes reprises de sites tiers, gardent leurs droits d'origine.
 

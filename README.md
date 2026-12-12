@@ -23,3 +23,8 @@ Routes, balises `hreflang`, sitemap, sélecteur de langue et sens d'écriture (R
 
 Côté données, `langues` (codes ISO 639-1 des langues de publication) alimente le filtre « Langue du contenu » ;
 `description` accepte un texte court par code de langue (`{ "fr": "…", "en": "…" }`, repli sur le français).
+
+## Licences
+
+- **Code** (ce dépôt : site, scripts, tests) : **GNU AGPL v3 ou ultérieure**, voir [`LICENSE`](LICENSE). Qui modifie ce code et le met en ligne comme service doit en publier le code source modifié sous la même licence. Les dépendances gardent leurs propres licences.
+- **Données** (fiches, fichiers de `/api/v1/`) : **Licence Ouverte 2.0**, avec attribution, dans les limites décrites dans [`CONTRIBUTING.md`](CONTRIBUTING.md#licence-du-code-licence-des-données-contributions) : les contenus des acteurs décrits gardent leurs droits d'origine.
