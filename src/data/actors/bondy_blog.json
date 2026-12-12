@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "bondy_blog",
+  "nom": "Bondy Blog",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "social"
+  ],
+  "formats": [
+    "article"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média en ligne qui se présente comme racontant les quartiers depuis 2005.",
+    "en": "Online outlet that describes itself as telling the story of working-class neighbourhoods since 2005."
+  },
+  "reseaux": {
+    "site": null,
+    "youtube": null,
+    "instagram": "https://www.instagram.com/bondy.blog",
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "helloasso",
+    "url": "https://www.helloasso.com/associations/bondy-blog/formulaires/4",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-12-12. Bio : « Média en ligne qui raconte les quartiers depuis 2005 », avec un appel à soutenir « les voix des quartiers populaires » par un lien HelloAsso affiché dans la bio (repris tel quel ; la bio indique un second lien non consulté). Site officiel, statut juridique, financement, thématiques et portée à vérifier. Coordonnées de contact de la bio volontairement omises.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}
