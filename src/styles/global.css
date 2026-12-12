@@ -249,11 +249,11 @@ a[aria-disabled='true'] { opacity: 0.45; pointer-events: none; }
 .part a { color: var(--cause); }
 /* Type d'acteur : liseré de couleur à gauche (le type reste écrit en toutes lettres, la couleur est un repère en plus). */
 .card { border-inline-start: 4px solid var(--tc, var(--line)); }
-.card[data-type='media_independant'], .card[data-type='journaliste_independant'] { --tc: var(--t-media); }
-.card[data-type='createur_contenu'] { --tc: var(--t-creator); }
-.card[data-type='association'] { --tc: var(--t-asso); }
-.card[data-type='ong'] { --tc: var(--t-ong); }
-.card[data-type='collectif_citoyen'] { --tc: var(--t-collectif); }
+[data-type='media_independant'], [data-type='journaliste_independant'] { --tc: var(--t-media); }
+[data-type='createur_contenu'] { --tc: var(--t-creator); }
+[data-type='association'] { --tc: var(--t-asso); }
+[data-type='ong'] { --tc: var(--t-ong); }
+[data-type='collectif_citoyen'] { --tc: var(--t-collectif); }
 .card .desc { display: -webkit-box; -webkit-line-clamp: 4; line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 /* Sur les cartes, « Soutenir » reste discret (contour) ; le bouton plein est réservé à la fiche détaillée. */
 .card .donate { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
@@ -268,7 +268,7 @@ a[aria-disabled='true'] { opacity: 0.45; pointer-events: none; }
 details > summary { padding-block: 0.35rem; }
 
 /* ---- 6. Fiche acteur et dialogue --------------------------------------- */
-dialog#actor-dialog { width: min(660px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--fg); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35); }
+dialog#actor-dialog { width: min(780px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--fg); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35); }
 dialog#actor-dialog::backdrop { background: rgba(10, 10, 8, 0.6); backdrop-filter: blur(2px); }
 #actor-dialog-body { padding: 1.2rem 1.3rem 1.1rem; }
 .dlg-close { position: sticky; top: 8px; z-index: 2; float: inline-end; width: 38px; height: 38px; margin: 8px 8px -46px 0; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); font-size: 1.4rem; line-height: 1; cursor: pointer; }
@@ -276,6 +276,18 @@ dialog#actor-dialog::backdrop { background: rgba(10, 10, 8, 0.6); backdrop-filte
 .actor-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; padding-inline-end: 44px; }
 .actor-name { margin: 0; font-size: 1.45rem; }
 .actor-name:focus { outline: none; }
+/* Fiche : « Suivre » et « Financer » côte à côte sur écran large ; la vérification, plus discrète, ferme la fiche. */
+.actor-main { display: grid; gap: 0 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 700px) {
+  .actor-main { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .actor-main > * { grid-column: 1 / -1; }
+  .actor-main > .s-follow { grid-column: 1; }
+  .actor-main > .s-fund { grid-column: 2; }
+}
+#actor-dialog .actor { border-inline-start: 4px solid var(--tc, var(--line)); padding-inline-start: 1rem; }
+.actor .desc { margin: 0.7rem 0 0; font-size: 1rem; }
+.s-verify { margin-top: 1.2rem; padding-top: 0.2rem; border-top: 1px solid var(--line); }
+.s-verify p { margin: 0.3rem 0; color: var(--muted); font-size: 0.85rem; }
 .actor h3 { margin: 1.2rem 0 0.4rem; color: var(--muted); font-size: 0.76rem; letter-spacing: 0.06em; text-transform: uppercase; }
 .actor .meta { margin: 0.35rem 0; color: var(--muted); font-size: 0.88rem; }
 .netlist { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }

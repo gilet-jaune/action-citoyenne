@@ -92,7 +92,7 @@ const items = [
 ].filter(Boolean) as { kind: string; network: string; src: string; open: string }[];
 ---
 
-<article class={`actor${embeds ? ' with-embeds' : ''}`} data-id={e.id}>
+<article class={`actor${embeds ? ' with-embeds' : ''}`} data-id={e.id} data-type={e.type}>
   <div class="actor-main">
   <header class="actor-head">
     <H class="actor-name" tabindex="-1">{e.nom}</H>
@@ -125,7 +125,7 @@ const items = [
     )
   }
 
-  <section>
+  <section class="s-follow">
     <h3>{A.follow}</h3>
     <ul class="netlist">
       {
@@ -149,7 +149,7 @@ const items = [
     </ul>
   </section>
 
-  <section>
+  <section class="s-fund">
     <h3>{A.fund}</h3>
     {
       funding ? (
@@ -245,7 +245,7 @@ const items = [
     )
   }
 
-  <section>
+  <section class="s-verify">
     <h3>{A.verifyTitle}</h3>
     <p>{e.verification.statut === 'verifiee' ? A.verified : A.notVerified}</p>
     {
