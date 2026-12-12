@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "contrechamp",
+  "nom": "Contrechamp",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "metropole": "Marseille"
+  },
+  "portee": null,
+  "thematique": [
+    "manifestations",
+    "information_generale"
+  ],
+  "formats": [
+    "photo",
+    "video"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Marseille",
+      "pays": "France",
+      "lat": 43.3,
+      "lon": 5.37
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média indépendant basé à Marseille, créé fin 2026 par trois personnes qui ne se sentaient pas représentées par les médias conventionnels : « notre regard sur les luttes auxquelles nous prenons part ». Photos et vidéos de mobilisations, surtout à Marseille.",
+    "en": "Independent outlet based in Marseille, created in late 2026 by three people who did not feel represented by conventional media: “our view of the struggles we take part in”. Photos and videos of mobilisations, mostly in Marseille."
+  },
+  "reseaux": {
+    "site": null,
+    "youtube": null,
+    "instagram": "https://www.instagram.com/contrechamp.press",
+    "facebook": null,
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-12-12. Catégorie « Médias », bio « Média indépendant — Images . Récits . Luttes — Marseille », sans lien. Publication de présentation « Qui sommes-nous ? » (27 octobre 2026) : le média dit être né du sentiment de ne pas être représenté par les médias conventionnels, porté par trois personnes aux parcours différents (enseignement, droit, études), « notre regard sur les luttes auxquelles nous prenons part » ; noms non repris. Publication du 28 octobre : mentorat, accompagnement et permanences juridiques proposés aux lycéen·nes et étudiant·es en période de luttes et de répression, sur message privé Instagram (pas de lien). Recherches du 2026-12-12 : aucun site, cagnotte ni autre réseau (Bluesky, TikTok, X sans compte correspondant) ; contrechamp.press ne répond pas ; les autres « Contrechamp » trouvés (contrechamp.org, contrechamp.net, l'émission de Mediapart, un compte TikTok culturel) sont des projets distincts, non repris. Contenu récent : photos et vidéos de rassemblements et de mobilisations à Marseille (lycées, hommages, grève), et quelques sujets nationaux. Thématiques et formats déduits des publications visibles, à confirmer. « Indépendant » est une auto-déclaration ; statut juridique, financement et ligne éditoriale non vérifiés. Moyen de soutien à identifier ; aucun lien de financement repris faute de page du média.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": null
+}
