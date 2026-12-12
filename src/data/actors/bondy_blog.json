@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "bondy_blog",
+  "nom": "Bondy Blog",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": null,
+    "metropole": null
+  },
+  "portee": null,
+  "thematique": [
+    "social"
+  ],
+  "formats": [
+    "article",
+    "podcast"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média en ligne né en 2005 : des reportages et des récits des quartiers populaires, avec une rédaction ouverte à tous et des ateliers d'éducation aux médias.",
+    "en": "Online outlet created in 2005: reports and stories from working-class neighbourhoods, with a newsroom open to all and media-education workshops."
+  },
+  "reseaux": {
+    "site": "https://www.bondyblog.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/bondy.blog",
+    "facebook": "https://www.facebook.com/bondyblog.fr",
+    "bluesky": null,
+    "mastodon": null,
+    "x": "https://twitter.com/LeBondyBlog",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": "https://www.threads.com/@bondy.blog"
+  },
+  "cagnotte": {
+    "plateforme": "helloasso",
+    "url": "https://www.helloasso.com/associations/bondy-blog/formulaires/4",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte Instagram fourni par l'utilisateur, puis site officiel consulté le 2026-12-12. Instagram : bio « Média en ligne qui raconte les quartiers depuis 2005 » et deux liens (campagne de dons HelloAsso, site). Site : page « Qui sommes-nous ? » (média né en 2005 après les révoltes urbaines de novembre 2005, créé à l'initiative du magazine suisse L'Hebdo ; rédaction d'une vingtaine de reporters, pas tous journalistes professionnels ; éducation aux médias avec ateliers scolaires et masterclass depuis 2007) ; page « Soutenez-nous » dont le bouton « Je fais un don » mène au même formulaire HelloAsso. Liens sociaux repris du pied de page du site. Statut juridique (association), financement, portée et thématiques à vérifier. Coordonnées de contact et noms de personnes volontairement omis.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}
