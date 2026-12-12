@@ -6,7 +6,6 @@ import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Resources from './Resources.astro';
 import Icon from './Icon.astro';
-import { groupSlug, hasOwnContent, type LocalGroup } from '../lib/groups';
 import { NETWORKS, pathFor, getUi, fmt, type Lang } from '../i18n';
 
 interface Props {
@@ -46,12 +45,6 @@ const tagsOf = (e: (typeof entries)[number]) => {
   ];
   return all.filter(([, x]) => !seen.has(x) && !!seen.add(x));
 };
-const groupsFor = (e: (typeof entries)[number]) =>
-  ((e.groupes_locaux ?? []) as LocalGroup[]).map((g) => ({
-    ...g,
-    slug: groupSlug(g),
-    page: hasOwnContent(g) ? `${base}${pathFor('group', lang, e.id, groupSlug(g))}` : null,
-  }));
 const nGroups = entries.reduce((n, e) => n + ((e.groupes_locaux ?? []) as unknown[]).length, 0);
 const nFunding = entries.filter((e) => e.cagnotte.url && !e.verification.alerte_juridique).length;
 const MAX_TAGS = 4;
@@ -103,6 +96,8 @@ const clientStrings = {
   mapInfo: t.mapInfo,
   mapUnavailable: t.mapUnavailable,
   groupPage: t.actor.groupPage,
+  near: t.near,
+  groupsUrl: `${base}/api/v1/groups.json`,
   removeFilter: t.filters.remove,
   clearAll: t.filters.clearAll,
   clearGroupOf: t.filters.clearGroupOf,
@@ -131,6 +126,14 @@ const clientStrings = {
       <li><strong>{nGroups}</strong> {t.stats.groups}</li>
       <li><strong>{nFunding}</strong> {t.stats.funding}</li>
     </ul>
+    <nav class="intents" aria-label={t.intents.title}>
+      <p class="intents-title">{t.intents.title}</p>
+      <ul>
+        <li><button type="button" class="intent" data-intent="suivre"><strong>{t.intents.follow}</strong><span>{t.intents.followHint}</span></button></li>
+        <li><button type="button" class="intent" data-intent="agir"><strong>{t.intents.participate}</strong><span>{t.intents.participateHint}</span></button></li>
+        <li><button type="button" class="intent" data-intent="cagnotte"><strong>{t.intents.fund}</strong><span>{t.intents.fundHint}</span></button></li>
+      </ul>
+    </nav>
     <div class="cta">
       <a class="btn primary" href={`${base}${pathFor('contribute', lang)}`}>{t.contribute.title}</a>
       <a class="btn" href={`${base}${pathFor('about', lang)}`}>{t.nav.about}</a>
@@ -164,7 +167,22 @@ const clientStrings = {
     <div class="quick">
       <label class="chip"><input type="checkbox" id="cagnotte" /><span><span class="lbl">{t.filters.withFunding}</span> <span class="n"></span></span></label>
       <label class="chip"><input type="checkbox" id="verified" /><span><span class="lbl">{t.filters.verifiedOnly}</span> <span class="n"></span></span></label>
+      <label class="chip"><input type="checkbox" id="suivre" /><span><span class="lbl">{t.filters.togFollow}</span> <span class="n"></span></span></label>
+      <label class="chip"><input type="checkbox" id="agir" /><span><span class="lbl">{t.filters.togAct}</span> <span class="n"></span></span></label>
       <label class="chip"><input type="checkbox" id="nolieu" /><span><span class="lbl">{t.filters.noPlace}</span> <span class="n"></span></span></label>
+    </div>
+    <div class="near">
+      <label class="field"><span>{t.near.label}</span>
+        <input type="text" id="near-input" list="near-list" autocomplete="off" placeholder={t.near.placeholder} aria-describedby="near-hint" />
+        <datalist id="near-list"></datalist>
+      </label>
+      <label class="field"><span>{t.near.radius}</span>
+        <select id="radius" disabled>
+          <option value="">{t.near.any}</option>
+          {[10, 25, 50, 100, 200].map((n) => <option value={String(n)}>{fmt(t.near.km, { n })}</option>)}
+        </select>
+      </label>
+      <p class="hint" id="near-hint">{t.near.hint}</p>
     </div>
     <div id="filters-panel" class="panel-grid" hidden>
       <div class="selects wide">
@@ -258,7 +276,8 @@ const clientStrings = {
             data-participer={part(e).map((a) => a.type).join(' ')}
             data-langue={e.langues.join(' ')}
             data-lieux={JSON.stringify(e.lieux)}
-            data-groupes={JSON.stringify(groupsFor(e))}
+            data-ngroupes={(e.groupes_locaux ?? []).length}
+            data-suivre={['media_independant', 'journaliste_independant', 'createur_contenu'].includes(e.type) ? '1' : '0'}
             data-cagnotte={hasFunding ? '1' : '0'}
             data-verified={e.verification.statut === 'verifiee' ? '1' : '0'}
           >
@@ -270,7 +289,7 @@ const clientStrings = {
               {L(e.type)}
               {e.portee && <> · {L(e.portee)}</>}
               {e.lieux.length > 0 && <> · {e.lieux.map((l) => l.nom).join(', ')}</>}
-              {e.langues.length > 0 && <> · {e.langues.map((l) => l.toUpperCase()).join('/')}</>}
+              {e.langues.length > 0 && <> · {e.langues.map((l) => l.toUpperCase()).join('/')}</>}<span class="dist"></span>
             </p>
             {text && <p class="desc" lang={e.description?.[lang] ? lang : 'fr'}>{text}</p>}
             <ul class="tags">
@@ -317,7 +336,7 @@ const clientStrings = {
   <script>
     import L from '../lib/leaflet-global';
     import 'leaflet.markercluster';
-    import { GROUPS, SELECTS, TOGGLES, cardMatches, facetCounts, parseState, rank, serializeState, tokensOf, type CardData, type FilterState } from '../lib/filters';
+    import { GROUPS, SELECTS, TOGGLES, cardMatches, facetCounts, norm, parseState, rank, serializeState, tokensOf, distanceTo, parseNear, type CardData, type FilterState } from '../lib/filters';
 
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -331,8 +350,11 @@ const clientStrings = {
     type Lieu = { nom: string; lat: number; lon: number };
     const lieuxOf = (c: HTMLElement) => JSON.parse(c.dataset.lieux ?? '[]') as Lieu[];
     type Groupe = { nom: string; lat: number; lon: number; url?: string | null; reseaux?: Record<string, string | null>; participer?: { type: string; url: string }[]; page?: string | null };
-    const groupsOf = (c: HTMLElement) => JSON.parse(c.dataset.groupes ?? '[]') as Groupe[];
-    const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || groupsOf(c).length > 0;
+    // Les groupes locaux ne sont pas dans la page : ils viennent de l'API statique (/api/v1/groups.json), chargée après l'affichage.
+    const groupsByActor = new Map<string, Groupe[]>();
+    let groupsReady = false;
+    const groupsOf = (c: HTMLElement) => groupsByActor.get(c.id) ?? [];
+    const hasPoint = (c: HTMLElement) => lieuxOf(c).length > 0 || Number(c.dataset.ngroupes ?? 0) > 0;
 
     const touch = L.Browser.mobile;
     const map = L.map('map', {
@@ -346,6 +368,7 @@ const clientStrings = {
       tap: false,
     }).setView([30, 10], 2);
     const container = map.getContainer();
+    for (const ev of ['pointerdown', 'wheel', 'keydown']) container.addEventListener(ev, () => (touched = true), { passive: true });
 
     // Pins et regroupements : tout est dessiné en CSS/SVG intégré, couleurs suivant le thème.
     const PIN =
@@ -378,7 +401,11 @@ const clientStrings = {
         alt: title,
         keyboard: true,
       });
-    let fitted = false;
+    // Cadrage initial : une fois sur les acteurs, puis affiné quand les groupes arrivent, sauf si la personne a déjà touché la carte.
+    let fitStage = 0;
+    let touched = false;
+    // Lieu choisi (« lat,lon ») : sert à trier par distance et, avec un rayon, à filtrer.
+    let nearVal = '';
 
     // Aide sous la carte : on n'avale jamais le défilement de la page.
     const hint = document.createElement('div');
@@ -529,6 +556,7 @@ const clientStrings = {
     ])
       .then(([p, g]) => {
         places = p;
+        syncNearLabel();
         regions = g.features.map((f: { properties: { nom: string; lat: number; lon: number } }) => f.properties);
         regionLayer = L.geoJSON(g, { style: { weight: 1.1, fill: false, dashArray: '5 4' }, interactive: false });
         paintOutlines();
@@ -632,8 +660,8 @@ const clientStrings = {
           groupPin(g.lat, g.lon, g.nom).bindPopup(box).addTo(markers);
         }
       }
-      if (!fitted && pts.length) {
-        fitted = true;
+      if (pts.length && (fitStage === 0 || (fitStage === 1 && groupsReady && !touched))) {
+        fitStage = groupsReady ? 2 : 1;
         // Cadrage initial sur l'endroit où se trouve l'essentiel des points : quelques pins isolés
         // (outre-mer, étranger) ne doivent pas dézoomer toute la carte. Ils restent accessibles en dézoomant.
         const core = (vals: number[]) => {
@@ -705,6 +733,10 @@ const clientStrings = {
         const el = $(id) as unknown as HTMLSelectElement;
         if (el.value) items.push({ label: el.selectedOptions[0].dataset.label ?? el.selectedOptions[0].textContent!.trim(), undo: () => (el.value = '') });
       }
+      if (nearVal) {
+        const r = $('radius').value;
+        items.push({ label: f(r ? S.near.chipRadius : S.near.chip, { name: nearName(), n: r }), undo: () => setNear('', '') });
+      }
       for (const i of document.querySelectorAll<HTMLInputElement>('#filters input[type=checkbox]:checked')) {
         items.push({ label: labelOf(i), undo: () => (i.checked = false) });
       }
@@ -727,7 +759,7 @@ const clientStrings = {
         all.type = 'button';
         all.className = 'link-btn clear-all';
         all.textContent = S.clearAll;
-        all.addEventListener('click', clearAll);
+        all.addEventListener('click', () => clearAll());
         box.append(all);
       }
       box.hidden = chips.length === 0;
@@ -741,10 +773,72 @@ const clientStrings = {
         b.setAttribute('aria-label', f(S.clearGroupOf, { name: b.closest('fieldset')!.querySelector('legend')!.textContent!.trim() }));
       });
     }
-    function clearAll() {
+    function clearAll(keepNear = false) {
+      const near = nearVal;
+      const km = $('radius').value;
       ($('filters') as unknown as HTMLFormElement).reset();
+      setNear(keepNear ? near : '', keepNear ? km : '');
       apply();
       $('q').focus();
+    }
+
+    // « Près de chez moi » : l'utilisateur choisit une ville parmi celles du fichier de la carte ; rien n'est envoyé nulle part.
+    const placeName = (p: Place) => (S.lang === 'fr' ? (p.f ?? p.n) : p.n);
+    function nearName() {
+      const p = parseNear(nearVal);
+      if (!p) return '';
+      const hit = places.find((x) => Math.abs(x.lat - p[0]) < 0.011 && Math.abs(x.lon - p[1]) < 0.011);
+      return hit ? placeName(hit) : nearVal;
+    }
+    function syncNearLabel() {
+      if (nearVal) $('near-input').value = nearName();
+      renderActive();
+    }
+    function setNear(val: string, km: string) {
+      nearVal = parseNear(val) ? val : '';
+      $('radius').disabled = !nearVal;
+      $('radius').value = nearVal ? km : '';
+      $('near-input').value = nearVal ? nearName() : '';
+      $('near-input').removeAttribute('aria-invalid');
+    }
+    function chooseNear() {
+      const input = $('near-input');
+      const typed = input.value.trim();
+      if (!typed) {
+        if (nearVal) {
+          setNear('', '');
+          apply();
+        }
+        return;
+      }
+      const key = norm(typed);
+      const hit = places.find((p) => norm(placeName(p)) === key || norm(p.n) === key);
+      if (!hit) {
+        input.setAttribute('aria-invalid', 'true');
+        return;
+      }
+      input.removeAttribute('aria-invalid');
+      const val = `${hit.lat.toFixed(2)},${hit.lon.toFixed(2)}`;
+      if (val === nearVal) return;
+      setNear(val, $('radius').value);
+      fitStage = 2;
+      map.setView([hit.lat, hit.lon], 8);
+      apply();
+    }
+    function suggestPlaces() {
+      const key = norm($('near-input').value.trim());
+      const dl = $('near-list');
+      dl.replaceChildren();
+      if (key.length < 2) return;
+      let n = 0;
+      for (const p of places) {
+        const name = placeName(p);
+        if (!norm(name).startsWith(key)) continue;
+        const o = document.createElement('option');
+        o.value = name;
+        dl.append(o);
+        if (++n >= 8) break;
+      }
     }
     // Compteurs : nombre de résultats que donnerait chaque choix ; un choix sans résultat est grisé (sauf s'il est déjà coché).
     function renderCounts(st: FilterState) {
@@ -793,6 +887,9 @@ const clientStrings = {
           cagnotte: d.cagnotte === '1',
           verified: d.verified === '1',
           hasPoint: hasPoint(c),
+          suivre: d.suivre === '1',
+          agir: list_(d.participer).length > 0,
+          points: lieuxOf(c).map((l): [number, number] => [l.lat, l.lon]),
         };
         return [c, { card, words: words(card.search) }];
       }),
@@ -812,6 +909,8 @@ const clientStrings = {
         document.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((i) => (i.checked = st.groups[name].includes(i.value)));
       }
       for (const [id] of TOGGLES) $(id).checked = st.toggles[id];
+      setNear(st.near, st.km);
+      if (st.near) fitStage = 2; // le cadrage initial ne doit pas écraser le lieu demandé
       const inPanel = SELECTS.some((id) => $(id).value) || GROUPS.some((n) => document.querySelector(`input[name=${n}]:checked`));
       if (inPanel) {
         panel.hidden = false;
@@ -823,7 +922,9 @@ const clientStrings = {
         q: $('q').value,
         selects: { type: $('type').value, portee: $('portee').value, langue: $('langue').value },
         groups: { metier: checked('metier'), format: checked('format'), theme: checked('theme'), cause: checked('cause'), participer: checked('participer') },
-        toggles: { cagnotte: $('cagnotte').checked, verified: $('verified').checked, nolieu: $('nolieu').checked },
+        toggles: { cagnotte: $('cagnotte').checked, verified: $('verified').checked, nolieu: $('nolieu').checked, suivre: $('suivre').checked, agir: $('agir').checked },
+        near: nearVal,
+        km: nearVal ? $('radius').value : '',
       };
     }
     function writeUrl(st: FilterState) {
@@ -843,7 +944,15 @@ const clientStrings = {
       }
       // Avec une recherche : meilleurs noms d'abord ; sinon ordre alphabétique d'origine.
       const rk = (c: HTMLElement) => rank(dataOf.get(c)!.card.name, tokens);
-      list.append(...[...cards].sort((x, y) => rk(x) - rk(y) || order.get(x)! - order.get(y)!));
+      // Avec un lieu choisi : plus proche d'abord (les fiches sans repère à la fin), puis ordre alphabétique.
+      const from = parseNear(st.near);
+      const dist = new Map<HTMLElement, number | null>(cards.map((c) => [c, from ? distanceTo(dataOf.get(c)!.card.points, from) : null]));
+      const far = (c: HTMLElement) => dist.get(c) ?? Infinity;
+      list.append(...[...cards].sort((x, y) => rk(x) - rk(y) || (from ? far(x) - far(y) || 0 : 0) || order.get(x)! - order.get(y)!));
+      for (const c of cards) {
+        const d = dist.get(c);
+        c.querySelector('.dist')!.textContent = d == null ? '' : ` · ${f(S.near.away, { n: d < 10 ? d.toFixed(1).replace(/\.0$/, '') : Math.round(d) })}`;
+      }
       $('count').textContent = f(visible.size === 1 ? S.countOne : S.countOther, { n: visible.size });
       $('empty').hidden = visible.size > 0;
       renderActive();
@@ -898,14 +1007,30 @@ const clientStrings = {
 
     let typing: ReturnType<typeof setTimeout>;
     $('filters').addEventListener('input', (e) => {
-      if ((e.target as HTMLElement).id === 'q') {
+      const id = (e.target as HTMLElement).id;
+      if (id === 'near-input') {
+        suggestPlaces();
+        chooseNear(); // un choix dans la liste déclenche aussi cet événement
+        return;
+      }
+      if (id === 'q') {
         clearTimeout(typing);
         typing = setTimeout(apply, 120);
       } else apply();
     });
     $('filters').addEventListener('submit', (e) => e.preventDefault());
-    $('reset').addEventListener('click', clearAll);
-    $('empty-reset').addEventListener('click', clearAll);
+    $('reset').addEventListener('click', () => clearAll());
+    $('empty-reset').addEventListener('click', () => clearAll());
+    $('near-input').addEventListener('change', chooseNear);
+    // Entrées du haut de page : repartir de zéro (en gardant le lieu choisi), activer un filtre, aller aux résultats.
+    document.querySelectorAll<HTMLButtonElement>('.intent').forEach((b) =>
+      b.addEventListener('click', () => {
+        clearAll(true);
+        $(b.dataset.intent!).checked = true;
+        apply();
+        document.getElementById('filters')!.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }),
+    );
     document.querySelectorAll<HTMLButtonElement>('.clear-group').forEach((b) =>
       b.addEventListener('click', () => {
         document.querySelectorAll<HTMLInputElement>(`input[name=${b.dataset.group}]:checked`).forEach((i) => (i.checked = false));
@@ -945,5 +1070,23 @@ const clientStrings = {
     });
     readUrl();
     apply();
+    // Groupes locaux : chargés à part, puis la carte et les distances sont recalculées.
+    fetch(S.groupsUrl)
+      .then((r) => r.json())
+      .then((j: { groupes: { acteur: string; nom: string; lat: number; lon: number; url?: string; reseaux?: Record<string, string>; participer?: { type: string; url: string }[]; pages?: Record<string, string> }[] }) => {
+        for (const g of j.groupes) {
+          const page = g.pages?.[S.lang];
+          const item: Groupe = { nom: g.nom, lat: g.lat, lon: g.lon, url: g.url, reseaux: g.reseaux, participer: g.participer, page: page ? new URL(page, location.href).pathname : null };
+          groupsByActor.set(g.acteur, [...(groupsByActor.get(g.acteur) ?? []), item]);
+        }
+        for (const c of cards) dataOf.get(c)!.card.points.push(...groupsOf(c).map((g): [number, number] => [g.lat, g.lon]));
+      })
+      .catch(() => {
+        /* les groupes locaux sont facultatifs : la carte montre les acteurs sans eux */
+      })
+      .finally(() => {
+        groupsReady = true;
+        apply();
+      });
   </script>
 </Base>

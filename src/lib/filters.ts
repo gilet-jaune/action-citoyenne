@@ -8,6 +8,8 @@ export const TOGGLES = [
   ['cagnotte', 'soutien'],
   ['verified', 'verifiees'],
   ['nolieu', 'sans-lieu'],
+  ['suivre', 'suivre'],
+  ['agir', 'agir'],
 ] as const;
 
 export type GroupKey = (typeof GROUPS)[number];
@@ -19,6 +21,9 @@ export interface FilterState {
   selects: Record<SelectKey, string>;
   groups: Record<GroupKey, string[]>;
   toggles: Record<ToggleKey, boolean>;
+  /** « lat,lon » du lieu choisi (vide = aucun) ; `km` : rayon en km (vide = trier sans limiter). */
+  near: string;
+  km: string;
 }
 
 export interface CardData {
@@ -35,6 +40,10 @@ export interface CardData {
   cagnotte: boolean;
   verified: boolean;
   hasPoint: boolean;
+  suivre: boolean;
+  agir: boolean;
+  /** Repères de la fiche : lieux et groupes locaux, [lat, lon]. */
+  points: [number, number][];
 }
 
 export const norm = (x: string) => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -62,13 +71,48 @@ export function rank(name: string, tokens: string[]): 0 | 1 | 2 {
   return tokens.every((t) => name.includes(t)) ? 1 : 2;
 }
 
+/** Distance en km entre deux points (formule de haversine). */
+export function km(a: [number, number], b: [number, number]): number {
+  const r = (d: number) => (d * Math.PI) / 180;
+  const h = Math.sin(r(b[0] - a[0]) / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(r(b[1] - a[1]) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+
+/** « 48.86,2.35 » → [48.86, 2.35], ou null si ce n'est pas un couple de coordonnées valide. */
+export function parseNear(v: string): [number, number] | null {
+  const m = /^(-?\d{1,2}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?)$/.exec(v.trim());
+  if (!m) return null;
+  const p: [number, number] = [Number(m[1]), Number(m[2])];
+  return Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180 ? p : null;
+}
+
+/** Distance (km) du repère le plus proche de la fiche, ou null si elle n'a aucun repère. */
+export function distanceTo(points: [number, number][], from: [number, number]): number | null {
+  let best: number | null = null;
+  for (const p of points) {
+    const d = km(from, p);
+    if (best === null || d < best) best = d;
+  }
+  return best;
+}
+
 export function emptyState(): FilterState {
   return {
     q: '',
     selects: { type: '', portee: '', langue: '' },
     groups: { metier: [], format: [], theme: [], cause: [], participer: [] },
-    toggles: { cagnotte: false, verified: false, nolieu: false },
+    toggles: { cagnotte: false, verified: false, nolieu: false, suivre: false, agir: false },
+    near: '',
+    km: '',
   };
+}
+
+function withinRadius(c: CardData, s: FilterState): boolean {
+  const from = parseNear(s.near);
+  const max = Number(s.km);
+  if (!from || !(max > 0)) return true;
+  const d = distanceTo(c.points, from);
+  return d !== null && d <= max;
 }
 
 export function cardMatches(c: CardData, s: FilterState, tokens: string[] = tokensOf(s.q), words?: string[]): boolean {
@@ -85,7 +129,10 @@ export function cardMatches(c: CardData, s: FilterState, tokens: string[] = toke
     any(s.groups.participer, c.participer) &&
     (!s.toggles.nolieu || !c.hasPoint) &&
     (!s.toggles.cagnotte || c.cagnotte) &&
-    (!s.toggles.verified || c.verified)
+    (!s.toggles.verified || c.verified) &&
+    (!s.toggles.suivre || c.suivre) &&
+    (!s.toggles.agir || c.agir) &&
+    withinRadius(c, s)
   );
 }
 
@@ -97,6 +144,10 @@ export function serializeState(s: FilterState): string {
   for (const k of SELECTS) if (s.selects[k]) p.set(k, s.selects[k]);
   for (const k of GROUPS) if (s.groups[k].length) p.set(k, s.groups[k].join(','));
   for (const [k, param] of TOGGLES) if (s.toggles[k]) p.set(param, '1');
+  if (parseNear(s.near)) {
+    p.set('pres', s.near.trim());
+    if (Number(s.km) > 0) p.set('rayon', String(Number(s.km)));
+  }
   return p.toString();
 }
 
@@ -108,6 +159,12 @@ export function parseState(search: string): FilterState {
   for (const k of SELECTS) s.selects[k] = p.get(k) ?? '';
   for (const k of GROUPS) s.groups[k] = (p.get(k) ?? '').split(',').filter(Boolean);
   for (const [k, param] of TOGGLES) s.toggles[k] = p.get(param) === '1';
+  const near = p.get('pres') ?? '';
+  if (parseNear(near)) {
+    s.near = near.trim();
+    const r = Number(p.get('rayon'));
+    s.km = r > 0 && r <= 20000 ? String(r) : '';
+  }
   return s;
 }
 
@@ -133,7 +190,7 @@ export function facetCounts(items: { card: CardData; words?: string[] }[], s: Fi
   const counts: Counts = {
     selects: { type: {}, portee: {}, langue: {} },
     groups: { metier: {}, format: {}, theme: {}, cause: {}, participer: {} },
-    toggles: { cagnotte: 0, verified: 0, nolieu: 0 },
+    toggles: { cagnotte: 0, verified: 0, nolieu: 0, suivre: 0, agir: 0 },
   };
   const selectValue: Record<SelectKey, (c: CardData) => string[]> = { type: (c) => [c.type], portee: (c) => [c.portee], langue: (c) => c.langue };
   for (const k of SELECTS) counts.selects[k] = tally(run({ ...s, selects: { ...s.selects, [k]: '' } }), selectValue[k]);

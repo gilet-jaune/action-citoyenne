@@ -58,3 +58,52 @@ test('les acteurs sans lieu précis sont listés sous la carte et suivent les fi
   await box.locator('.offmap-list a').first().click();
   await expect(page.locator('#actor-dialog')).toBeVisible();
 });
+
+test('les entrées « Suivre / Participer / Soutenir » règlent les filtres', async ({ page }) => {
+  await page.goto('/');
+  await page.click('.intent[data-intent=cagnotte]');
+  await expect(page.locator('#cagnotte')).toBeChecked();
+  const funded = await page.locator('.card:visible').count();
+  expect(funded).toBeGreaterThan(10);
+  expect(funded).toBeLessThan(82);
+  await page.click('.intent[data-intent=agir]');
+  await expect(page.locator('#agir')).toBeChecked();
+  await expect(page.locator('#cagnotte'), 'une entrée repart de zéro').not.toBeChecked();
+  await page.click('.intent[data-intent=suivre]');
+  await expect(page).toHaveURL(/suivre=1/);
+});
+
+test('« près de chez moi » trie par distance, filtre par rayon et vit dans l’adresse', async ({ page }) => {
+  await page.goto('/');
+  await page.fill('#near-input', 'Lyon');
+  await expect(page.locator('#near-list option').first()).toHaveAttribute('value', /Lyon/);
+  await page.locator('#near-input').dispatchEvent('change');
+  await expect(page).toHaveURL(/pres=45\.\d+%2C4\.\d+/);
+  await expect(page.locator('.card:visible .dist').first()).toContainText('km');
+  const nearest = await page.locator('.card:visible').first().locator('h2').innerText();
+  expect(nearest.length).toBeGreaterThan(0);
+  await page.selectOption('#radius', '25');
+  await expect(page).toHaveURL(/rayon=25/);
+  const n = await page.locator('.card:visible').count();
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(82);
+  // adresse partagée : l'état revient tel quel, avec le nom de la ville
+  await page.reload();
+  await expect(page.locator('#radius')).toHaveValue('25');
+  await expect(page.locator('#near-input')).toHaveValue(/Lyon/);
+  await expect(page.locator('.card:visible')).toHaveCount(n);
+  // retirer le lieu
+  await page.click('.active-chip:has-text("Lyon")');
+  await expect(page.locator('.card:visible')).toHaveCount(82);
+  await expect(page.locator('#radius')).toBeDisabled();
+});
+
+test('les groupes locaux viennent de l’API, pas de la page', async ({ page }) => {
+  const reqs: string[] = [];
+  page.on('request', (r) => reqs.push(r.url()));
+  await page.goto('/');
+  await expect.poll(() => reqs.some((u) => u.endsWith('/api/v1/groups.json'))).toBe(true);
+  expect(await page.locator('[data-groupes]').count()).toBe(0);
+  await page.locator('#map').scrollIntoViewIfNeeded();
+  await expect.poll(() => page.locator('#map .cluster').count()).toBeGreaterThan(3);
+});

@@ -9,6 +9,8 @@ import {
   serializeState,
   tokensOf,
   within1,
+  km,
+  distanceTo,
   type CardData,
 } from '../../src/lib/filters';
 
@@ -26,6 +28,9 @@ const card = (over: Partial<CardData> = {}): CardData => ({
   cagnotte: true,
   verified: false,
   hasPoint: true,
+  suivre: true,
+  agir: false,
+  points: [],
   ...over,
 });
 
@@ -172,5 +177,49 @@ describe('compteurs de facettes', () => {
     const c = facetCounts(items, s);
     expect(c.groups.cause).toEqual({ logement: 1 });
     expect(c.selects.type).toEqual({ ong: 3, association: 1 });
+  });
+});
+
+describe('près de chez moi', () => {
+  const paris: [number, number] = [48.86, 2.35];
+  const lyon: [number, number] = [45.76, 4.84];
+  it('calcule une distance plausible (Paris–Lyon ≈ 392 km)', () => {
+    expect(Math.round(km(paris, lyon))).toBeGreaterThan(385);
+    expect(Math.round(km(paris, lyon))).toBeLessThan(400);
+  });
+  it('garde le repère le plus proche', () => {
+    expect(Math.round(distanceTo([lyon, paris], paris)!)).toBe(0);
+    expect(distanceTo([], paris)).toBeNull();
+  });
+  it('filtre par rayon, et écarte les fiches sans repère', () => {
+    const s = emptyState();
+    s.near = '48.86,2.35';
+    s.km = '50';
+    expect(cardMatches(card({ points: [[48.9, 2.4]] }), s)).toBe(true);
+    expect(cardMatches(card({ points: [lyon] }), s)).toBe(false);
+    expect(cardMatches(card({ points: [] }), s)).toBe(false);
+  });
+  it('sans rayon, tout est conservé (tri seulement)', () => {
+    const s = emptyState();
+    s.near = '48.86,2.35';
+    expect(cardMatches(card({ points: [lyon] }), s)).toBe(true);
+    expect(cardMatches(card({ points: [] }), s)).toBe(true);
+  });
+  it('lit et écrit l’adresse, et rejette une valeur invalide', () => {
+    const s = parseState('?pres=48.86,2.35&rayon=50');
+    expect(s.near).toBe('48.86,2.35');
+    expect(s.km).toBe('50');
+    expect(serializeState(s)).toBe('pres=48.86%2C2.35&rayon=50');
+    expect(parseState('?pres=abc&rayon=50').near).toBe('');
+    expect(parseState('?pres=99,2').near).toBe('');
+  });
+  it('« à suivre » et « où agir »', () => {
+    const s = emptyState();
+    s.toggles.suivre = true;
+    expect(cardMatches(card({ suivre: false }), s)).toBe(false);
+    const a = emptyState();
+    a.toggles.agir = true;
+    expect(cardMatches(card({ agir: false }), a)).toBe(false);
+    expect(cardMatches(card({ agir: true }), a)).toBe(true);
   });
 });

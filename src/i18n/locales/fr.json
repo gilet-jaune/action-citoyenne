@@ -64,7 +64,9 @@
     "shared": "Lien copié",
     "type": "Type",
     "scope": "Portée",
-    "lang": "Langue du contenu"
+    "lang": "Langue du contenu",
+    "togFollow": "À suivre (médias, créateurs)",
+    "togAct": "Où participer"
   },
   "stats": {
     "actors": "acteurs",
@@ -447,5 +449,27 @@
     "publicite": "Publicité",
     "subventions": "Subventions",
     "mecenat": "Mécénat"
+  },
+  "intents": {
+    "title": "Que voulez-vous faire ?",
+    "follow": "Suivre",
+    "followHint": "Médias, journalistes, créateurs",
+    "participate": "Participer",
+    "participateHint": "Bénévolat, adhésion, pétitions…",
+    "fund": "Soutenir",
+    "fundHint": "Dons et abonnements"
+  },
+  "near": {
+    "label": "Près de chez moi",
+    "placeholder": "Une ville…",
+    "radius": "Rayon",
+    "any": "Trier seulement",
+    "km": "{n} km",
+    "away": "à {n} km",
+    "hint": "Choisissez une ville dans la liste. Le calcul se fait dans votre navigateur : aucune position n’est demandée ni envoyée.",
+    "chip": "Près de {name}",
+    "chipRadius": "Près de {name} (≤ {n} km)",
+    "unknown": "Ville non trouvée",
+    "clear": "Retirer la ville"
   }
 }

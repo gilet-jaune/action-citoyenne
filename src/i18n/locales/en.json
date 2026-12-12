@@ -64,7 +64,9 @@
     "shared": "Link copied",
     "type": "Type",
     "scope": "Scope",
-    "lang": "Content language"
+    "lang": "Content language",
+    "togFollow": "To follow (media, creators)",
+    "togAct": "Ways to take part"
   },
   "stats": {
     "actors": "actors",
@@ -446,5 +448,27 @@
     "publicite": "Advertising",
     "subventions": "Grants",
     "mecenat": "Patronage"
+  },
+  "intents": {
+    "title": "What do you want to do?",
+    "follow": "Follow",
+    "followHint": "Media, journalists, creators",
+    "participate": "Take part",
+    "participateHint": "Volunteering, membership, petitions…",
+    "fund": "Support",
+    "fundHint": "Donations and subscriptions"
+  },
+  "near": {
+    "label": "Near me",
+    "placeholder": "A city…",
+    "radius": "Radius",
+    "any": "Sort only",
+    "km": "{n} km",
+    "away": "{n} km away",
+    "hint": "Pick a city from the list. The calculation runs in your browser: no position is requested or sent.",
+    "chip": "Near {name}",
+    "chipRadius": "Near {name} (≤ {n} km)",
+    "unknown": "City not found",
+    "clear": "Remove the city"
   }
 }

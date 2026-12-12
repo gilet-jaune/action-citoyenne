@@ -101,6 +101,7 @@ test('le thème se règle à la main et se souvient du choix', async ({ page }) 
 
 test('la molette fait défiler la page au-dessus de la carte (pas de piège de zoom)', async ({ page }) => {
   await page.goto('/');
+  await page.locator('#map').scrollIntoViewIfNeeded();
   const box = (await page.locator('#map').boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.wheel(0, 500);
@@ -112,6 +113,7 @@ test('les pins se regroupent en grappes qui se séparent au zoom', async ({ page
   await page.goto('/');
   const before = await page.locator('#map .cluster').count();
   expect(before).toBeGreaterThan(3);
+  await page.locator('#map').scrollIntoViewIfNeeded();
   const box = (await page.locator('#map').boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   for (let i = 0; i < 6; i++) {
@@ -129,6 +131,7 @@ test('la carte nomme villes et régions sans service externe, et en affiche plus
   await expect(page.locator('#map .maplabel.capital', { hasText: 'Paris' })).toBeAttached();
   await expect(page.locator('#map .maplabel.region span').first()).toBeVisible();
   const before = await page.locator('#map .maplabel.city').count();
+  await page.locator('#map').scrollIntoViewIfNeeded();
   const box = (await page.locator('#map').boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   for (let i = 0; i < 4; i++) {
@@ -148,6 +151,7 @@ test('régions puis départements selon le zoom ; fichier des départements char
   await expect(page.locator('#map .maplabel.region span').first()).toBeVisible();
   expect(requested).not.toContain('map-departments.json');
   await expect(page.locator('#map .maplabel.dept')).toHaveCount(0);
+  await page.locator('#map').scrollIntoViewIfNeeded();
   const box = (await page.locator('#map').boundingBox())!;
   await page.mouse.move(box.x + box.width * 0.55, box.y + box.height * 0.45);
   for (let i = 0; i < 5; i++) {
