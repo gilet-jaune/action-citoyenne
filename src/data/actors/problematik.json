@@ -4,7 +4,7 @@
   "nom": "Problematik",
   "type": "media_independant",
   "origine": {
-    "pays": null,
+    "pays": "France",
     "region": null,
     "metropole": null
   },
@@ -12,7 +12,10 @@
   "thematique": [
     "a_determiner"
   ],
-  "formats": [],
+  "formats": [
+    "article",
+    "video"
+  ],
   "causes": [],
   "categorisation_a_valider": true,
   "lieux": [],
@@ -20,11 +23,11 @@
     "fr"
   ],
   "description": {
-    "fr": "Média qui se présente comme « un média queer pour s'occuper de tout », avec une campagne de dons mensuels en cours.",
-    "en": "Outlet that describes itself as “a queer media outlet to take care of everything”, currently running a monthly-donations campaign."
+    "fr": "Média lancé en mars 2026 qui se présente comme queer et généraliste : enquêtes et analyses de l'actualité avec un prisme queer et féministe, sans publicité.",
+    "en": "Outlet launched in March 2026 that describes itself as queer and general-interest: investigations and analysis of the news through a queer and feminist lens, with no advertising."
   },
   "reseaux": {
-    "site": null,
+    "site": "https://www.problematik-media.com",
     "youtube": null,
     "instagram": "https://www.instagram.com/problematik.media",
     "facebook": null,
@@ -33,23 +36,28 @@
     "x": null,
     "linkedin": null,
     "tiktok": null,
-    "threads": null
+    "threads": "https://www.threads.com/@problematik.media"
   },
   "cagnotte": {
-    "plateforme": null,
-    "url": null,
-    "statut": "non_renseignee"
+    "plateforme": "helloasso",
+    "url": "https://www.helloasso.com/associations/turfu-solutions/formulaires/1",
+    "statut": "a_verifier"
   },
-  "participer": [],
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://qz1kl8kz.sibpages.com/"
+    }
+  ],
   "verification": {
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-12-12. Bio : « Un média queer pour s'occuper de tout », campagne en cours (objectif de 2 000 dons mensuels pour 2027), lien vers une page linkin.bio qui n'a pas pu être lue ; le site problematik.media n'a pas répondu. Lien de don non repris faute d'avoir pu le consulter : à ajouter depuis les pages du média. Statut juridique, financement, thématiques, formats et origine à vérifier.",
+    "notes": "Compte Instagram fourni par l'utilisateur, puis page de liens (linkin.bio) et site officiel consultés le 2026-12-12. Instagram : « Un média queer pour s'occuper de tout », campagne de dons mensuels en cours. Site : page « À propos » (média « queer et généraliste », rédaction permanente de trois personnes, manifeste en cours de finalisation), page « Soutenir » (dons mensuels, objectif annoncé de 1 000 soutiens avant fin décembre, contreparties selon les paliers ; formulaire HelloAsso intégré à la page, association Turfu Solutions), mentions légales (éditeur : Turfu Solution, association loi 1901 selon la page ; SIREN tiré du SIRET affiché). Se dit sans revenu publicitaire (déclaration non vérifiée). Lien de don : le formulaire HelloAsso intégré à la page « Soutenir » du site (https://www.problematik-media.com/don). Statut juridique exact (association éditrice), financement, thématiques et portée à vérifier. Coordonnées de contact et noms de personnes volontairement omis.",
     "alerte_juridique": false
   },
   "source_signalement": "fourni par l'utilisateur",
-  "siren": null,
+  "siren": "835074857",
   "rna": null,
   "metiers": [
     "redaction"

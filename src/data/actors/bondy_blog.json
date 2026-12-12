@@ -13,7 +13,8 @@
     "social"
   ],
   "formats": [
-    "article"
+    "article",
+    "podcast"
   ],
   "causes": [],
   "categorisation_a_valider": true,
@@ -22,20 +23,20 @@
     "fr"
   ],
   "description": {
-    "fr": "Média en ligne qui se présente comme racontant les quartiers depuis 2005.",
-    "en": "Online outlet that describes itself as telling the story of working-class neighbourhoods since 2005."
+    "fr": "Média en ligne né en 2005 : des reportages et des récits des quartiers populaires, avec une rédaction ouverte à tous et des ateliers d'éducation aux médias.",
+    "en": "Online outlet created in 2005: reports and stories from working-class neighbourhoods, with a newsroom open to all and media-education workshops."
   },
   "reseaux": {
-    "site": null,
+    "site": "https://www.bondyblog.fr",
     "youtube": null,
     "instagram": "https://www.instagram.com/bondy.blog",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/bondyblog.fr",
     "bluesky": null,
     "mastodon": null,
-    "x": null,
+    "x": "https://twitter.com/LeBondyBlog",
     "linkedin": null,
     "tiktok": null,
-    "threads": null
+    "threads": "https://www.threads.com/@bondy.blog"
   },
   "cagnotte": {
     "plateforme": "helloasso",
@@ -47,7 +48,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-12-12. Bio : « Média en ligne qui raconte les quartiers depuis 2005 », avec un appel à soutenir « les voix des quartiers populaires » par un lien HelloAsso affiché dans la bio (repris tel quel ; la bio indique un second lien non consulté). Site officiel, statut juridique, financement, thématiques et portée à vérifier. Coordonnées de contact de la bio volontairement omises.",
+    "notes": "Compte Instagram fourni par l'utilisateur, puis site officiel consulté le 2026-12-12. Instagram : bio « Média en ligne qui raconte les quartiers depuis 2005 » et deux liens (campagne de dons HelloAsso, site). Site : page « Qui sommes-nous ? » (média né en 2005 après les révoltes urbaines de novembre 2005, créé à l'initiative du magazine suisse L'Hebdo ; rédaction d'une vingtaine de reporters, pas tous journalistes professionnels ; éducation aux médias avec ateliers scolaires et masterclass depuis 2007) ; page « Soutenez-nous » dont le bouton « Je fais un don » mène au même formulaire HelloAsso. Liens sociaux repris du pied de page du site. Statut juridique (association), financement, portée et thématiques à vérifier. Coordonnées de contact et noms de personnes volontairement omis.",
     "alerte_juridique": false
   },
   "source_signalement": "fourni par l'utilisateur",
