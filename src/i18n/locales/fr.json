@@ -474,7 +474,7 @@
   },
   "statusLegend": {
     "summary": "Que signifient les statuts « À vérifier » et « Vérifiée » ?",
-    "intro": "Le statut dit où en est le contrôle de la fiche. Il ne juge ni l'action de l'acteur ni la fiabilité de ses contenus.",
+    "intro": "Le statut dit où en est le contrôle de la fiche. Il ne juge ni l'action de l'acteur ni la fiabilité de ses contenus. Sur les cartes, seules les fiches vérifiées ou fermées portent une marque : une fiche sans marque est « À vérifier ».",
     "a_verifier": "Fiche établie à partir des pages publiques de l'acteur, pas encore contrôlée par un mainteneur. Les liens sont ceux annoncés par l'acteur, mais vérifiez-les avant de donner.",
     "verifiee": "Un mainteneur a contrôlé que l'acteur existe, que ses liens sont officiels et que le lien de soutien mène bien à lui.",
     "fermee": "L'acteur a cessé son activité ; la fiche est gardée pour mémoire.",

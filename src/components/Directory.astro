@@ -292,7 +292,7 @@ const clientStrings = {
           >
             <header class="card-head">
               <h2><a class="open" data-id={e.id} href={actorHref(e.id)}>{e.nom}</a></h2>
-              <span class={`badge ${e.verification.statut}`} title={(t.statusLegend as Record<string, string>)[e.verification.statut]}>{L(e.verification.statut)}</span>
+              {e.verification.statut !== 'a_verifier' && <span class={`badge ${e.verification.statut}`} title={(t.statusLegend as Record<string, string>)[e.verification.statut]}>{L(e.verification.statut)}</span>}
             </header>
             <p class="kind">
               {L(e.type)}

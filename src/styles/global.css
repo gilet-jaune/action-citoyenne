@@ -19,6 +19,13 @@
   --accent-soft: #fbecea;
   --ok: #1e7a34;
   --warn: #9a5b00;
+  --cause: #1f5f7a;
+  --cause-soft: #e4eff3;
+  --t-media: #5b4bb7;
+  --t-creator: #a8457a;
+  --t-asso: #2f7d5b;
+  --t-ong: #a8641a;
+  --t-collectif: #3f6aa6;
   --sea: #dfe9ee;
   --land: #f4f1e8;
   --radius: 14px;
@@ -44,6 +51,13 @@
     --accent-soft: #2e1a18;
     --ok: #6fcf86;
     --warn: #e5a54a;
+    --cause: #86c8df;
+    --cause-soft: #1a2a31;
+    --t-media: #a99bf0;
+    --t-creator: #e58fba;
+    --t-asso: #78cfa3;
+    --t-ong: #e5a35a;
+    --t-collectif: #8fb4ec;
     --sea: #16202a;
     --land: #272724;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 18px rgba(0, 0, 0, 0.35);
@@ -62,6 +76,13 @@
   --accent-soft: #2e1a18;
   --ok: #6fcf86;
   --warn: #e5a54a;
+  --cause: #86c8df;
+  --cause-soft: #1a2a31;
+  --t-media: #a99bf0;
+  --t-creator: #e58fba;
+  --t-asso: #78cfa3;
+  --t-ong: #e5a35a;
+  --t-collectif: #8fb4ec;
   --sea: #16202a;
   --land: #272724;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 18px rgba(0, 0, 0, 0.35);
@@ -158,7 +179,7 @@ legend { width: 100%; padding: 0; margin-bottom: 0.35rem; color: var(--muted); f
 .notice { margin: 0.9rem 0 0; padding: 0.5rem 0.8rem; border-inline-start: 3px solid var(--warn); border-radius: var(--radius-sm); background: var(--surface); color: var(--muted); font-size: 0.82rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
 .tags li { padding: 2px 9px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface-2); font-size: 0.72rem; }
-.tags li.cause { border-color: transparent; background: var(--accent-soft); color: var(--accent); }
+.tags li.cause { border-color: transparent; background: var(--cause-soft); color: var(--cause); }
 .tags li.metier { font-weight: 600; }
 .tags li.alt, .tags li.more-tags { color: var(--muted); }
 .donate { display: inline-flex; align-items: center; min-height: 36px; padding: 0 1rem; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
@@ -225,6 +246,18 @@ a[aria-disabled='true'] { opacity: 0.45; pointer-events: none; }
 .kind { margin: 0; color: var(--muted); font-size: 0.82rem; }
 .desc { margin: 0; font-size: 0.9rem; }
 .part { margin: 0; font-size: 0.82rem; }
+.part a { color: var(--cause); }
+/* Type d'acteur : liseré de couleur à gauche (le type reste écrit en toutes lettres, la couleur est un repère en plus). */
+.card { border-inline-start: 4px solid var(--tc, var(--line)); }
+.card[data-type='media_independant'], .card[data-type='journaliste_independant'] { --tc: var(--t-media); }
+.card[data-type='createur_contenu'] { --tc: var(--t-creator); }
+.card[data-type='association'] { --tc: var(--t-asso); }
+.card[data-type='ong'] { --tc: var(--t-ong); }
+.card[data-type='collectif_citoyen'] { --tc: var(--t-collectif); }
+.card .desc { display: -webkit-box; -webkit-line-clamp: 4; line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+/* Sur les cartes, « Soutenir » reste discret (contour) ; le bouton plein est réservé à la fiche détaillée. */
+.card .donate { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.card .donate:hover { background: var(--accent); color: var(--accent-ink); filter: none; }
 .plabel { margin-inline-end: 0.35rem; color: var(--muted); font-size: 0.8rem; }
 .card-foot { display: flex; flex-direction: column; gap: 0.55rem; margin-top: auto; padding-top: 0.7rem; border-top: 1px solid var(--line); }
 .actions { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }

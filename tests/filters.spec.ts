@@ -110,7 +110,7 @@ test('les groupes locaux viennent de l’API, pas de la page', async ({ page }) 
 
 test('une légende explique les statuts, en français et en anglais', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.card .badge').first()).toHaveAttribute('title', /.{20,}/);
+  await expect(page.locator('.card .badge.a_verifier'), 'pas de marque « À vérifier » sur les cartes').toHaveCount(0);
   await page.click('.status-legend summary');
   await expect(page.locator('.status-legend dd').first()).toContainText('pas encore contrôlée');
   await expect(page.locator('.status-legend .badge')).toHaveCount(3);

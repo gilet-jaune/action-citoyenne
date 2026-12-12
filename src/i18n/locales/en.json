@@ -473,7 +473,7 @@
   },
   "statusLegend": {
     "summary": "What do the “To verify” and “Verified” statuses mean?",
-    "intro": "The status says how far a listing has been checked. It does not judge the actor's work or the reliability of its content.",
+    "intro": "The status says how far a listing has been checked. It does not judge the actor's work or the reliability of its content. On the cards, only verified or closed listings carry a mark: a card without a mark is “To verify”.",
     "a_verifier": "Listing based on the actor's public pages, not yet checked by a maintainer. The links are the ones the actor announces, but check them before donating.",
     "verifiee": "A maintainer checked that the actor exists, that its links are official and that the funding link really leads to it.",
     "fermee": "The actor has stopped its activity; the listing is kept for the record.",
