@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "adibool",
+  "nom": "Adibool (@adibool)",
+  "type": "journaliste_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Occitanie",
+    "metropole": "Toulouse"
+  },
+  "portee": null,
+  "thematique": [
+    "manifestations",
+    "culture"
+  ],
+  "formats": [
+    "photo",
+    "video"
+  ],
+  "causes": [],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Toulouse",
+      "pays": "France",
+      "lat": 43.6,
+      "lon": 1.44
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Compte de photographe basé à Toulouse qui se présente comme « reporter indépendant » : photos et vidéos de spectacle vivant et de manifestations.",
+    "en": "Toulouse-based photographer's account that describes itself as an “independent reporter”: photos and videos of live performance and demonstrations."
+  },
+  "reseaux": {
+    "site": null,
+    "youtube": null,
+    "instagram": "https://www.instagram.com/adibool",
+    "facebook": "https://www.facebook.com/NathanAdibool",
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": null,
+    "url": null,
+    "statut": "non_renseignee"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Compte Instagram fourni par l'utilisateur, consulté le 2026-12-13. Catégorie « Photographe », bio « Je fais des photos (et vidéos) de l'Humain » avec « Spectacle vivant », « Reporter indépendant » et « Toulouse » (auto-déclarations), sans lien. Recherche Google et profil Facebook public du même nom d'usage (même bio ; catégorie « Photographe », présenté comme photographe depuis 2021 ; une description plus ancienne mentionne tournage de films, théâtre, street photo et « journaliste indépendant ») : lien Facebook repris, profil public sans site ni lien externe. Contenu visible : photos de manifestations (témoignage recueilli dans un cortège à Toulouse, blocus lycéens) et photos de production pour le spectacle vivant (théâtre, tournages) créditées à ce compte par des tiers. Une publication du compte se présente comme celle d'un photographe qui couvre les manifestations pour défendre « nos droits, nos libertés » (déclaration du compte ; aucune cause n'est reprise). Prénom et nom affichés non repris ; une autre page Facebook au nom civil (« Photographie ») n'a pas été reprise, lien avec le compte non établi. « Indépendant » non établi (financement, employeur). Compte public : publication dans l'annuaire acceptée par le mainteneur. Aucun site, cagnotte ni autre réseau trouvé (recherches Google du 2026-12-13) ; thématiques et formats à confirmer.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "fourni par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "photographe",
+    "reporter"
+  ],
+  "groupes_locaux": [],
+  "presentation": null
+}
