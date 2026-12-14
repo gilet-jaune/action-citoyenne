@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "flagrant_deni",
+  "nom": "Flagrant déni",
+  "type": "ong",
+  "origine": {
+    "pays": "France",
+    "region": "Auvergne-Rhône-Alpes",
+    "metropole": "Lyon"
+  },
+  "portee": "nationale",
+  "thematique": [
+    "justice",
+    "enquetes"
+  ],
+  "formats": [
+    "article",
+    "newsletter"
+  ],
+  "causes": [
+    "droits_humains"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Lyon",
+      "pays": "France",
+      "lat": 45.76,
+      "lon": 4.84
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Média devenu ONG en 2025, qui enquête sur l'impunité des violences policières et soutient les victimes (guide juridique « le 17 », enquêtes, mise en lien avec des avocat·es). Actif depuis 2022.",
+    "en": "Outlet turned NGO in 2025, investigating impunity for police violence and supporting victims (legal guide, investigations, referrals to lawyers). Active since 2022."
+  },
+  "reseaux": {
+    "site": "https://www.flagrant-deni.fr",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/flagrantdeni/",
+    "facebook": "https://www.facebook.com/flagrantdeni",
+    "bluesky": null,
+    "mastodon": null,
+    "x": null,
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "donorbox",
+    "url": "https://donorbox.org/flagrant-deni-2",
+    "statut": "a_verifier"
+  },
+  "participer": [],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par l'utilisateur (nom), site officiel consulté le 2026-12-14. Page « Nous » : se présente comme une ONG pour les droits des victimes de violences policières, avec trois axes (le droit : guide du « 17 », réseau d'avocat·es ; l'enquête journalistique ; le soutien aux victimes) ; équipe de deux journalistes à mi-temps, un webmaster à temps partiel, une graphiste ponctuelle et des bénévoles ; dit vivre principalement de dons et publie un budget 2025 (68 903 €) ; dit protéger ses sources et ne publier les témoignages de victimes qu'avec leur accord (déclarations non vérifiées). Mentions légales : le site est édité par l'association Flagrant déni (Lyon), numéro CPPAP et ISSN affichés. Page « Soutenir » : formulaire de don Donorbox intégré ; le don est indiqué comme collecté par l'association J'aime l'info puis reversé à Flagrant déni, avec reçu fiscal (réduction d'impôt de 66 % annoncée). Compte Instagram lié depuis le site ; la page X du site pointe vers une connexion, non reprise. Type « ONG » repris de sa propre présentation (statut juridique : association) ; thématique et cause (droits humains) reprises de sa description. Statut juridique, numéros RNA et SIREN à renseigner depuis les registres. Noms de personnes et adresse volontairement omis.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "proposé par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [],
+  "groupes_locaux": [],
+  "presentation": "https://www.flagrant-deni.fr/nous/"
+}
