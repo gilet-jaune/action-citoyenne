@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/actor.schema.json",
+  "id": "cqfd",
+  "nom": "CQFD",
+  "type": "media_independant",
+  "origine": {
+    "pays": "France",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "metropole": "Marseille"
+  },
+  "portee": "nationale",
+  "thematique": [
+    "social",
+    "enquetes"
+  ],
+  "formats": [
+    "article",
+    "newsletter"
+  ],
+  "causes": [
+    "feminisme_egalite",
+    "antiracisme",
+    "climat_environnement"
+  ],
+  "categorisation_a_valider": true,
+  "lieux": [
+    {
+      "nom": "Marseille",
+      "pays": "France",
+      "lat": 43.3,
+      "lon": 5.37
+    }
+  ],
+  "langues": [
+    "fr"
+  ],
+  "description": {
+    "fr": "Mensuel papier de « critique et d'expérimentations sociales », publié depuis 2003 à Marseille et distribué dans toute la France ; quelques articles sont aussi publiés chaque semaine sur son site.",
+    "en": "Print monthly of “social critique and experimentation”, published since 2003 in Marseille and distributed across France; a few articles are also published weekly on its website."
+  },
+  "reseaux": {
+    "site": "https://cqfd-journal.org",
+    "youtube": null,
+    "instagram": "https://www.instagram.com/cqfdjournal",
+    "facebook": "https://www.facebook.com/mensuelCQFD",
+    "bluesky": null,
+    "mastodon": "https://mastodon.social/@CQFDjournal",
+    "x": "https://twitter.com/CQFDjournal",
+    "linkedin": null,
+    "tiktok": null,
+    "threads": null
+  },
+  "cagnotte": {
+    "plateforme": "donorbox",
+    "url": "https://donorbox.org/cqfd",
+    "statut": "a_verifier"
+  },
+  "participer": [
+    {
+      "type": "newsletter",
+      "url": "https://cqfd-journal.org/S-inscrire-a-la-newsletter"
+    }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "date": null,
+    "verifie_par": null,
+    "notes": "Proposé par l'utilisateur (nom), site officiel et compte Instagram consultés le 2026-12-14. Page « Qui sommes-nous ? » : mensuel papier en kiosque le premier vendredi du mois, publié depuis 2003, basé à Marseille, distribué dans toute la France ; se dit « farouchement indépendant », financé presque exclusivement par ses lecteurs (abonnements, dons, ventes en kiosque), avec parfois une petite subvention et des contrats aidés ; équipe de quelques salariés et de bénévoles, décisions prises par un comité de rédaction d'une dizaine de membres (déclarations non vérifiées). Causes reprises de sa propre présentation (féminismes, antiracismes, écologie sociale) ; elle cite aussi l'autogestion, les résistances au travail et la critique de l'ultralibéralisme, hors vocabulaire. Page « Abonnement et don » : dons par carte (lien Donorbox), chèque, virement ou PayPal ; abonnements et boutique via une page HelloAsso de l'association Rire CQFD ; réduction d'impôt possible selon la page. Compte Instagram @cqfdjournal confirmé par son lien HelloAsso identique à celui du site. Une ligne de liens parasites (casino en ligne) apparaît sur la page d'accueil : ignorée. Statut juridique, financement et thématiques à vérifier. Noms de personnes volontairement omis.",
+    "alerte_juridique": false
+  },
+  "source_signalement": "proposé par l'utilisateur",
+  "siren": null,
+  "rna": null,
+  "metiers": [
+    "redaction"
+  ],
+  "groupes_locaux": [],
+  "presentation": "https://cqfd-journal.org/Qui-sommes-nous"
+}
