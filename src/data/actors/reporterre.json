@@ -16,7 +16,9 @@
   "formats": [
     "article"
   ],
-  "causes": [],
+  "causes": [
+    "climat_environnement"
+  ],
   "categorisation_a_valider": true,
   "lieux": [],
   "langues": [
@@ -53,7 +55,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant de l'écologie, en accès libre et sans publicité (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier.",
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant de l'écologie, en accès libre et sans publicité (déclaration non vérifiée). Statut juridique, financement, thématiques et portée à vérifier. Causes ajoutées le 2026-12-16, reprises de sa propre présentation : description de son site : articles, enquêtes et reportages sur l'écologie ; « quotidien de l'écologie ».",
     "alerte_juridique": false
   },
   "source_signalement": "liste proposée par le mainteneur",

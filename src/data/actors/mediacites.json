@@ -64,7 +64,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "notes": "Membre de La Presse Libre. Se présente comme média indépendant à Lille, Lyon, Nantes et Toulouse. Thématiques à valider. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé). Causes ajoutées le 2026-12-16, reprises de sa propre présentation : page « Notre manifeste » : presse comme contre-pouvoir local, aider les lecteurs à « participer activement et librement à la vie de leur cité ».",
     "alerte_juridique": false
   },
   "source_signalement": "membre de La Presse Libre",
@@ -76,7 +76,9 @@
     "en": "Local online investigative outlet covering Lille, Lyon, Nantes and Toulouse, founded in 2016."
   },
   "participer": [],
-  "causes": [],
+  "causes": [
+    "democratie_participation"
+  ],
   "siren": null,
   "rna": null,
   "metiers": [

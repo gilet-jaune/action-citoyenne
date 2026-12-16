@@ -34,7 +34,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "notes": "Signalé à l'oral. Catégorisation et tags à partir de connaissances générales, à valider. Compte et cagnotte à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé). Causes ajoutées le 2026-12-16, reprises de sa propre présentation : page « Notre projet » : se développe autour de l'écologie, des luttes sociales, de l'égalité des genres et de l'antiracisme, entre autres sujets.",
     "alerte_juridique": false
   },
   "source_signalement": "mention orale",
@@ -48,7 +48,12 @@
     "en": "Online media (video and text) created in 2021, funded by subscribers and donors."
   },
   "participer": [],
-  "causes": [],
+  "causes": [
+    "climat_environnement",
+    "feminisme_egalite",
+    "antiracisme",
+    "justice_sociale"
+  ],
   "siren": null,
   "rna": null,
   "metiers": [

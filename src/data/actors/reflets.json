@@ -39,7 +39,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé).",
+    "notes": "Membre de La Presse Libre (abonnement commun). Site vérifié accessible et nom concordant le 2026-11-27 ; réseaux repris tels qu'affichés sur la page d'accueil. Thématiques et portée à valider. Cagnotte/abonnement de soutien à renseigner. Liens réseaux relevés sur la page d'accueil officielle du média le 2026-11-27 (contrôle automatisé). Causes ajoutées le 2026-12-16, reprises de sa propre présentation : page « Qui sommes-nous ? » : enquêtes sur la surveillance de masse, les « projets liberticides » et les « atteintes à la vie privée ».",
     "alerte_juridique": false
   },
   "source_signalement": "membre de La Presse Libre",
@@ -51,7 +51,9 @@
     "en": "Online investigative outlet, notably on digital technology and surveillance."
   },
   "participer": [],
-  "causes": [],
+  "causes": [
+    "droits_numeriques"
+  ],
   "siren": null,
   "rna": null,
   "metiers": [

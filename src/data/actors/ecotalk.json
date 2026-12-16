@@ -13,7 +13,9 @@
     "environnement"
   ],
   "formats": [],
-  "causes": [],
+  "causes": [
+    "climat_environnement"
+  ],
   "categorisation_a_valider": true,
   "lieux": [],
   "langues": [
@@ -45,7 +47,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Compte cité dans une publication Instagram du compte @onsemobilise (liste de 10 médias présentée comme non exhaustive, sur 4 images dont 2 de texte seulement), partagée par le mainteneur le 2026-12-11. Seul le profil Instagram public est connu ; aucun site officiel trouvé. Présentation reprise d'une page partenaire (lagoped.com), à confirmer sur les pages du compte. La publication le classe dans « Écologie » (avis de l'auteur de la liste). Statut juridique, financement, thématiques et portée à vérifier.",
+    "notes": "Compte cité dans une publication Instagram du compte @onsemobilise (liste de 10 médias présentée comme non exhaustive, sur 4 images dont 2 de texte seulement), partagée par le mainteneur le 2026-12-11. Seul le profil Instagram public est connu ; aucun site officiel trouvé. Présentation reprise d'une page partenaire (lagoped.com), à confirmer sur les pages du compte. La publication le classe dans « Écologie » (avis de l'auteur de la liste). Statut juridique, financement, thématiques et portée à vérifier. Causes ajoutées le 2026-12-16, reprises de sa propre présentation : bio du compte : sensibilisation à l'écologie et à la biodiversité.",
     "alerte_juridique": false
   },
   "source_signalement": "publication Instagram partagée par le mainteneur",

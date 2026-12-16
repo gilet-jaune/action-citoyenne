@@ -16,7 +16,10 @@
   "formats": [
     "article"
   ],
-  "causes": [],
+  "causes": [
+    "climat_environnement",
+    "justice_sociale"
+  ],
   "categorisation_a_valider": true,
   "lieux": [],
   "langues": [
@@ -53,7 +56,7 @@
     "statut": "a_verifier",
     "date": null,
     "verifie_par": null,
-    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant sur l'actualité écologique et sociale, piloté par une association. Statut juridique, financement, thématiques et portée à vérifier.",
+    "notes": "Proposé par le mainteneur (liste d'organisations connues), site officiel consulté le 2026-11-27 : liens repris tels qu'affichés sur la page d'accueil (extraction automatisée, faux positifs écartés à la main). Se présente comme média indépendant sur l'actualité écologique et sociale, piloté par une association. Statut juridique, financement, thématiques et portée à vérifier. Causes ajoutées le 2026-12-16, reprises de sa propre présentation : page « Qui sommes-nous ? » et appel aux dons : questions sociales et environnementales, « les voix de la justice sociale et de l'écologie ».",
     "alerte_juridique": false
   },
   "source_signalement": "liste proposée par le mainteneur",
