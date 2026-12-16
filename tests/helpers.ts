@@ -1,4 +1,5 @@
 import type { Page } from '@playwright/test';
+import { readdirSync } from 'node:fs';
 
 const LOCAL = new Set(['127.0.0.1', 'localhost']);
 
@@ -23,3 +24,6 @@ export function trackErrors(page: Page): string[] {
 export async function blockExternal(page: Page) {
   await page.route(/^https?:\/\/(?!127\.0\.0\.1|localhost)/, (route) => route.abort());
 }
+
+/** Nombre de fiches dans l'annuaire : lu dans les données, pour ne pas figer un total dans les tests. */
+export const TOTAL = readdirSync('src/data/actors').filter((f) => f.endsWith('.json')).length;

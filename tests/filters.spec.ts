@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { TOTAL } from './helpers';
 
 test('chaque choix affiche son nombre de résultats ; un choix sans résultat est grisé', async ({ page }) => {
   await page.goto('/');
@@ -65,7 +66,7 @@ test('les entrées « Suivre / Participer / Soutenir » règlent les filtres', a
   await expect(page.locator('#cagnotte')).toBeChecked();
   const funded = await page.locator('.card:visible').count();
   expect(funded).toBeGreaterThan(10);
-  expect(funded).toBeLessThan(82);
+  expect(funded).toBeLessThan(TOTAL);
   await page.click('.intent[data-intent=agir]');
   await expect(page.locator('#agir')).toBeChecked();
   await expect(page.locator('#cagnotte'), 'une entrée repart de zéro').not.toBeChecked();
@@ -86,7 +87,7 @@ test('« près de chez moi » trie par distance, filtre par rayon et vit dans l�
   await expect(page).toHaveURL(/rayon=25/);
   const n = await page.locator('.card:visible').count();
   expect(n).toBeGreaterThan(0);
-  expect(n).toBeLessThan(82);
+  expect(n).toBeLessThan(TOTAL);
   // adresse partagée : l'état revient tel quel, avec le nom de la ville
   await page.reload();
   await expect(page.locator('#radius')).toHaveValue('25');
@@ -94,7 +95,7 @@ test('« près de chez moi » trie par distance, filtre par rayon et vit dans l�
   await expect(page.locator('.card:visible')).toHaveCount(n);
   // retirer le lieu
   await page.click('.active-chip:has-text("Lyon")');
-  await expect(page.locator('.card:visible')).toHaveCount(82);
+  await expect(page.locator('.card:visible')).toHaveCount(TOTAL);
   await expect(page.locator('#radius')).toBeDisabled();
 });
 
